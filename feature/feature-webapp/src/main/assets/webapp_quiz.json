@@ -1,0 +1,278 @@
+{
+  "courseId": "webapp",
+  "questions": [
+    {
+      "id": "webapp_fundamentals_q1",
+      "question": "[TODO] Question 1 about: Web App Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Web App Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_fundamentals_q2",
+      "question": "[TODO] Question 2 about: Web App Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Web App Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_fundamentals_q3",
+      "question": "[TODO] Question 3 about: Web App Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Web App Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_owasp_q1",
+      "question": "[TODO] Question 1 about: OWASP Top 10 Overview",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OWASP Top 10 Overview question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_owasp_q2",
+      "question": "[TODO] Question 2 about: OWASP Top 10 Overview",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OWASP Top 10 Overview question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_owasp_q3",
+      "question": "[TODO] Question 3 about: OWASP Top 10 Overview",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OWASP Top 10 Overview question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_sqli_q1",
+      "question": "[TODO] Question 1 about: SQL Injection",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this SQL Injection question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_sqli_q2",
+      "question": "[TODO] Question 2 about: SQL Injection",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this SQL Injection question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_sqli_q3",
+      "question": "[TODO] Question 3 about: SQL Injection",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this SQL Injection question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_xss_q1",
+      "question": "[TODO] Question 1 about: Cross-Site Scripting (XSS)",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cross-Site Scripting (XSS) question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_xss_q2",
+      "question": "[TODO] Question 2 about: Cross-Site Scripting (XSS)",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cross-Site Scripting (XSS) question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_xss_q3",
+      "question": "[TODO] Question 3 about: Cross-Site Scripting (XSS)",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cross-Site Scripting (XSS) question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_auth_q1",
+      "question": "[TODO] Question 1 about: Authentication & Session Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Authentication & Session Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_auth_q2",
+      "question": "[TODO] Question 2 about: Authentication & Session Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Authentication & Session Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_auth_q3",
+      "question": "[TODO] Question 3 about: Authentication & Session Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Authentication & Session Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_api_q1",
+      "question": "[TODO] Question 1 about: API Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this API Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_api_q2",
+      "question": "[TODO] Question 2 about: API Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this API Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_api_q3",
+      "question": "[TODO] Question 3 about: API Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this API Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_advanced_q1",
+      "question": "[TODO] Question 1 about: Advanced Web Exploits",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Advanced Web Exploits question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_advanced_q2",
+      "question": "[TODO] Question 2 about: Advanced Web Exploits",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Advanced Web Exploits question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "webapp_advanced_q3",
+      "question": "[TODO] Question 3 about: Advanced Web Exploits",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Advanced Web Exploits question.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "courseId": "redteam",
+  "questions": [
+    {
+      "id": "rt_methodology_q1",
+      "question": "[TODO] Question 1 about: Red Team Methodology",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Red Team Methodology question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_methodology_q2",
+      "question": "[TODO] Question 2 about: Red Team Methodology",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Red Team Methodology question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_methodology_q3",
+      "question": "[TODO] Question 3 about: Red Team Methodology",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Red Team Methodology question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_c2_q1",
+      "question": "[TODO] Question 1 about: C2 Frameworks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this C2 Frameworks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_c2_q2",
+      "question": "[TODO] Question 2 about: C2 Frameworks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this C2 Frameworks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_c2_q3",
+      "question": "[TODO] Question 3 about: C2 Frameworks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this C2 Frameworks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_lateral_movement_q1",
+      "question": "[TODO] Question 1 about: Lateral Movement",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Lateral Movement question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_lateral_movement_q2",
+      "question": "[TODO] Question 2 about: Lateral Movement",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Lateral Movement question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_lateral_movement_q3",
+      "question": "[TODO] Question 3 about: Lateral Movement",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Lateral Movement question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_persistence_q1",
+      "question": "[TODO] Question 1 about: Persistence Techniques",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Persistence Techniques question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_persistence_q2",
+      "question": "[TODO] Question 2 about: Persistence Techniques",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Persistence Techniques question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_persistence_q3",
+      "question": "[TODO] Question 3 about: Persistence Techniques",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Persistence Techniques question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_defense_evasion_q1",
+      "question": "[TODO] Question 1 about: Defense Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Defense Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_defense_evasion_q2",
+      "question": "[TODO] Question 2 about: Defense Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Defense Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_defense_evasion_q3",
+      "question": "[TODO] Question 3 about: Defense Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Defense Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_physical_q1",
+      "question": "[TODO] Question 1 about: Physical Security Testing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Physical Security Testing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_physical_q2",
+      "question": "[TODO] Question 2 about: Physical Security Testing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Physical Security Testing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rt_physical_q3",
+      "question": "[TODO] Question 3 about: Physical Security Testing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Physical Security Testing question.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "courseId": "redteam",
+  "drills": [
+    {
+      "id": "rt_d01",
+      "scenario": "Use crackmapexec to check SMB credentials admin:Password1 against all hosts in 192.168.1.0/24",
+      "hint": "crackmapexec smb ...",
+      "answer": "crackmapexec smb 192.168.1.0/24 -u admin -p Password1",
+      "acceptAlternatives": [
+        "cme smb 192.168.1.0/24 -u admin -p Password1"
+      ],
+      "explanation": "CrackMapExec (CME) automates SMB attacks including credential spraying across a subnet.",
+      "difficulty": "medium",
+      "xpReward": 25
+    },
+    {
+      "id": "rt_d02",
+      "scenario": "Use Mimikatz to dump LSASS credentials (run in a Windows Mimikatz shell)",
+      "hint": "sekurlsa::...",
+      "answer": "sekurlsa::logonpasswords",
+      "acceptAlternatives": [],
+      "explanation": "sekurlsa::logonpasswords dumps plaintext passwords, hashes, and Kerberos tickets from LSASS memory.",
+      "difficulty": "hard",
+      "xpReward": 30
+    },
+    {
+      "id": "rt_d03",
+      "scenario": "Use BloodHound's SharpHound to collect AD data from domain CORP.LOCAL",
+      "hint": "SharpHound.exe -c ...",
+      "answer": "SharpHound.exe -c All -d CORP.LOCAL",
+      "acceptAlternatives": [],
+      "explanation": "SharpHound collects AD relationships for BloodHound graph analysis to find attack paths.",
+      "difficulty": "hard",
+      "xpReward": 30
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "topics": 1,
+  "gaps": 0,
+  "orphans": 11,
+  "drift": 2,
+  "gap_ids": [],
+  "orphan_books": [
+    "BOOK.WIRESHARK_NA2",
+    "BOOK.FORSHAW_ANP",
+    "BOOK.BEJTLICH_NSM",
+    "BOOK.OREILLY_NSA2",
+    "BOOK.NSA_VULN_PATCH",
+    "BOOK.ERICKSON_HAE2",
+    "BOOK.MOBILE_ANDROID_CHEATSHEET",
+    "BOOK.INTELTECHNIQUES_OSINT_11_2025",
+    "BOOK.OWASP_TESTING_GUIDE_V4",
+    "BOOK.THE_ART_OF_INVISIBILITY",
+    "BOOK.PENETRATIONTESTING"
+  ]
+}

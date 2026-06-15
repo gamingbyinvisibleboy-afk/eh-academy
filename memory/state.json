@@ -1,0 +1,96 @@
+{
+  "_doc": {
+    "what": "Live WORK STATE registry \u2014 what is in progress, paused (where to resume), blocked (why), planned, done. The resumable companion to registry.json (topics) and the session log (history).",
+    "why": "So anyone handed PROJECT_MEMORY.md + 'do this' can continue exactly where work stopped \u2014 no lost context.",
+    "how": "Edit with scripts/authoring/work_state.py (--add/--set). build.sh runs work_state.py --check + work_board.py (refreshes \u00a712 WORK STATE BOARD in the hub + state-board.html).",
+    "states": {
+      "planned": "defined, not started",
+      "in_progress": "actively being worked \u2014 needs a 'resume' (next action)",
+      "paused": "started then intentionally stopped \u2014 needs a 'resume' (exact resume point)",
+      "blocked": "cannot proceed \u2014 needs a 'blocker' (what it waits on)",
+      "review": "finished, awaiting verification/approval",
+      "done": "complete",
+      "dropped": "decided not to do \u2014 needs a 'blocker' (the reason)"
+    },
+    "rules": [
+      "Each work item references a real MEM.* node (the 'net').",
+      "in_progress / paused MUST have a non-empty 'resume'. blocked / dropped MUST have a non-empty 'blocker'.",
+      "This is CURRENT state only \u2014 history stays append-only in memory/log/."
+    ]
+  },
+  "version": 1,
+  "items": [
+    {
+      "id": "WORK.MEMORY_SYSTEM",
+      "title": "Memory registry system (hub + nodes + build-verified)",
+      "node": "MEM.MEMORY.SYSTEM",
+      "state": "done",
+      "resume": "",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.WORK_STATE_LAYER",
+      "title": "Work-state layer (pause/resume/states)",
+      "node": "MEM.MEMORY.SYSTEM",
+      "state": "done",
+      "resume": "",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.NETWORK_AUTHORING",
+      "title": "Author Network Fundamentals lessons",
+      "node": "MEM.COURSE.NETWORK",
+      "state": "in_progress",
+      "resume": "DNS topic done AND made engaging (6/6 lessons enriched: RealWorld/Tip/Warning/Summary/TextQuestion; quiz 1->5 Qs; boss 2-stage). Next: author the next network topic's lessons (see network.outline.json; 36/42 still research-blocked \u2014 source via book_search.py --topics).",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.SEMANTIC_INDEX",
+      "title": "Build the optional semantic search index",
+      "node": "MEM.SYSTEM.LIBRARY",
+      "state": "blocked",
+      "resume": "",
+      "blocker": "Needs >=3 GB free RAM + a fastembed venv; refuses to build below that (no-freeze rule). Run semantic_index.py --build when RAM is free.",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.RENDERBLOCK_REGISTRY",
+      "title": "RenderBlock when -> type->renderer registry",
+      "node": "MEM.FEATURE.LESSON",
+      "state": "planned",
+      "resume": "",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.START_DIALOG_ROLLOUT",
+      "title": "Roll LessonStartDialog to the other course screens",
+      "node": "MEM.FEATURE.COURSE_SCREENS",
+      "state": "planned",
+      "resume": "",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.FULL_GRADLE_BUILD",
+      "title": "Full ./scripts/build.sh with Gradle capture",
+      "node": "MEM.SYSTEM.BUILD",
+      "state": "done",
+      "resume": "",
+      "blocker": "",
+      "updated": "2026-06-15"
+    },
+    {
+      "id": "WORK.GET_CYBER_VERIFICATION_PROGRAM_APPROVAL",
+      "title": "Get Cyber Verification Program approval",
+      "node": "MEM.ENV.CYBER_SAFEGUARDS",
+      "state": "blocked",
+      "resume": "",
+      "blocker": "Awaiting Anthropic Cyber Verification approval (claude.com/form/cyber-use-case); apply as 'educational ethical-hacking course platform, defensive use'. Until then, follow MEM.ENV.CYBER_SAFEGUARDS rules.",
+      "updated": "2026-06-15"
+    }
+  ]
+}

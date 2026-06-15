@@ -1,0 +1,467 @@
+{
+  "BOOK.WIRESHARK_NA2": {
+    "book": "BOOK.WIRESHARK_NA2",
+    "title": "Wireshark Network Analysis (Official WCNA Study Guide)",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.FORSHAW_ANP": {
+    "book": "BOOK.FORSHAW_ANP",
+    "title": "Attacking Network Protocols",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.BEJTLICH_NSM": {
+    "book": "BOOK.BEJTLICH_NSM",
+    "title": "The Practice of Network Security Monitoring",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.OREILLY_NSA2": {
+    "book": "BOOK.OREILLY_NSA2",
+    "title": "Network Security Assessment",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.NSA_VULN_PATCH": {
+    "book": "BOOK.NSA_VULN_PATCH",
+    "title": "Network Security Assessment: From Vulnerability to Patch",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": [
+      {
+        "name": "Vulnerability Assessment 101",
+        "proposed_id": "TOPIC.VULNERABILITY_ASSESSMENT_101",
+        "page": 42,
+        "practical": true,
+        "practical_score": 49,
+        "tools": [
+          "host",
+          "ip",
+          "nmap",
+          "ping",
+          "whois"
+        ]
+      },
+      {
+        "name": "Vulnerability Assessment: Step One",
+        "proposed_id": "TOPIC.VULNERABILITY_ASSESSMENT_STEP_ONE",
+        "page": 90,
+        "practical": true,
+        "practical_score": 46,
+        "tools": [
+          "host",
+          "ip",
+          "nmap",
+          "ping"
+        ]
+      },
+      {
+        "name": "Vulnerability Assessment Tools",
+        "proposed_id": "TOPIC.VULNERABILITY_ASSESSMENT_TOOLS",
+        "page": 70,
+        "practical": true,
+        "practical_score": 44,
+        "tools": [
+          "chmod",
+          "curl",
+          "grep",
+          "host",
+          "ip",
+          "netcat"
+        ]
+      },
+      {
+        "name": "Vulnerability Management Tools",
+        "proposed_id": "TOPIC.VULNERABILITY_MANAGEMENT_TOOLS",
+        "page": 196,
+        "practical": true,
+        "practical_score": 44,
+        "tools": [
+          "chmod",
+          "curl",
+          "grep",
+          "host",
+          "ip",
+          "netcat"
+        ]
+      },
+      {
+        "name": "Vulnerability Management",
+        "proposed_id": "TOPIC.VULNERABILITY_MANAGEMENT",
+        "page": 172,
+        "practical": true,
+        "practical_score": 35,
+        "tools": [
+          "host",
+          "ip",
+          "nmap",
+          "ping",
+          "whois"
+        ]
+      },
+      {
+        "name": "Windows of Vulnerability",
+        "proposed_id": "TOPIC.WINDOWS_OF_VULNERABILITY",
+        "page": 26,
+        "practical": true,
+        "practical_score": 16,
+        "tools": [
+          "ip",
+          "ping",
+          "whois"
+        ]
+      },
+      {
+        "name": "Vulnerability Assessment: Step Two",
+        "proposed_id": "TOPIC.VULNERABILITY_ASSESSMENT_STEP_TWO",
+        "page": 110,
+        "practical": true,
+        "practical_score": 13,
+        "tools": [
+          "host",
+          "ip"
+        ]
+      },
+      {
+        "name": "Vulnerability and Configuration Management",
+        "proposed_id": "TOPIC.VULNERABILITY_AND_CONFIGURATION_MANAGEME",
+        "page": 214,
+        "practical": true,
+        "practical_score": 11,
+        "tools": [
+          "host",
+          "ip"
+        ]
+      }
+    ]
+  },
+  "BOOK.ERICKSON_HAE2": {
+    "book": "BOOK.ERICKSON_HAE2",
+    "title": "Hacking: The Art of Exploitation",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": [
+      {
+        "name": "PROGRAMMING",
+        "proposed_id": "TOPIC.PROGRAMMING",
+        "page": 13,
+        "practical": true,
+        "practical_score": 77,
+        "tools": [
+          "arp",
+          "host",
+          "ifconfig",
+          "ip",
+          "netcat",
+          "nmap"
+        ]
+      },
+      {
+        "name": "If-Then-Else",
+        "proposed_id": "TOPIC.IF_THEN_ELSE",
+        "page": 18,
+        "practical": true,
+        "practical_score": 44,
+        "tools": [
+          "chmod",
+          "curl",
+          "grep",
+          "host",
+          "ip",
+          "netcat"
+        ]
+      },
+      {
+        "name": "Control Structures",
+        "proposed_id": "TOPIC.CONTROL_STRUCTURES",
+        "page": 18,
+        "practical": true,
+        "practical_score": 19,
+        "tools": [
+          "grep",
+          "host",
+          "netcat",
+          "netstat"
+        ]
+      },
+      {
+        "name": "For Loops",
+        "proposed_id": "TOPIC.FOR_LOOPS",
+        "page": 21,
+        "practical": true,
+        "practical_score": 13,
+        "tools": [
+          "grep",
+          "netcat",
+          "netstat"
+        ]
+      },
+      {
+        "name": "Pseudo-code",
+        "proposed_id": "TOPIC.PSEUDO_CODE",
+        "page": 17,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "While/Until Loops",
+        "proposed_id": "TOPIC.WHILE_UNTIL_LOOPS",
+        "page": 20,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "More Fundamental Programming Concepts",
+        "proposed_id": "TOPIC.MORE_FUNDAMENTAL_PROGRAMMING_CONCEPTS",
+        "page": 23,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "What Is Programming?",
+        "proposed_id": "TOPIC.WHAT_IS_PROGRAMMING",
+        "page": 14,
+        "practical": false,
+        "practical_score": 0,
+        "tools": []
+      }
+    ]
+  },
+  "BOOK.MOBILE_ANDROID_CHEATSHEET": {
+    "book": "BOOK.MOBILE_ANDROID_CHEATSHEET",
+    "title": "Mobile Hacking Android Cheatsheet",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.INTELTECHNIQUES_OSINT_11_2025": {
+    "book": "BOOK.INTELTECHNIQUES_OSINT_11_2025",
+    "title": "IntelTechniques - OSINT 11 2025.04.02 ",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.OWASP_TESTING_GUIDE_V4": {
+    "book": "BOOK.OWASP_TESTING_GUIDE_V4",
+    "title": "OWASP Testing Guide v4",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": []
+  },
+  "BOOK.THE_ART_OF_INVISIBILITY": {
+    "book": "BOOK.THE_ART_OF_INVISIBILITY",
+    "title": "The Art of Invisibility: The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": [
+      {
+        "name": "Chapter Three | Wiretapping 101",
+        "proposed_id": "TOPIC.CHAPTER_THREE_WIRETAPPING_101",
+        "page": 54,
+        "practical": true,
+        "practical_score": 111,
+        "tools": [
+          "host",
+          "ip",
+          "nmap",
+          "ping",
+          "ss",
+          "tcpdump"
+        ]
+      },
+      {
+        "name": "Chapter One | Your Password Can Be Cracked!",
+        "proposed_id": "TOPIC.CHAPTER_ONE_YOUR_PASSWORD_CAN_BE_CRACKED",
+        "page": 19,
+        "practical": true,
+        "practical_score": 76,
+        "tools": [
+          "grep",
+          "host",
+          "ip",
+          "nmap",
+          "ss",
+          "traceroute"
+        ]
+      },
+      {
+        "name": "Chapter Two | Who Else Is Reading Your E-mail?",
+        "proposed_id": "TOPIC.CHAPTER_TWO_WHO_ELSE_IS_READING_YOUR_E_M",
+        "page": 35,
+        "practical": true,
+        "practical_score": 44,
+        "tools": [
+          "chmod",
+          "curl",
+          "grep",
+          "host",
+          "ip",
+          "netcat"
+        ]
+      },
+      {
+        "name": "Chapter Seven | Pay Up or Else!",
+        "proposed_id": "TOPIC.CHAPTER_SEVEN_PAY_UP_OR_ELSE",
+        "page": 106,
+        "practical": true,
+        "practical_score": 44,
+        "tools": [
+          "chmod",
+          "curl",
+          "grep",
+          "host",
+          "ip",
+          "netcat"
+        ]
+      },
+      {
+        "name": "Chapter Eight | Believe Everything, Trust Nothing",
+        "proposed_id": "TOPIC.CHAPTER_EIGHT_BELIEVE_EVERYTHING_TRUST_N",
+        "page": 121,
+        "practical": true,
+        "practical_score": 6,
+        "tools": [
+          "ip"
+        ]
+      },
+      {
+        "name": "Chapter Four | If You Don’t Encrypt, You’re Unequipped",
+        "proposed_id": "TOPIC.CHAPTER_FOUR_IF_YOU_DON_T_ENCRYPT_YOU_RE",
+        "page": 67,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "Chapter Five | Now You See Me, Now You Don’t",
+        "proposed_id": "TOPIC.CHAPTER_FIVE_NOW_YOU_SEE_ME_NOW_YOU_DON_",
+        "page": 76,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "Chapter Nine | You Have No Privacy? Get Over It!",
+        "proposed_id": "TOPIC.CHAPTER_NINE_YOU_HAVE_NO_PRIVACY_GET_OVE",
+        "page": 134,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      }
+    ]
+  },
+  "BOOK.PENETRATIONTESTING": {
+    "book": "BOOK.PENETRATIONTESTING",
+    "title": "penetrationtesting",
+    "existing_topics": [],
+    "existing_names": [],
+    "new_candidates": [
+      {
+        "name": "Stack Cookies",
+        "proposed_id": "TOPIC.STACK_COOKIES",
+        "page": 470,
+        "practical": true,
+        "practical_score": 76,
+        "tools": [
+          "grep",
+          "host",
+          "ip",
+          "nmap",
+          "ss",
+          "traceroute"
+        ]
+      },
+      {
+        "name": "Updates",
+        "proposed_id": "TOPIC.UPDATES",
+        "page": 528,
+        "practical": true,
+        "practical_score": 69,
+        "tools": [
+          "arp",
+          "host",
+          "ip",
+          "tcpdump",
+          "wireshark"
+        ]
+      },
+      {
+        "name": "Resources",
+        "proposed_id": "TOPIC.RESOURCES",
+        "page": 503,
+        "practical": true,
+        "practical_score": 47,
+        "tools": [
+          "arp",
+          "curl",
+          "dig",
+          "host",
+          "ip",
+          "nmap"
+        ]
+      },
+      {
+        "name": "Persistence",
+        "proposed_id": "TOPIC.PERSISTENCE",
+        "page": 339,
+        "practical": true,
+        "practical_score": 41,
+        "tools": [
+          "curl",
+          "host",
+          "ip",
+          "netcat",
+          "nmap",
+          "ping"
+        ]
+      },
+      {
+        "name": "SMB Capture",
+        "proposed_id": "TOPIC.SMB_CAPTURE",
+        "page": 332,
+        "practical": true,
+        "practical_score": 19,
+        "tools": [
+          "arp",
+          "host",
+          "ip"
+        ]
+      },
+      {
+        "name": "Metasploit Persistence",
+        "proposed_id": "TOPIC.METASPLOIT_PERSISTENCE",
+        "page": 340,
+        "practical": true,
+        "practical_score": 9,
+        "tools": [
+          "host",
+          "ip"
+        ]
+      },
+      {
+        "name": "Downloading the Software to Build Your Virtual Lab",
+        "proposed_id": "TOPIC.DOWNLOADING_THE_SOFTWARE_TO_BUILD_YOUR_V",
+        "page": 530,
+        "practical": false,
+        "practical_score": 1,
+        "tools": []
+      },
+      {
+        "name": "A Note of Thanks",
+        "proposed_id": "TOPIC.A_NOTE_OF_THANKS",
+        "page": 28,
+        "practical": false,
+        "practical_score": 0,
+        "tools": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "_doc": {
+    "what": "The Topic Index — maps each learning topic to the exact books + page ranges that cover it.",
+    "why": "This is what makes a library of thousands of books usable per lesson: to research one lesson you look up its TOPIC here and read a handful of cited pages, never the whole library.",
+    "how": "Grows as lessons are researched (Stage 1 of the per-lesson loop). Append-only ids. A topic can be fed by many books; a lesson cites one or more topics. TOPIC ids are permanent.",
+    "id_scheme": "TOPIC.<SLUG> — uppercase, [^A-Z0-9]->_. e.g. TOPIC.DNS, TOPIC.TCP_HANDSHAKE, TOPIC.ARP_SPOOFING.",
+    "fields": {
+      "id": "permanent stable id, TOPIC.*",
+      "name": "human-readable topic name",
+      "course": "the primary COURSE.* this topic belongs to (a topic may be reused across courses)",
+      "sources": "list of { book: BOOK.*, pages: \"start-end\" } — where this topic is taught"
+    }
+  },
+  "topics": [
+    {
+      "id": "TOPIC.DNS",
+      "name": "DNS — turning names into addresses",
+      "course": "COURSE.NETWORK",
+      "sources": [
+        { "book": "BOOK.TANENBAUM_CN5", "pages": "611-619" },
+        { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+      ]
+    }
+  ]
+}

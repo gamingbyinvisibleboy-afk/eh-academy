@@ -1,0 +1,269 @@
+{
+  "id": "recon",
+  "title": "Reconnaissance & OSINT",
+  "description": "Master passive and active intelligence gathering techniques. Learn to use OSINT frameworks, social media analysis, and domain intelligence tools to profile targets without detection.",
+  "version": "1.0.0",
+  "difficulty": "beginner",
+  "prerequisites": ["networking_basics"],
+  "topics": [
+    {
+      "id": "recon_passive",
+      "title": "Passive Reconnaissance",
+      "description": "Gather intelligence without directly interacting with the target.",
+      "lessons": [
+        {
+          "id": "passive_intro",
+          "title": "Introduction to Passive Reconnaissance",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["recon", "passive", "overview"]
+        },
+        {
+          "id": "passive_whois_lookup",
+          "title": "WHOIS Lookups & Domain Registration Data",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["whois", "domain", "registration"]
+        },
+        {
+          "id": "passive_shodan",
+          "title": "Shodan: The Search Engine for Hackers",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["shodan", "iot", "search-engine"]
+        },
+        {
+          "id": "passive_certificate_transparency",
+          "title": "Certificate Transparency Logs for Subdomain Discovery",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["certificates", "subdomains", "ct-logs"]
+        },
+        {
+          "id": "passive_google_dorks",
+          "title": "Advanced Google Dorking Techniques",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "beginner",
+          "tags": ["google-dorks", "search-operators", "osint"]
+        },
+        {
+          "id": "passive_quiz",
+          "title": "Passive Recon Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": ["assessment", "passive-recon"]
+        }
+      ]
+    },
+    {
+      "id": "recon_active",
+      "title": "Active Reconnaissance",
+      "description": "Directly interact with target systems to gather detailed information.",
+      "lessons": [
+        {
+          "id": "active_intro",
+          "title": "Active vs Passive Reconnaissance Trade-offs",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["active", "risk", "detection"]
+        },
+        {
+          "id": "active_dns_zone_transfer",
+          "title": "DNS Zone Transfer Attacks with dig",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["dns", "zone-transfer", "dig"]
+        },
+        {
+          "id": "active_port_scanning",
+          "title": "Stealthy Port Scanning with Nmap",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["nmap", "port-scanning", "stealth"]
+        },
+        {
+          "id": "active_web_crawling",
+          "title": "Web Crawling & Directory Enumeration",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "beginner",
+          "tags": ["crawling", "dirb", "feroxbuster"]
+        },
+        {
+          "id": "active_banner_grabbing",
+          "title": "Banner Grabbing & Service Fingerprinting",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["banner-grabbing", "netcat", "telnet", "fingerprinting"]
+        }
+      ]
+    },
+    {
+      "id": "recon_osint_frameworks",
+      "title": "OSINT Frameworks & Tools",
+      "description": "Use professional OSINT frameworks and automation tools for efficient intelligence gathering.",
+      "lessons": [
+        {
+          "id": "osint_maltego",
+          "title": "Maltego Community Edition: Graph-Based OSINT",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["maltego", "graph-analysis", "transforms"]
+        },
+        {
+          "id": "osint_recon_ng",
+          "title": "Recon-ng: The Modular Web Reconnaissance Framework",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["recon-ng", "modules", "automation"]
+        },
+        {
+          "id": "osint_spiderfoot",
+          "title": "SpiderFoot for Automated OSINT Collection",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["spiderfoot", "automation", "reporting"]
+        },
+        {
+          "id": "osint_theHarvester",
+          "title": "theHarvester: Email, Hostname & IP Harvesting",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["theHarvester", "email", "subdomains"]
+        },
+        {
+          "id": "osint_amass",
+          "title": "OWASP Amass for Subdomain Enumeration",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["amass", "subdomains", "owasp"]
+        },
+        {
+          "id": "osint_framework_quiz",
+          "title": "OSINT Frameworks Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "tools"]
+        }
+      ]
+    },
+    {
+      "id": "recon_social_media",
+      "title": "Social Media Intelligence",
+      "description": "Extract valuable intelligence from social media platforms to build target profiles.",
+      "lessons": [
+        {
+          "id": "socmint_intro",
+          "title": "SOCMINT: Social Media Intelligence Fundamentals",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["socmint", "social-media", "profiling"]
+        },
+        {
+          "id": "socmint_linkedin",
+          "title": "LinkedIn OSINT: Employee Profiling & Org Mapping",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "beginner",
+          "tags": ["linkedin", "employee-profiling", "org-chart"]
+        },
+        {
+          "id": "socmint_twitter_x",
+          "title": "Twitter/X Intelligence: Searching & Monitoring",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["twitter", "social-media", "monitoring"]
+        },
+        {
+          "id": "socmint_image_metadata",
+          "title": "Image Metadata Analysis with ExifTool",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["exiftool", "metadata", "geolocation"]
+        },
+        {
+          "id": "socmint_username_enum",
+          "title": "Username Enumeration Across Platforms with Sherlock",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["sherlock", "username", "platform-search"]
+        }
+      ]
+    },
+    {
+      "id": "recon_domain_dns",
+      "title": "Domain & DNS Intelligence",
+      "description": "Deep dive into DNS infrastructure analysis and domain intelligence collection.",
+      "lessons": [
+        {
+          "id": "dns_fundamentals",
+          "title": "DNS Record Types: A, MX, TXT, NS, CNAME, SRV",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["dns", "records", "fundamentals"]
+        },
+        {
+          "id": "dns_subdomain_brute",
+          "title": "Subdomain Brute-Forcing with dnsrecon & Sublist3r",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["subdomains", "dnsrecon", "sublist3r", "brute-force"]
+        },
+        {
+          "id": "dns_history",
+          "title": "Historical DNS Data with SecurityTrails & PassiveDNS",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["historical-dns", "securitytrails", "passive-dns"]
+        },
+        {
+          "id": "dns_email_security",
+          "title": "Email Security Records: SPF, DKIM & DMARC Analysis",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["spf", "dkim", "dmarc", "email-security"]
+        },
+        {
+          "id": "dns_cloud_detection",
+          "title": "Detecting Cloud Infrastructure & CDN Providers",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["cloud", "cdn", "infrastructure-detection"]
+        },
+        {
+          "id": "dns_recon_quiz",
+          "title": "Domain & DNS Intelligence Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "dns"]
+        }
+      ]
+    }
+  ]
+}

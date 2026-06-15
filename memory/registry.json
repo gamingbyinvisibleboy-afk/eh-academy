@@ -1,0 +1,549 @@
+{
+  "_doc": {
+    "what": "The registry of EVERY memory file in this project \u2014 one node per topic/feature/system/course.",
+    "why": "Works like the app's PlatformEntry registry: nothing missing, nothing lost, build-verified. PROJECT_MEMORY.md is the hub/index; the detail lives in nodes/*.md.",
+    "how": "Add a node with scripts/authoring/new_memory.py. build.sh runs memory_registry.py --check (zero missing / zero orphan / zero dead links) and memory_index.py (refreshes the \u00a711 MEMORY MAP in the hub).",
+    "rules": [
+      "Every feature/system/course/big-topic gets ONE node. Detail that already lives in code/registries/portal is NOT duplicated here \u2014 the node points to it.",
+      "MEM.* IDs are permanent (locked in registry.lock.json). Never rename/delete; add new ones.",
+      "Keep each node small (target <=150 lines). New knowledge = new node, not a bigger file.",
+      "A node's links[] must reference real MEM IDs (the 'net'). The build fails on a dead link."
+    ]
+  },
+  "version": 1,
+  "nodes": [
+    {
+      "id": "MEM.MEMORY.SYSTEM",
+      "title": "The memory registry system itself",
+      "file": "MEMORY_SYSTEM.md",
+      "type": "system",
+      "covers": [
+        "memory/",
+        "scripts/authoring/memory_registry.py",
+        "scripts/authoring/new_memory.py",
+        "scripts/authoring/memory_index.py"
+      ],
+      "links": [],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.BUILD",
+      "title": "Master build + delivery pipeline",
+      "file": "nodes/system-build.md",
+      "type": "system",
+      "covers": [
+        "scripts/build.sh",
+        "scripts/lib",
+        "delivery"
+      ],
+      "links": [
+        "MEM.SYSTEM.PORTAL",
+        "MEM.SYSTEM.CONTENT",
+        "MEM.ENV.LAPTOP"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.PORTAL",
+      "title": "Platform Portal generator",
+      "file": "nodes/system-portal.md",
+      "type": "system",
+      "covers": [
+        "tools/portal-generator",
+        "generated-portal"
+      ],
+      "links": [
+        "MEM.SYSTEM.CAPTURE",
+        "MEM.SYSTEM.IDCONTRACT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CAPTURE",
+      "title": "Compose layout capture (the real-APK pipeline)",
+      "file": "nodes/system-capture.md",
+      "type": "system",
+      "covers": [
+        "core/core-capture",
+        "core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/semantics/StableId.kt"
+      ],
+      "links": [
+        "MEM.SYSTEM.PORTAL",
+        "MEM.ENV.LAPTOP"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.IDCONTRACT",
+      "title": "Stable ID contract (locked permanent IDs)",
+      "file": "nodes/system-id-contract.md",
+      "type": "system",
+      "covers": [
+        "master-book/id_contract.lock.json",
+        "tools/portal-generator/book"
+      ],
+      "links": [
+        "MEM.SYSTEM.PORTAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CONTENT",
+      "title": "Content factory (books -> lessons)",
+      "file": "nodes/system-content.md",
+      "type": "system",
+      "covers": [
+        "content-source",
+        "scripts/authoring/scaffold_lesson.py",
+        "scripts/authoring/storyboard.py"
+      ],
+      "links": [
+        "MEM.SYSTEM.LIBRARY",
+        "MEM.FEATURE.LESSON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.LIBRARY",
+      "title": "Library pipeline (books, search, knowledge graph)",
+      "file": "nodes/system-library.md",
+      "type": "system",
+      "covers": [
+        "content-source/library",
+        "content-source/library.json",
+        "scripts/authoring/book_search.py",
+        "scripts/authoring/index_books.py"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CORE_PLATFORM",
+      "title": "Core platform plumbing (registry, navigation, common)",
+      "file": "nodes/system-core-platform.md",
+      "type": "system",
+      "covers": [
+        "core/core-registry",
+        "core/core-navigation",
+        "core/core-common"
+      ],
+      "links": [
+        "MEM.SYSTEM.PORTAL",
+        "MEM.SYSTEM.IDCONTRACT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CORE_DATA",
+      "title": "Core data layer (database, datastore, remote-config, network)",
+      "file": "nodes/system-core-data.md",
+      "type": "system",
+      "covers": [
+        "core/core-database",
+        "core/core-datastore",
+        "core/core-remote-config",
+        "core/core-network"
+      ],
+      "links": [
+        "MEM.SYSTEM.CORE_PLATFORM",
+        "MEM.FEATURE.GAMIFICATION"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CORE_ACCOUNT",
+      "title": "Core account services (auth, billing, analytics)",
+      "file": "nodes/system-core-account.md",
+      "type": "system",
+      "covers": [
+        "core/core-auth",
+        "core/core-billing",
+        "core/core-analytics"
+      ],
+      "links": [
+        "MEM.SYSTEM.CORE_DATA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.CORE_LAB",
+      "title": "Core lab/terminal/test infra (lab, terminal, testing)",
+      "file": "nodes/system-core-lab.md",
+      "type": "system",
+      "covers": [
+        "core/core-lab",
+        "core/core-terminal",
+        "core/core-testing"
+      ],
+      "links": [
+        "MEM.FEATURE.TERMINAL",
+        "MEM.SYSTEM.CAPTURE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.LESSON",
+      "title": "Lesson engine & lessons-as-data",
+      "file": "nodes/feature-lesson.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-lesson",
+        "feature/feature-lesson/src/main/assets/lessons"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.GAMIFICATION"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.HOME",
+      "title": "Home screen, hex lesson path & section card",
+      "file": "nodes/feature-home.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-home",
+        "core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/components/HexLessonPath.kt",
+        "core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/components/SectionCard.kt"
+      ],
+      "links": [
+        "MEM.FEATURE.LESSON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.GAMIFICATION",
+      "title": "Gamification (hearts, XP, streaks)",
+      "file": "nodes/feature-gamification.md",
+      "type": "feature",
+      "covers": [
+        "core/core-gamification",
+        "feature/feature-quiz",
+        "feature/feature-drill",
+        "core/core-work"
+      ],
+      "links": [
+        "MEM.FEATURE.LESSON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.COURSE_SCREENS",
+      "title": "Per-course screen shells (the 10 identical course paths)",
+      "file": "nodes/feature-course-screens.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-pentest",
+        "feature/feature-recon",
+        "feature/feature-webapp",
+        "feature/feature-wireless",
+        "feature/feature-redteam",
+        "feature/feature-forensics",
+        "feature/feature-malware",
+        "feature/feature-crypto",
+        "feature/feature-social",
+        "feature/feature-network"
+      ],
+      "links": [
+        "MEM.FEATURE.HOME",
+        "MEM.FEATURE.LESSON",
+        "MEM.SYSTEM.CONTENT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.ENGAGEMENT",
+      "title": "Engagement surfaces (achievements, challenges, leaderboard, missions, shop, stats, review, labs)",
+      "file": "nodes/feature-engagement.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-achievements",
+        "feature/feature-challenges",
+        "feature/feature-leaderboard",
+        "feature/feature-missions",
+        "feature/feature-shop",
+        "feature/feature-stats",
+        "feature/feature-review",
+        "feature/feature-labs"
+      ],
+      "links": [
+        "MEM.FEATURE.GAMIFICATION"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.LEARNER",
+      "title": "Learner surfaces (bookmarks, notes, certificates, path, search, profile)",
+      "file": "nodes/feature-learner.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-bookmarks",
+        "feature/feature-notes",
+        "feature/feature-certificates",
+        "feature/feature-path",
+        "feature/feature-search",
+        "feature/feature-profile"
+      ],
+      "links": [
+        "MEM.FEATURE.HOME",
+        "MEM.SYSTEM.PORTAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.DEBUG_LAB",
+      "title": "Debug Lab (the lesson-validation & dev-tools hub)",
+      "file": "nodes/feature-debug-lab.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-debug-lab"
+      ],
+      "links": [
+        "MEM.FEATURE.LESSON",
+        "MEM.SYSTEM.PORTAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.TERMINAL",
+      "title": "Terminal & Termux setup (SSH-backed command practice)",
+      "file": "nodes/feature-terminal.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-terminal"
+      ],
+      "links": [
+        "MEM.FEATURE.LESSON",
+        "MEM.SYSTEM.CAPTURE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.FEATURE.APP_SHELL",
+      "title": "App shell (settings, onboarding, legal/GDPR)",
+      "file": "nodes/feature-app-shell.md",
+      "type": "feature",
+      "covers": [
+        "feature/feature-settings",
+        "feature/feature-onboarding",
+        "feature/feature-legal"
+      ],
+      "links": [
+        "MEM.SYSTEM.BUILD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.NETWORK",
+      "title": "Network Fundamentals course (authoring state)",
+      "file": "nodes/course-network.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-network",
+        "content-source/outlines/network.outline.json",
+        "content-source/blueprints/network"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.ENV.LAPTOP",
+      "title": "Laptop memory limits (no-freeze rules)",
+      "file": "nodes/env-laptop-memory.md",
+      "type": "env",
+      "covers": [
+        "gradle.properties",
+        "scripts/lib/preflight.sh",
+        "scripts/lib/capture.sh"
+      ],
+      "links": [
+        "MEM.SYSTEM.BUILD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.PENTEST",
+      "title": "Penetration Testing course (authoring state)",
+      "file": "nodes/course-pentest.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-pentest",
+        "feature/feature-pentest/src/main/assets/pentest_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.RECON",
+      "title": "Reconnaissance & OSINT course (authoring state)",
+      "file": "nodes/course-recon.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-recon",
+        "feature/feature-recon/src/main/assets/recon_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.WEBAPP",
+      "title": "Web Application Security course (authoring state)",
+      "file": "nodes/course-webapp.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-webapp",
+        "feature/feature-webapp/src/main/assets/webapp_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.WIRELESS",
+      "title": "Wireless Security course (authoring state)",
+      "file": "nodes/course-wireless.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-wireless",
+        "feature/feature-wireless/src/main/assets/wireless_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.REDTEAM",
+      "title": "Red Team Operations course (authoring state)",
+      "file": "nodes/course-redteam.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-redteam",
+        "feature/feature-redteam/src/main/assets/redteam_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.FORENSICS",
+      "title": "Digital Forensics course (authoring state)",
+      "file": "nodes/course-forensics.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-forensics",
+        "feature/feature-forensics/src/main/assets/forensics_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.MALWARE",
+      "title": "Malware Analysis course (authoring state)",
+      "file": "nodes/course-malware.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-malware",
+        "feature/feature-malware/src/main/assets/malware_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.CRYPTO",
+      "title": "Cryptography course (authoring state)",
+      "file": "nodes/course-crypto.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-crypto",
+        "feature/feature-crypto/src/main/assets/crypto_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.COURSE.SOCIAL",
+      "title": "Social Engineering course (authoring state)",
+      "file": "nodes/course-social.md",
+      "type": "course",
+      "covers": [
+        "feature/feature-social",
+        "feature/feature-social/src/main/assets/social_course.json"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.FEATURE.LESSON",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.ENV.CYBER_SAFEGUARDS",
+      "title": "Cyber-safeguard false positives (educational app) + how to keep working",
+      "file": "nodes/env-cyber-safeguards.md",
+      "type": "env",
+      "covers": [
+        "memory/",
+        "content-source/",
+        "feature/"
+      ],
+      "links": [
+        "MEM.ENV.LAPTOP",
+        "MEM.SYSTEM.CONTENT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEM.SYSTEM.DOCS",
+      "title": "Documentation catalog (every guidance doc, by cluster)",
+      "file": "nodes/system-docs.md",
+      "type": "system",
+      "covers": [
+        "docs",
+        "UI_MAP.md",
+        "STATUS.md",
+        ".github/SECRETS_REFERENCE.md",
+        "loadtest/README.md"
+      ],
+      "links": [
+        "MEM.SYSTEM.CONTENT",
+        "MEM.MEMORY.SYSTEM",
+        "MEM.FEATURE.COURSE_SCREENS"
+      ],
+      "status": "active"
+    }
+  ]
+}

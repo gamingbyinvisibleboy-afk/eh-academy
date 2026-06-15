@@ -1,0 +1,12 @@
+'use strict';
+
+module.exports = {
+  testEnvironment: 'node',
+  testMatch: ['**/__tests__/**/*.test.js'],
+  coverageDirectory: 'coverage',
+  collectCoverageFrom: ['**/src/**/*.js', '!**/src/__tests__/**'],
+  coverageThreshold: {
+    global: { branches: 60, functions: 70, lines: 70, statements: 70 },
+  },
+  testTimeout: 10000,
+};

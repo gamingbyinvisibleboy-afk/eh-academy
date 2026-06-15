@@ -1,0 +1,110 @@
+{
+  "id": "dns_basics",
+  "courseId": "network",
+  "module": "network_fundamentals",
+  "order": 1,
+  "title": "What is DNS?",
+  "xpReward": 15,
+  "estimatedMinutes": 5,
+  "difficulty": "beginner",
+  "tags": [
+    "dns"
+  ],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_basics_mission",
+      "missionNumber": 1,
+      "objective": "See how a name becomes an address",
+      "target": "google.com",
+      "tool": "nslookup",
+      "durationMin": 5,
+      "xpReward": 15,
+      "briefing": "Before this lesson ends you'll run the exact command that fires every time you open an app. One name in, one address out — watch it happen live.",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "611-619"
+      }
+    },
+    {
+      "type": "Concept",
+      "id": "dns_basics_concept",
+      "title": "DNS is the internet's phonebook",
+      "body": "You remember names: google.com, your bank, your favourite app. Computers only talk in numbers like 142.251.37.142. DNS — the Domain Name System — is the phonebook that looks up the name and hands back the number, in a few milliseconds, billions of times a second.",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "611-613"
+      }
+    },
+    {
+      "type": "Output",
+      "id": "dns_basics_output",
+      "label": "$ nslookup google.com",
+      "format": "TERMINAL",
+      "text": "Server:\t\t192.168.1.1\nAddress:\t192.168.1.1#53\n\nNon-authoritative answer:\nName:\tgoogle.com\nAddress: 142.251.37.142\nName:\tgoogle.com\nAddress: 2a00:1450:4019:819::200e",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-292"
+      }
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_basics_cmd",
+      "prompt": "Your turn: look up github.com and watch its address come back.",
+      "command": "nslookup github.com",
+      "hint": "Type: nslookup github.com — then press Enter.",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "611-619"
+      }
+    },
+    {
+      "type": "RealWorld",
+      "id": "dns_basics_realworld",
+      "scenario": "In 2021 a single bad DNS change knocked Facebook, Instagram and WhatsApp offline for six hours — for billions of people at once. The servers were fine; the phonebook just stopped answering.",
+      "relevance": "\"The internet is down\" is very often really \"DNS is down.\" This one system explains a huge slice of real outages — and it's the first thing both defenders and attackers probe.",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "611-619"
+      }
+    },
+    {
+      "type": "Why",
+      "id": "dns_basics_why",
+      "body": "Every site you open and every API your apps call begins with a lookup exactly like the one you just ran. Break DNS and nothing else connects — that's why it's the first thing you learn and the first thing attackers target.",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "611-619"
+      }
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_basics_check",
+      "question": "What did nslookup return for google.com?",
+      "options": [
+        "An IP address the name maps to",
+        "The website's password",
+        "The page's HTML source",
+        "The server's CPU usage"
+      ],
+      "correctIndex": 0,
+      "explanation": "nslookup asks a DNS server to translate the name into its IP address(es) — here an IPv4 (142.x) and an IPv6 (2a00:...).",
+      "source": {
+        "book": "BOOK.TANENBAUM_CN5",
+        "pages": "614"
+      }
+    },
+    {
+      "type": "Summary",
+      "id": "dns_basics_summary",
+      "heading": "Key Takeaways",
+      "points": [
+        "DNS = the internet's phonebook: it turns a name into an IP address.",
+        "nslookup <domain> performs that lookup for you on the spot.",
+        "One name can return several addresses (IPv4 and IPv6).",
+        "When the web seems 'down', DNS is one of the first things to check."
+      ]
+    }
+  ]
+}

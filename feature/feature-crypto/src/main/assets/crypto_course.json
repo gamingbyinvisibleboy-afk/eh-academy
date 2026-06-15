@@ -1,0 +1,316 @@
+{
+  "id": "crypto",
+  "title": "Cryptography",
+  "description": "Understand cryptographic systems from first principles and learn to identify and exploit cryptographic weaknesses. Master symmetric, asymmetric, and hashing algorithms, as well as PKI and real-world attacks.",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "prerequisites": ["math_basics", "programming_basics"],
+  "topics": [
+    {
+      "id": "crypto_fundamentals",
+      "title": "Cryptography Fundamentals",
+      "description": "Build a strong foundation in cryptographic concepts, terminology, and history.",
+      "lessons": [
+        {
+          "id": "crypto_history",
+          "title": "History of Cryptography: Caesar to Modern Era",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["history", "caesar-cipher", "overview"]
+        },
+        {
+          "id": "crypto_math_basics",
+          "title": "Mathematical Foundations: Modular Arithmetic & Primes",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["math", "modular-arithmetic", "prime-numbers"]
+        },
+        {
+          "id": "crypto_confusion_diffusion",
+          "title": "Confusion, Diffusion & Shannon's Theory",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["shannon", "confusion", "diffusion", "information-theory"]
+        },
+        {
+          "id": "crypto_random_numbers",
+          "title": "Cryptographic Randomness: PRNGs & TRNGs",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["randomness", "prng", "trng", "entropy"]
+        },
+        {
+          "id": "crypto_openssl_intro",
+          "title": "Using OpenSSL for Cryptographic Operations",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "beginner",
+          "tags": ["openssl", "cli", "encryption", "keys"]
+        },
+        {
+          "id": "crypto_fundamentals_quiz",
+          "title": "Cryptography Fundamentals Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": ["assessment", "fundamentals"]
+        }
+      ]
+    },
+    {
+      "id": "crypto_symmetric",
+      "title": "Symmetric Encryption",
+      "description": "Study block and stream ciphers including AES, DES, and ChaCha20.",
+      "lessons": [
+        {
+          "id": "sym_des_3des",
+          "title": "DES & 3DES: History, Structure & Weaknesses",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["des", "3des", "block-cipher", "feistel"]
+        },
+        {
+          "id": "sym_aes_deep_dive",
+          "title": "AES Deep Dive: SubBytes, ShiftRows, MixColumns",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["aes", "rijndael", "substitution-permutation"]
+        },
+        {
+          "id": "sym_block_modes",
+          "title": "Block Cipher Modes: ECB, CBC, CTR & GCM",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["ecb", "cbc", "ctr", "gcm", "modes"]
+        },
+        {
+          "id": "sym_stream_ciphers",
+          "title": "Stream Ciphers: RC4, Salsa20 & ChaCha20",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["stream-ciphers", "rc4", "chacha20", "salsa20"]
+        },
+        {
+          "id": "sym_key_management",
+          "title": "Key Management & Key Derivation Functions (KDFs)",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["key-management", "kdf", "pbkdf2", "scrypt"]
+        }
+      ]
+    },
+    {
+      "id": "crypto_asymmetric",
+      "title": "Asymmetric Encryption",
+      "description": "Understand public key cryptography, RSA, ECC, and Diffie-Hellman.",
+      "lessons": [
+        {
+          "id": "asym_rsa_theory",
+          "title": "RSA Algorithm: Key Generation, Encryption & Signing",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["rsa", "public-key", "key-generation", "signing"]
+        },
+        {
+          "id": "asym_rsa_lab",
+          "title": "Hands-On RSA with Python & OpenSSL",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["rsa", "python", "openssl", "practical"]
+        },
+        {
+          "id": "asym_ecc",
+          "title": "Elliptic Curve Cryptography (ECC): ECDH & ECDSA",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["ecc", "ecdh", "ecdsa", "elliptic-curves"]
+        },
+        {
+          "id": "asym_diffie_hellman",
+          "title": "Diffie-Hellman Key Exchange & Discrete Logarithm Problem",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["diffie-hellman", "key-exchange", "discrete-log"]
+        },
+        {
+          "id": "asym_post_quantum",
+          "title": "Post-Quantum Cryptography: Kyber & Dilithium",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["post-quantum", "kyber", "dilithium", "lattice-crypto"]
+        },
+        {
+          "id": "asym_quiz",
+          "title": "Asymmetric Encryption Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "asymmetric"]
+        }
+      ]
+    },
+    {
+      "id": "crypto_hashing",
+      "title": "Hashing & Integrity",
+      "description": "Study cryptographic hash functions and their role in data integrity and authentication.",
+      "lessons": [
+        {
+          "id": "hash_md5_sha",
+          "title": "Hash Functions: MD5, SHA-1, SHA-256 & SHA-3",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["md5", "sha1", "sha256", "sha3"]
+        },
+        {
+          "id": "hash_collision_attacks",
+          "title": "Hash Collisions: Birthday Attack & MD5 Collisions",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["collision", "birthday-attack", "md5-collision"]
+        },
+        {
+          "id": "hash_password_storage",
+          "title": "Secure Password Storage: bcrypt, scrypt & Argon2",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["password-hashing", "bcrypt", "argon2", "scrypt"]
+        },
+        {
+          "id": "hash_hmac",
+          "title": "HMAC: Hash-Based Message Authentication Codes",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["hmac", "mac", "authentication", "integrity"]
+        },
+        {
+          "id": "hash_length_extension",
+          "title": "Hash Length Extension Attack",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["length-extension", "attack", "sha", "hashpump"]
+        }
+      ]
+    },
+    {
+      "id": "crypto_pki",
+      "title": "PKI & Certificates",
+      "description": "Understand Public Key Infrastructure, X.509 certificates, and TLS/SSL security.",
+      "lessons": [
+        {
+          "id": "pki_overview",
+          "title": "PKI Architecture: CAs, RAs & Certificate Chains",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["pki", "ca", "certificate-chain", "root-ca"]
+        },
+        {
+          "id": "pki_x509",
+          "title": "X.509 Certificate Structure & Extensions",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["x509", "certificates", "san", "extensions"]
+        },
+        {
+          "id": "pki_tls_handshake",
+          "title": "TLS 1.3 Handshake Analysis with Wireshark",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["tls", "handshake", "wireshark", "cipher-suites"]
+        },
+        {
+          "id": "pki_self_signed",
+          "title": "Creating & Managing Certificates with OpenSSL",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["openssl", "self-signed", "csr", "certificate-management"]
+        },
+        {
+          "id": "pki_ct_logs",
+          "title": "Certificate Transparency Logs for Recon & Monitoring",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["ct-logs", "transparency", "monitoring", "recon"]
+        }
+      ]
+    },
+    {
+      "id": "crypto_attacks",
+      "title": "Cryptographic Attacks",
+      "description": "Learn real-world attacks against cryptographic implementations and protocols.",
+      "lessons": [
+        {
+          "id": "attack_padding_oracle",
+          "title": "Padding Oracle Attack on CBC Mode",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["padding-oracle", "cbc", "decryption-oracle", "attack"]
+        },
+        {
+          "id": "attack_bleichenbacher",
+          "title": "Bleichenbacher's RSA PKCS#1 v1.5 Attack",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["bleichenbacher", "rsa", "pkcs1", "oracle-attack"]
+        },
+        {
+          "id": "attack_timing_attacks",
+          "title": "Timing Side-Channel Attacks on Cryptographic Code",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["timing-attack", "side-channel", "constant-time"]
+        },
+        {
+          "id": "attack_weak_rng",
+          "title": "Exploiting Weak Random Number Generators",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["weak-rng", "predictable-randomness", "mt19937"]
+        },
+        {
+          "id": "attack_downgrade",
+          "title": "Protocol Downgrade Attacks: BEAST, POODLE & DROWN",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["downgrade", "beast", "poodle", "drown", "ssl"]
+        },
+        {
+          "id": "crypto_final_quiz",
+          "title": "Cryptography Final Assessment",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "advanced",
+          "tags": ["assessment", "final", "cryptography"]
+        }
+      ]
+    }
+  ]
+}

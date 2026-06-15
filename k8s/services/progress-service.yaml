@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: progress-service
+  namespace: ehacademy
+  labels:
+    app: progress-service
+spec:
+  type: ClusterIP
+  selector:
+    app: progress-service
+  ports:
+    - name: http
+      port: 3002
+      targetPort: 3002
+      protocol: TCP

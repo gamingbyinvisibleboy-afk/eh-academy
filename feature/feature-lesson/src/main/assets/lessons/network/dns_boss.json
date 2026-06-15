@@ -1,0 +1,84 @@
+{
+  "id": "dns_boss",
+  "courseId": "network",
+  "module": "",
+  "order": 6,
+  "title": "DNS Boss",
+  "xpReward": 40,
+  "estimatedMinutes": 5,
+  "difficulty": "beginner",
+  "tags": ["dns"],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_boss_mission",
+      "missionNumber": 1,
+      "objective": "Profile a domain's DNS on your own",
+      "target": "wikipedia.org",
+      "tool": "dig",
+      "durationMin": 5,
+      "xpReward": 40,
+      "briefing": "Boss fight. No walkthrough this time. Your target is wikipedia.org — find its mail server, then its address. Everything you need is already in your hands."
+    },
+    {
+      "type": "Concept",
+      "id": "dns_boss_concept",
+      "title": "Put it all together",
+      "body": "You know A, MX, nslookup and dig. A real recon pass asks two questions of a target: where does its mail go (MX), and what is its address (A). Answer both and you've profiled it."
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_boss_cmd_mx",
+      "prompt": "Stage 1 — find the mail server for wikipedia.org.",
+      "command": "dig +short wikipedia.org MX",
+      "hint": "Which record type is mail? Use dig +short <domain> MX.",
+      "alternateCommands": ["nslookup -type=MX wikipedia.org"]
+    },
+    {
+      "type": "Output",
+      "id": "dns_boss_output_mx",
+      "label": "$ dig +short wikipedia.org MX",
+      "format": "TERMINAL",
+      "text": "10 mx1001.wikimedia.org.\n50 mx2001.wikimedia.org."
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_boss_cmd_a",
+      "prompt": "Stage 2 — now get wikipedia.org's IPv4 address.",
+      "command": "dig +short wikipedia.org A",
+      "hint": "Same tool, A record this time: dig +short wikipedia.org A.",
+      "alternateCommands": ["nslookup wikipedia.org", "dig +short wikipedia.org"]
+    },
+    {
+      "type": "Solution",
+      "id": "dns_boss_solution",
+      "command": "dig +short wikipedia.org MX && dig +short wikipedia.org A",
+      "explanation": "Two questions, two records: MX gives the mail servers (lowest priority first), A gives the IPv4 address. That's a complete first DNS profile of a target."
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_boss_check",
+      "question": "How would you find ANY domain's mail server?",
+      "options": [
+        "dig +short <domain> MX",
+        "ping <domain>",
+        "nslookup -type=A <domain>",
+        "curl <domain>"
+      ],
+      "correctIndex": 0,
+      "explanation": "MX records hold the mail servers; dig +short <domain> MX returns them."
+    },
+    {
+      "type": "Summary",
+      "id": "dns_boss_summary",
+      "heading": "DNS topic complete",
+      "points": [
+        "You can resolve any name with nslookup and dig.",
+        "You can request a specific record: A, AAAA, CNAME, MX.",
+        "You profiled a real domain's mail and address on your own.",
+        "These lookups are the opening move of nearly every recon engagement."
+      ]
+    }
+  ]
+}

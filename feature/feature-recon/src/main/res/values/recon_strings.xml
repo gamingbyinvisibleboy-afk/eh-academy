@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recon_title">Reconnaissance &amp; OSINT</string>
+    <string name="recon_subtitle">Passive &amp; active intelligence gathering</string>
+    <string name="recon_difficulty">Beginner</string>
+    <string name="recon_duration">18 hours</string>
+    <string name="recon_lessons">28 lessons</string>
+    <string name="recon_certificate_title">Certificate of Completion: Reconnaissance &amp; OSINT</string>
+    <string name="recon_quiz_title">Reconnaissance &amp; OSINT Quiz</string>
+    <string name="recon_completion_msg">You have completed the Reconnaissance &amp; OSINT course!</string>
+</resources>

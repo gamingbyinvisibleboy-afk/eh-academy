@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="recon_accent">#00B4D8</color>
+    <color name="recon_container">#00162C</color>
+    <color name="recon_on_surface">#E0F8FF</color>
+    <color name="recon_surface">#111827</color>
+    <color name="recon_surface_variant">#1C2537</color>
+</resources>

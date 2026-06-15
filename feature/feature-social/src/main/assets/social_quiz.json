@@ -1,0 +1,200 @@
+{
+  "courseId": "social",
+  "questions": [
+    {
+      "id": "social_psychology_q1",
+      "question": "[TODO] Question 1 about: Psychology of Social Engineering",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Psychology of Social Engineering question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_psychology_q2",
+      "question": "[TODO] Question 2 about: Psychology of Social Engineering",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Psychology of Social Engineering question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_psychology_q3",
+      "question": "[TODO] Question 3 about: Psychology of Social Engineering",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Psychology of Social Engineering question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_phishing_q1",
+      "question": "[TODO] Question 1 about: Phishing & Spear Phishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Phishing & Spear Phishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_phishing_q2",
+      "question": "[TODO] Question 2 about: Phishing & Spear Phishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Phishing & Spear Phishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_phishing_q3",
+      "question": "[TODO] Question 3 about: Phishing & Spear Phishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Phishing & Spear Phishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_vishing_q1",
+      "question": "[TODO] Question 1 about: Vishing & Smishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Vishing & Smishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_vishing_q2",
+      "question": "[TODO] Question 2 about: Vishing & Smishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Vishing & Smishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_vishing_q3",
+      "question": "[TODO] Question 3 about: Vishing & Smishing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Vishing & Smishing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_pretexting_q1",
+      "question": "[TODO] Question 1 about: Pretexting & Physical Intrusion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Pretexting & Physical Intrusion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_pretexting_q2",
+      "question": "[TODO] Question 2 about: Pretexting & Physical Intrusion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Pretexting & Physical Intrusion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_pretexting_q3",
+      "question": "[TODO] Question 3 about: Pretexting & Physical Intrusion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Pretexting & Physical Intrusion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_opsec_defense_q1",
+      "question": "[TODO] Question 1 about: OPSEC & Defense",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OPSEC & Defense question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_opsec_defense_q2",
+      "question": "[TODO] Question 2 about: OPSEC & Defense",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OPSEC & Defense question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "social_opsec_defense_q3",
+      "question": "[TODO] Question 3 about: OPSEC & Defense",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OPSEC & Defense question.",
+      "difficulty": "medium"
+    }
+  ]
+}

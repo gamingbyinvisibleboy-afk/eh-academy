@@ -1,0 +1,269 @@
+{
+  "id": "social",
+  "title": "Social Engineering",
+  "description": "Master the art and science of human hacking. Learn psychological manipulation techniques, phishing, vishing, pretexting, and physical intrusion tactics used by real-world threat actors.",
+  "version": "1.0.0",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "topics": [
+    {
+      "id": "social_psychology",
+      "title": "Psychology of Social Engineering",
+      "description": "Understand the psychological principles that make social engineering attacks effective.",
+      "lessons": [
+        {
+          "id": "psych_cialdini_principles",
+          "title": "Cialdini's 6 Principles of Influence in SE Attacks",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["cialdini", "influence", "psychology", "persuasion"]
+        },
+        {
+          "id": "psych_cognitive_biases",
+          "title": "Cognitive Biases Exploited by Attackers",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["cognitive-biases", "anchoring", "urgency", "authority"]
+        },
+        {
+          "id": "psych_trust_building",
+          "title": "Trust Building & Rapport Development Techniques",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["trust", "rapport", "social-skills", "manipulation"]
+        },
+        {
+          "id": "psych_emotional_manipulation",
+          "title": "Emotional Manipulation: Fear, Urgency & Greed",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["emotional-manipulation", "fear", "urgency", "greed"]
+        },
+        {
+          "id": "psych_set_intro",
+          "title": "The Social Engineering Toolkit (SET) Overview",
+          "type": "demo",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["set", "social-engineering-toolkit", "overview"]
+        },
+        {
+          "id": "psych_quiz",
+          "title": "Social Engineering Psychology Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": ["assessment", "psychology"]
+        }
+      ]
+    },
+    {
+      "id": "social_phishing",
+      "title": "Phishing & Spear Phishing",
+      "description": "Design and execute email-based phishing campaigns from setup to credential harvesting.",
+      "lessons": [
+        {
+          "id": "phish_email_anatomy",
+          "title": "Anatomy of a Phishing Email: Headers, Links & Attachments",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["phishing", "email-anatomy", "analysis"]
+        },
+        {
+          "id": "phish_spear_phishing",
+          "title": "Spear Phishing: Targeting with LinkedIn & OSINT",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["spear-phishing", "targeting", "linkedin", "osint"]
+        },
+        {
+          "id": "phish_gophish",
+          "title": "Running a Phishing Campaign with GoPhish",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["gophish", "campaign", "tracking", "credential-harvest"]
+        },
+        {
+          "id": "phish_domain_spoofing",
+          "title": "Domain Spoofing: Typosquatting & Homograph Attacks",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["domain-spoofing", "typosquatting", "homograph"]
+        },
+        {
+          "id": "phish_evilginx",
+          "title": "Adversary-in-the-Middle Phishing with Evilginx2",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["evilginx", "aitm", "mfa-bypass", "session-theft"]
+        },
+        {
+          "id": "phish_malicious_docs",
+          "title": "Malicious Documents: Macro-Enabled Office & PDF Exploits",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["malicious-docs", "macros", "office", "pdf"]
+        }
+      ]
+    },
+    {
+      "id": "social_vishing",
+      "title": "Vishing & Smishing",
+      "description": "Conduct voice and SMS-based social engineering attacks.",
+      "lessons": [
+        {
+          "id": "vish_voice_techniques",
+          "title": "Voice Manipulation: Tone, Pace & Authority",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["vishing", "voice", "tone", "authority"]
+        },
+        {
+          "id": "vish_caller_id_spoofing",
+          "title": "Caller ID Spoofing with SpoofCard & VoIP",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["caller-id-spoofing", "spoofcard", "voip"]
+        },
+        {
+          "id": "vish_call_scripts",
+          "title": "Developing Effective Vishing Call Scripts",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["call-scripts", "vishing", "pretexting"]
+        },
+        {
+          "id": "vish_smishing",
+          "title": "SMS Phishing (Smishing): Campaigns & Bypass Techniques",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["smishing", "sms", "phishing", "mobile"]
+        },
+        {
+          "id": "vish_deepfake_audio",
+          "title": "AI Voice Cloning & Deepfake Audio in SE Attacks",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "advanced",
+          "tags": ["deepfake", "voice-cloning", "ai", "impersonation"]
+        }
+      ]
+    },
+    {
+      "id": "social_pretexting",
+      "title": "Pretexting & Physical Intrusion",
+      "description": "Craft believable scenarios and bypass physical security through impersonation.",
+      "lessons": [
+        {
+          "id": "pretext_scenario_design",
+          "title": "Designing Convincing Pretext Scenarios",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["pretexting", "scenarios", "impersonation", "role-play"]
+        },
+        {
+          "id": "pretext_it_helpdesk",
+          "title": "IT Helpdesk Impersonation: Password Reset Attacks",
+          "type": "demo",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["helpdesk-impersonation", "password-reset", "social-engineering"]
+        },
+        {
+          "id": "pretext_vendor_impersonation",
+          "title": "Vendor & Contractor Impersonation for Physical Access",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["vendor-impersonation", "physical-access", "pretexting"]
+        },
+        {
+          "id": "pretext_dumpster_diving",
+          "title": "Dumpster Diving: Information Gathering from Trash",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["dumpster-diving", "physical-recon", "information-gathering"]
+        },
+        {
+          "id": "pretext_shoulder_surfing",
+          "title": "Shoulder Surfing & Eavesdropping Techniques",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["shoulder-surfing", "eavesdropping", "physical"]
+        },
+        {
+          "id": "pretext_quiz",
+          "title": "Pretexting & Physical Intrusion Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "pretexting", "physical"]
+        }
+      ]
+    },
+    {
+      "id": "social_opsec_defense",
+      "title": "OPSEC & Defense",
+      "description": "Understand operational security and how to defend organizations against social engineering.",
+      "lessons": [
+        {
+          "id": "opsec_fundamentals",
+          "title": "Operational Security (OPSEC) for Red Teamers",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["opsec", "anonymity", "attribution", "red-team"]
+        },
+        {
+          "id": "opsec_digital_footprint",
+          "title": "Minimizing Your Digital Footprint & Attack Surface",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["digital-footprint", "privacy", "opsec"]
+        },
+        {
+          "id": "defense_security_awareness",
+          "title": "Building a Security Awareness Training Program",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["security-awareness", "training", "human-firewall"]
+        },
+        {
+          "id": "defense_phishing_simulation",
+          "title": "Running Internal Phishing Simulations for Testing",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["phishing-simulation", "awareness-testing", "gophish"]
+        },
+        {
+          "id": "social_final_quiz",
+          "title": "Social Engineering Final Assessment",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "final", "social-engineering"]
+        }
+      ]
+    }
+  ]
+}

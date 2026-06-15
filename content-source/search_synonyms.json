@@ -1,0 +1,33 @@
+{
+  "_doc": {
+    "what": "Editable concept ontology for library search query expansion.",
+    "why": "Authors search in plain words ('look up a name', 'capture traffic') but the textbooks use technical terms (DNS resolver, packet capture, tcpdump). Each entry maps one concept to the related terms that appear in the books, so a plain query also surfaces the pages that actually teach it. This is the pragmatic semantic layer that works today with no ML.",
+    "how": "book_search.py lowercases the query, and for every concept whose name OR any of its terms appears in the query, it ORs all of that concept's terms into the FTS5 search. Add/extend entries freely — it's just data, append-only is fine. 'practical' marks concepts whose hands-on pages should rank first.",
+    "fields": {
+      "<concept>": "list of related study terms (single words or phrases) the books use for it"
+    }
+  },
+  "concepts": {
+    "dns": ["dns", "domain name system", "name resolution", "resolver", "nslookup", "dig", "name server", "a record", "cname", "mx record", "reverse lookup", "zone transfer"],
+    "ip addressing": ["ip address", "ipv4", "ipv6", "subnet", "subnet mask", "cidr", "netmask", "default gateway", "private address", "dhcp", "loopback"],
+    "routing": ["routing", "router", "routing table", "default route", "hop", "traceroute", "tracert", "next hop", "gateway", "bgp", "ospf"],
+    "ports and services": ["port", "tcp port", "udp port", "well known port", "socket", "listening port", "service", "netstat", "ss command"],
+    "tcp handshake": ["three way handshake", "tcp handshake", "syn", "syn ack", "ack", "sequence number", "tcp connection", "tcp state"],
+    "transport layer": ["tcp", "udp", "transport layer", "segment", "datagram", "flow control", "congestion control", "retransmission", "window size"],
+    "packet capture": ["packet capture", "sniffing", "sniff traffic", "pcap", "tcpdump", "wireshark", "capture traffic", "promiscuous mode", "packet analysis", "protocol analyzer"],
+    "arp": ["arp", "address resolution protocol", "arp cache", "arp table", "arp spoofing", "arp poisoning", "gratuitous arp", "mac address"],
+    "ethernet and link layer": ["ethernet", "link layer", "data link", "frame", "mac address", "switch", "vlan", "mtu", "lan"],
+    "http": ["http", "https", "request", "response", "header", "get request", "post request", "status code", "url", "web server", "curl"],
+    "tls and encryption": ["tls", "ssl", "encryption", "certificate", "public key", "private key", "handshake", "cipher", "openssl", "https"],
+    "scanning": ["port scan", "network scan", "nmap", "host discovery", "ping sweep", "service detection", "banner grabbing", "scan a network"],
+    "reconnaissance": ["reconnaissance", "recon", "osint", "footprinting", "information gathering", "enumeration", "whois", "passive recon"],
+    "firewall": ["firewall", "packet filter", "iptables", "acl", "access control list", "stateful", "deny rule", "allow rule", "netfilter"],
+    "icmp and ping": ["icmp", "ping", "echo request", "echo reply", "ttl", "time to live", "unreachable", "round trip time"],
+    "linux command line": ["command line", "shell", "terminal", "bash", "ls", "cd", "grep", "pipe", "permissions", "chmod", "file system"],
+    "sockets and netcat": ["socket", "netcat", "nc command", "listen", "connect", "bind", "tcp socket", "udp socket", "reverse shell"]
+  },
+  "practical_signals": {
+    "tools": ["nslookup", "dig", "tcpdump", "wireshark", "nmap", "netcat", "ping", "traceroute", "tracert", "curl", "openssl", "iptables", "netstat", "ss", "whois", "arp", "ip", "ifconfig", "host", "grep", "chmod"],
+    "verbs": ["run", "type", "scan", "capture", "sniff", "resolve", "query", "send", "inspect", "configure", "connect", "listen", "analyze", "filter", "trace", "enumerate", "lookup", "ping", "decode", "observe"]
+  }
+}

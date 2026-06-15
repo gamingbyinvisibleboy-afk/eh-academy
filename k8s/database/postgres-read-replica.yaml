@@ -1,0 +1,87 @@
+# Read replica — async streaming replication from primary.
+# Reads are load-balanced across primary + replica in NetworkModule.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: postgres-replica
+  namespace: ehacademy
+  labels:
+    app: postgres
+    role: replica
+spec:
+  serviceName: postgres-replica-service
+  replicas: 1
+  selector:
+    matchLabels:
+      app: postgres
+      role: replica
+  template:
+    metadata:
+      labels:
+        app: postgres
+        role: replica
+    spec:
+      initContainers:
+        - name: init-replica
+          image: postgres:16-alpine
+          command:
+            - bash
+            - "-c"
+            - |
+              until pg_isready -h postgres-service -U ehacademy; do sleep 2; done
+              PGPASSWORD=$POSTGRES_PASSWORD pg_basebackup                 -h postgres-service -U replicator -D /var/lib/postgresql/data                 -P -Xs -R --checkpoint=fast
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: app-secrets, key: POSTGRES_PASSWORD } }
+          volumeMounts:
+            - name: replica-data
+              mountPath: /var/lib/postgresql/data
+      containers:
+        - name: postgres-replica
+          image: postgres:16-alpine
+          ports:
+            - containerPort: 5432
+          env:
+            - name: POSTGRES_DB
+              valueFrom: { configMapKeyRef: { name: app-config, key: POSTGRES_DB } }
+            - name: POSTGRES_USER
+              value: ehacademy
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: app-secrets, key: POSTGRES_PASSWORD } }
+          volumeMounts:
+            - name: replica-data
+              mountPath: /var/lib/postgresql/data
+          resources:
+            requests: { cpu: "300m", memory: "512Mi" }
+            limits:   { cpu: "1",    memory: "1Gi"   }
+          readinessProbe:
+            exec:
+              command: ["pg_isready", "-U", "ehacademy"]
+            initialDelaySeconds: 15
+            periodSeconds: 10
+  volumeClaimTemplates:
+    - metadata:
+        name: replica-data
+      spec:
+        accessModes: [ ReadWriteOnce ]
+        storageClassName: fast-ssd
+        resources:
+          requests:
+            storage: 50Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres-replica-service
+  namespace: ehacademy
+  labels:
+    app: postgres
+    role: replica
+spec:
+  type: ClusterIP
+  selector:
+    app: postgres
+    role: replica
+  ports:
+    - port: 5432
+      targetPort: 5432

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="redteam_title">Red Teaming</string>
+    <string name="redteam_subtitle">Advanced adversary simulation &amp; C2 ops</string>
+    <string name="redteam_difficulty">Advanced</string>
+    <string name="redteam_duration">23 hours</string>
+    <string name="redteam_lessons">33 lessons</string>
+    <string name="redteam_certificate_title">Certificate of Completion: Red Teaming</string>
+    <string name="redteam_quiz_title">Red Teaming Quiz</string>
+    <string name="redteam_completion_msg">You have completed the Red Teaming course!</string>
+</resources>

@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "description": "10-question placement test. 0-3 correct \u2192 start from pentest basics. 4-6 \u2192 network. 7-10 \u2192 advanced.",
+  "questions": [
+    {
+      "id": "pl_01",
+      "question": "What does the acronym 'CIA' stand for in information security?",
+      "options": [
+        "Central Intelligence Agency",
+        "Confidentiality, Integrity, Availability",
+        "Cyber Intelligence Analysis",
+        "Control, Inspect, Audit"
+      ],
+      "correctIndex": 1,
+      "topic": "fundamentals"
+    },
+    {
+      "id": "pl_02",
+      "question": "Which port does SSH listen on by default?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "443"
+      ],
+      "correctIndex": 1,
+      "topic": "networking"
+    },
+    {
+      "id": "pl_03",
+      "question": "What type of attack intercepts communication between two parties without their knowledge?",
+      "options": [
+        "SQL Injection",
+        "Man-in-the-Middle",
+        "DoS",
+        "Brute Force"
+      ],
+      "correctIndex": 1,
+      "topic": "networking"
+    },
+    {
+      "id": "pl_04",
+      "question": "What is the purpose of a 'nmap -sV' scan?",
+      "options": [
+        "SYN stealth scan",
+        "Detect service versions",
+        "Ping sweep",
+        "UDP scan"
+      ],
+      "correctIndex": 1,
+      "topic": "recon"
+    },
+    {
+      "id": "pl_05",
+      "question": "Which SQL injection payload tests for vulnerability?",
+      "options": [
+        "SELECT *",
+        "' OR '1'='1",
+        "DROP TABLE",
+        "INSERT INTO"
+      ],
+      "correctIndex": 1,
+      "topic": "webapp"
+    },
+    {
+      "id": "pl_06",
+      "question": "What does XSS stand for?",
+      "options": [
+        "Cross-Site Scripting",
+        "Cross-Site Request Forgery",
+        "Extensible Style Sheets",
+        "Extended Security Scanning"
+      ],
+      "correctIndex": 0,
+      "topic": "webapp"
+    },
+    {
+      "id": "pl_07",
+      "question": "WPA2 uses which encryption standard?",
+      "options": [
+        "DES",
+        "AES",
+        "RC4",
+        "Blowfish"
+      ],
+      "correctIndex": 1,
+      "topic": "wireless"
+    },
+    {
+      "id": "pl_08",
+      "question": "In Metasploit, what does 'meterpreter' provide?",
+      "options": [
+        "A wordlist",
+        "An advanced in-memory payload with many post-exploitation features",
+        "A network scanner",
+        "A password cracker"
+      ],
+      "correctIndex": 1,
+      "topic": "exploitation"
+    },
+    {
+      "id": "pl_09",
+      "question": "What is 'LSASS' and why do attackers target it?",
+      "options": [
+        "A Linux system service \u2014 stores kernel modules",
+        "Local Security Authority Subsystem Service \u2014 stores credentials in memory on Windows",
+        "A log file \u2014 contains bash history",
+        "A network daemon \u2014 routes DNS queries"
+      ],
+      "correctIndex": 1,
+      "topic": "redteam"
+    },
+    {
+      "id": "pl_10",
+      "question": "What does 'TTPs' stand for in threat intelligence?",
+      "options": [
+        "Tactical Training Procedures",
+        "Tactics, Techniques, and Procedures",
+        "Threat Tracking Protocols",
+        "Trusted Third Parties"
+      ],
+      "correctIndex": 1,
+      "topic": "advanced"
+    }
+  ],
+  "thresholds": {
+    "beginner": {
+      "max_correct": 3,
+      "start_course": "pentest"
+    },
+    "intermediate": {
+      "min_correct": 4,
+      "max_correct": 6,
+      "start_course": "network"
+    },
+    "advanced": {
+      "min_correct": 7,
+      "start_course": "redteam"
+    }
+  }
+}

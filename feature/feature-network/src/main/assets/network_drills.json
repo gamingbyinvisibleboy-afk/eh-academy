@@ -1,0 +1,51 @@
+{
+  "courseId": "network",
+  "drills": [
+    {
+      "id": "nw_d01",
+      "scenario": "Capture all traffic on eth0 interface and save to capture.pcap using tcpdump",
+      "hint": "tcpdump -i ... -w ...",
+      "answer": "tcpdump -i eth0 -w capture.pcap",
+      "acceptAlternatives": [],
+      "explanation": "-i specifies interface, -w writes raw packets to a file for later analysis in Wireshark.",
+      "difficulty": "easy",
+      "xpReward": 15
+    },
+    {
+      "id": "nw_d02",
+      "scenario": "Show the current ARP table on Linux",
+      "hint": "arp or ip neigh",
+      "answer": "arp -n",
+      "acceptAlternatives": [
+        "ip neigh",
+        "ip neighbor"
+      ],
+      "explanation": "arp -n shows ARP cache without hostname resolution. ip neigh is the modern equivalent.",
+      "difficulty": "easy",
+      "xpReward": 10
+    },
+    {
+      "id": "nw_d03",
+      "scenario": "Use hping3 to send a SYN flood to 10.0.0.1 port 80 at maximum speed",
+      "hint": "hping3 --syn --flood ...",
+      "answer": "hping3 --syn --flood -p 80 10.0.0.1",
+      "acceptAlternatives": [],
+      "explanation": "--syn sets SYN flag, --flood sends as fast as possible. Use only on systems you own.",
+      "difficulty": "hard",
+      "xpReward": 25
+    },
+    {
+      "id": "nw_d04",
+      "scenario": "Use netstat to show all listening TCP ports with PIDs on Linux",
+      "hint": "netstat -tlnp or ss -tlnp",
+      "answer": "netstat -tlnp",
+      "acceptAlternatives": [
+        "ss -tlnp",
+        "ss -tlnp"
+      ],
+      "explanation": "-t=TCP, -l=listening, -n=numeric, -p=show PID. ss is the modern replacement for netstat.",
+      "difficulty": "easy",
+      "xpReward": 10
+    }
+  ]
+}

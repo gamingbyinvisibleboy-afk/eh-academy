@@ -1,0 +1,92 @@
+{
+  "id": "dns_dig",
+  "courseId": "network",
+  "module": "",
+  "order": 4,
+  "title": "Dig deeper",
+  "xpReward": 15,
+  "estimatedMinutes": 5,
+  "difficulty": "beginner",
+  "tags": ["dns"],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_dig_mission",
+      "missionNumber": 1,
+      "objective": "Query exactly the record you want",
+      "target": "google.com",
+      "tool": "dig",
+      "durationMin": 5,
+      "xpReward": 15,
+      "briefing": "Time to graduate to the pro tool. nslookup gets you started — dig is what real testers live in: sharper output, scriptable, any record type.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "Concept",
+      "id": "dns_dig_concept",
+      "title": "Query exactly the record you want",
+      "body": "dig +short gives you just the answer — perfect for scripts. Add a record type to ask for exactly that: 'dig +short google.com MX'. Drop +short and dig shows the full response: the question, the answer, and which server replied.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "Output",
+      "id": "dns_dig_output",
+      "label": "$ dig +short google.com MX",
+      "format": "TERMINAL",
+      "text": "10 smtp.google.com.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_dig_cmd",
+      "prompt": "Your turn: get just the IPv4 (A record) of github.com.",
+      "command": "dig +short github.com A",
+      "hint": "dig +short github.com A",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "Tip",
+      "id": "dns_dig_tip",
+      "text": "Want to watch a name resolve from the root servers all the way down? Try 'dig +trace google.com' — it shows every step of the delegation chain. Great for debugging a stubborn DNS problem."
+    },
+    {
+      "type": "RealWorld",
+      "id": "dns_dig_realworld",
+      "scenario": "A recon script loops over a list of subdomains, runs 'dig +short' on each, and pipes the clean IPs straight into the next tool — hundreds per minute, no parsing noise.",
+      "relevance": "Because +short prints only the answer, dig drops cleanly into pipelines. That's why automated recon and monitoring tools reach for dig, not nslookup.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "Why",
+      "id": "dns_dig_why",
+      "body": "dig is the recon tool of choice — scriptable, precise, and it shows the full DNS response when you need it.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_dig_check",
+      "question": "What does +short do?",
+      "options": [
+        "Trims output to just the answer",
+        "Speeds up the query",
+        "Hides errors",
+        "Uses a faster server"
+      ],
+      "correctIndex": 0,
+      "explanation": "+short strips dig down to the answer line(s) — ideal for scripts.",
+      "source": { "book": "BOOK.STEVENS_TCPIP_V1", "pages": "290-296" }
+    },
+    {
+      "type": "Summary",
+      "id": "dns_dig_summary",
+      "heading": "Key Takeaways",
+      "points": [
+        "dig +short <domain> <TYPE> returns just the answer you asked for.",
+        "Drop +short for the full response; add +trace to follow the delegation chain.",
+        "dig is scriptable and pipeline-friendly — the pro's recon default.",
+        "Same job as nslookup, sharper output and finer control."
+      ]
+    }
+  ]
+}

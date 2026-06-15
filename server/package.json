@@ -1,0 +1,12 @@
+{
+  "name": "ehacademy-server",
+  "private": true,
+  "scripts": {
+    "test:all": "for d in auth-service progress-service leaderboard-service purchase-service config-service content-service notification-service; do echo \"=== $d ==\" && cd $d && npm test; cd ..; done",
+    "install:all": "for d in auth-service progress-service leaderboard-service purchase-service config-service content-service notification-service event-bus; do (cd $d && npm install); done",
+    "lint": "eslint */src/**/*.js"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}

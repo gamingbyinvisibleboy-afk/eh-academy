@@ -1,0 +1,308 @@
+{
+  "id": "forensics",
+  "title": "Digital Forensics",
+  "description": "Learn to collect, preserve, and analyze digital evidence from computers, mobile devices, and networks. Master the tools and methodologies used by professional digital forensic investigators.",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "prerequisites": ["linux_fundamentals", "networking_basics"],
+  "topics": [
+    {
+      "id": "forensics_fundamentals",
+      "title": "Forensics Fundamentals",
+      "description": "Understand digital forensics principles, legal requirements, and the investigation process.",
+      "lessons": [
+        {
+          "id": "df_intro",
+          "title": "Introduction to Digital Forensics & Its Legal Framework",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["forensics", "legal", "overview", "chain-of-custody"]
+        },
+        {
+          "id": "df_chain_of_custody",
+          "title": "Chain of Custody: Documentation & Evidence Handling",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["chain-of-custody", "documentation", "evidence"]
+        },
+        {
+          "id": "df_forensic_process",
+          "title": "The Digital Forensic Investigation Process",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["process", "methodology", "investigation-steps"]
+        },
+        {
+          "id": "df_autopsy_intro",
+          "title": "Autopsy & Sleuth Kit: Open-Source Forensic Platform",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "beginner",
+          "tags": ["autopsy", "sleuth-kit", "forensic-tools"]
+        },
+        {
+          "id": "df_write_blockers",
+          "title": "Hardware & Software Write Blockers",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["write-blockers", "evidence-preservation", "hardware"]
+        },
+        {
+          "id": "df_fundamentals_quiz",
+          "title": "Forensics Fundamentals Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": ["assessment", "fundamentals"]
+        }
+      ]
+    },
+    {
+      "id": "forensics_acquisition",
+      "title": "Evidence Acquisition",
+      "description": "Create forensically sound images of storage media and volatile memory.",
+      "lessons": [
+        {
+          "id": "acq_disk_imaging",
+          "title": "Disk Imaging with dd, dcfldd & FTK Imager",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "beginner",
+          "tags": ["disk-imaging", "dd", "ftk-imager", "dcfldd"]
+        },
+        {
+          "id": "acq_hash_verification",
+          "title": "MD5/SHA256 Hash Verification for Evidence Integrity",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["hashing", "md5", "sha256", "integrity"]
+        },
+        {
+          "id": "acq_live_acquisition",
+          "title": "Live Forensic Acquisition from Running Systems",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["live-acquisition", "volatile-data", "running-system"]
+        },
+        {
+          "id": "acq_mobile_forensics",
+          "title": "Mobile Device Acquisition with Cellebrite UFED",
+          "type": "demo",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["mobile-forensics", "cellebrite", "android", "ios"]
+        },
+        {
+          "id": "acq_cloud_forensics",
+          "title": "Cloud Evidence Collection: AWS, Azure & Google Cloud",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["cloud-forensics", "aws", "azure", "logs"]
+        }
+      ]
+    },
+    {
+      "id": "forensics_filesystem",
+      "title": "File System Analysis",
+      "description": "Analyze FAT, NTFS, and ext4 file systems to recover deleted files and artifacts.",
+      "lessons": [
+        {
+          "id": "fs_ntfs_deep_dive",
+          "title": "NTFS Internals: MFT, USN Journal & ADS",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["ntfs", "mft", "usn-journal", "ads"]
+        },
+        {
+          "id": "fs_deleted_file_recovery",
+          "title": "Deleted File Recovery with PhotoRec & Scalpel",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["file-recovery", "photorec", "scalpel", "carving"]
+        },
+        {
+          "id": "fs_registry_analysis",
+          "title": "Windows Registry Forensics with RegRipper",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["registry", "regripper", "windows-forensics", "artifacts"]
+        },
+        {
+          "id": "fs_browser_artifacts",
+          "title": "Browser Forensics: History, Cache & Cookies",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["browser-forensics", "history", "cache", "sqlite"]
+        },
+        {
+          "id": "fs_timeline_analysis",
+          "title": "Timeline Analysis with Plaso & log2timeline",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["timeline", "plaso", "log2timeline", "super-timeline"]
+        },
+        {
+          "id": "fs_quiz",
+          "title": "File System Analysis Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "filesystem"]
+        }
+      ]
+    },
+    {
+      "id": "forensics_memory",
+      "title": "Memory Forensics",
+      "description": "Extract and analyze volatile memory to uncover malware, credentials, and processes.",
+      "lessons": [
+        {
+          "id": "mem_volatility_intro",
+          "title": "Volatility 3: The Memory Forensics Framework",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["volatility", "memory-forensics", "framework"]
+        },
+        {
+          "id": "mem_process_analysis",
+          "title": "Process Tree Analysis & Malware Detection",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["process-analysis", "malware", "process-tree"]
+        },
+        {
+          "id": "mem_network_connections",
+          "title": "Extracting Network Connections from Memory Dumps",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["network-connections", "memory", "volatility"]
+        },
+        {
+          "id": "mem_credential_extraction",
+          "title": "Credential Extraction from LSASS Memory",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["lsass", "credentials", "memory-extraction", "mimikatz"]
+        },
+        {
+          "id": "mem_rootkit_detection",
+          "title": "Rootkit & Injection Detection in Memory",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["rootkit", "injection", "memory-analysis", "evasion"]
+        }
+      ]
+    },
+    {
+      "id": "forensics_network",
+      "title": "Network Forensics",
+      "description": "Analyze network traffic captures to reconstruct attacks and identify exfiltration.",
+      "lessons": [
+        {
+          "id": "netfor_pcap_analysis",
+          "title": "PCAP Analysis with Wireshark & NetworkMiner",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["pcap", "wireshark", "networkminer", "traffic-analysis"]
+        },
+        {
+          "id": "netfor_zeek",
+          "title": "Network Log Analysis with Zeek (formerly Bro)",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["zeek", "bro", "network-logs", "analysis"]
+        },
+        {
+          "id": "netfor_ioc_extraction",
+          "title": "Extracting IOCs from Network Traffic",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["ioc", "indicators", "network-forensics", "extraction"]
+        },
+        {
+          "id": "netfor_email_forensics",
+          "title": "Email Header Analysis & Phishing Investigation",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["email-forensics", "headers", "phishing", "investigation"]
+        },
+        {
+          "id": "netfor_c2_detection",
+          "title": "C2 Traffic Detection & Beaconing Analysis",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["c2-detection", "beaconing", "threat-hunting"]
+        }
+      ]
+    },
+    {
+      "id": "forensics_reporting",
+      "title": "Report Writing",
+      "description": "Document forensic findings in court-admissible reports for legal proceedings.",
+      "lessons": [
+        {
+          "id": "report_types",
+          "title": "Types of Forensic Reports: Technical vs Executive",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["reporting", "types", "audience"]
+        },
+        {
+          "id": "report_evidence_documentation",
+          "title": "Evidence Documentation Standards & Best Practices",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["documentation", "standards", "best-practices"]
+        },
+        {
+          "id": "report_expert_witness",
+          "title": "Expert Witness Testimony Preparation",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["expert-witness", "court", "testimony"]
+        },
+        {
+          "id": "report_case_study",
+          "title": "Case Study: Writing a Complete Forensic Report",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "intermediate",
+          "tags": ["case-study", "report-writing", "practical"]
+        },
+        {
+          "id": "forensics_final_quiz",
+          "title": "Digital Forensics Final Assessment",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "final", "forensics"]
+        }
+      ]
+    }
+  ]
+}

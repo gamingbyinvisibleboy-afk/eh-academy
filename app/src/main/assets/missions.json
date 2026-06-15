@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "missions": [
+    {
+      "id": "mission_01_first_scan",
+      "title": "The Target",
+      "description": "You've been hired to pentest a small company. Start with basic reconnaissance.",
+      "difficulty": "beginner",
+      "courseId": "pentest",
+      "icon": "\ud83c\udfaf",
+      "xpReward": 100,
+      "unlockXp": 0,
+      "steps": [
+        {
+          "id": "s1",
+          "type": "story",
+          "text": "A client hired you to find vulnerabilities in their network. Your target is 192.168.10.0/24. Where do you start?",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "text": "What's your first step as a pentester?",
+          "options": [
+            "Start exploiting immediately",
+            "Gather scope and permissions (Rules of Engagement)",
+            "Post on social media about the target",
+            "Run a DDoS to test availability"
+          ],
+          "correctOption": 1,
+          "hint": "Legal authorization always comes first.",
+          "xpReward": 20
+        },
+        {
+          "id": "s3",
+          "type": "story",
+          "text": "Good. You have written permission. Now you scan the network. You discover a host at 192.168.10.5 running an old FTP server (vsftpd 2.3.4).",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s4",
+          "type": "quiz",
+          "text": "vsftpd 2.3.4 is infamous for which type of vulnerability?",
+          "options": [
+            "SQL Injection",
+            "Backdoor inserted by an attacker in the source code",
+            "Buffer overflow in auth",
+            "Weak default password"
+          ],
+          "correctOption": 1,
+          "hint": "This was a supply chain attack on the source code.",
+          "xpReward": 30
+        },
+        {
+          "id": "s5",
+          "type": "story",
+          "text": "Correct! vsftpd 2.3.4 contains a backdoor that opens a shell on port 6200 when a username containing ':)' is sent. You've found your entry point. Mission complete!",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 50
+        }
+      ]
+    },
+    {
+      "id": "mission_02_web_breach",
+      "title": "The Login Page",
+      "description": "A web application has a login form. Something's off about how it handles input.",
+      "difficulty": "beginner",
+      "courseId": "webapp",
+      "icon": "\ud83d\udd77",
+      "xpReward": 120,
+      "unlockXp": 100,
+      "steps": [
+        {
+          "id": "s1",
+          "type": "story",
+          "text": "The target is a login page at http://corp.target.local/admin. Normal credentials don't work. You notice the URL shows ?id=1 on the dashboard after login attempts.",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "text": "The ?id=1 parameter looks interesting. What do you try first?",
+          "options": [
+            "Ignore it \u2014 it's just cosmetic",
+            "Try ?id=1' to check for SQL injection",
+            "Change it to ?id=999 and give up",
+            "Report it without testing"
+          ],
+          "correctOption": 1,
+          "hint": "A single quote breaks SQL syntax if the input is not sanitized.",
+          "xpReward": 20
+        },
+        {
+          "id": "s3",
+          "type": "quiz",
+          "text": "You get a database error when adding a quote. This confirms SQL injection. What's the next step?",
+          "options": [
+            "Stop \u2014 you proved the point",
+            "Use UNION SELECT to enumerate database tables",
+            "Delete the database immediately",
+            "Change the admin password"
+          ],
+          "correctOption": 1,
+          "hint": "UNION SELECT lets you read data from other tables.",
+          "xpReward": 30
+        },
+        {
+          "id": "s4",
+          "type": "story",
+          "text": "You extract the users table and find admin credentials stored as MD5 hashes. The hash for admin is: 5f4dcc3b5aa765d61d8327deb882cf99",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s5",
+          "type": "quiz",
+          "text": "5f4dcc3b5aa765d61d8327deb882cf99 is the MD5 of which common password?",
+          "options": [
+            "admin",
+            "password",
+            "12345",
+            "letmein"
+          ],
+          "correctOption": 1,
+          "hint": "MD5 of 'password' \u2014 never use this!",
+          "xpReward": 40
+        },
+        {
+          "id": "s6",
+          "type": "story",
+          "text": "You've logged in as admin using 'password'. The client will need to: hash passwords with bcrypt, sanitize all SQL input, and enforce strong password policies. Mission complete!",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 30
+        }
+      ]
+    },
+    {
+      "id": "mission_03_osint_target",
+      "title": "Ghost Hunt",
+      "description": "Find as much public information about a fictional target company as possible using only OSINT.",
+      "difficulty": "intermediate",
+      "courseId": "recon",
+      "icon": "\ud83d\udd0d",
+      "xpReward": 150,
+      "unlockXp": 300,
+      "steps": [
+        {
+          "id": "s1",
+          "type": "story",
+          "text": "Target: Nexus Dynamics Corp. You have no access \u2014 only the internet. What tools do you reach for?",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "text": "Which combination gives you the most OSINT coverage?",
+          "options": [
+            "Just Google",
+            "theHarvester + Shodan + LinkedIn + WHOIS",
+            "Only social media",
+            "Just ping the domain"
+          ],
+          "correctOption": 1,
+          "hint": "Good OSINT uses multiple sources: email harvesting, internet-facing services, employee info, and domain data.",
+          "xpReward": 30
+        },
+        {
+          "id": "s3",
+          "type": "quiz",
+          "text": "You find an employee's LinkedIn: 'Senior DevOps @ Nexus \u2014 AWS, Jenkins, Kubernetes'. Why is this valuable to an attacker?",
+          "options": [
+            "It isn't \u2014 LinkedIn is public harmlessly",
+            "It reveals their tech stack, making targeted attacks easier",
+            "It shows their salary",
+            "It has nothing to do with security"
+          ],
+          "correctOption": 1,
+          "hint": "Tech stack info enables targeted CVE research.",
+          "xpReward": 40
+        },
+        {
+          "id": "s4",
+          "type": "quiz",
+          "text": "WHOIS shows nexusdynamics.com expires in 3 weeks. What attack could this enable?",
+          "options": [
+            "SQL Injection",
+            "Domain hijacking \u2014 register it when it expires",
+            "Phishing emails",
+            "ARP spoofing"
+          ],
+          "correctOption": 1,
+          "hint": "Expired domains can be re-registered by attackers to intercept email and web traffic.",
+          "xpReward": 50
+        },
+        {
+          "id": "s5",
+          "type": "story",
+          "text": "Excellent OSINT tradecraft. You've mapped their tech stack, employee names, email format (firstname.lastname@nexusdynamics.com), and found an expiring domain. This intelligence would inform a full engagement. Mission complete!",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 30
+        }
+      ]
+    },
+    {
+      "id": "mission_04_wifi_crack",
+      "title": "The Coffee Shop",
+      "description": "You're testing the security of a client's cafe WiFi network. They gave you written authorization.",
+      "difficulty": "intermediate",
+      "courseId": "wireless",
+      "icon": "\ud83d\udce1",
+      "xpReward": 130,
+      "unlockXp": 500,
+      "steps": [
+        {
+          "id": "s1",
+          "type": "story",
+          "text": "The client's WiFi uses WPA2-PSK. You need to test if the password can be cracked. You have a laptop with a wireless adapter that supports monitor mode.",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "text": "What's the correct sequence to capture a WPA2 handshake?",
+          "options": [
+            "Connect to the network and use Wireshark",
+            "Put adapter in monitor mode \u2192 find target AP \u2192 capture handshake \u2192 deauth a client to force reconnect",
+            "Just use aircrack-ng directly",
+            "Guess the password"
+          ],
+          "correctOption": 1,
+          "hint": "You need the 4-way handshake, which only happens during a client connection.",
+          "xpReward": 40
+        },
+        {
+          "id": "s3",
+          "type": "quiz",
+          "text": "Why do you send a deauthentication frame during WPA2 handshake capture?",
+          "options": [
+            "To block the WiFi for everyone",
+            "To force a client to reconnect, triggering a new handshake",
+            "To crash the router",
+            "To get the PSK directly"
+          ],
+          "correctOption": 1,
+          "hint": "Deauth kicks a client off, forcing them to re-authenticate and produce a new handshake.",
+          "xpReward": 40
+        },
+        {
+          "id": "s4",
+          "type": "story",
+          "text": "You captured the handshake. Now you run aircrack-ng with rockyou.txt... 45 seconds later: KEY FOUND! [ CafeWiFi2024 ]. A simple dictionary word with a year \u2014 classic weak password.",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s5",
+          "type": "quiz",
+          "text": "What should the client do to properly secure their WiFi?",
+          "options": [
+            "Change to WEP",
+            "Use WPA3 with a long random passphrase (20+ chars) and enable PMF",
+            "Keep WPA2 with a stronger password is enough",
+            "Disable WiFi entirely"
+          ],
+          "correctOption": 1,
+          "hint": "WPA3 adds SAE (Simultaneous Authentication of Equals) which resists offline dictionary attacks.",
+          "xpReward": 50
+        }
+      ]
+    },
+    {
+      "id": "mission_05_memory_forensics",
+      "title": "The Infected Machine",
+      "description": "A Windows workstation was behaving strangely. You have a memory dump. Find the malware.",
+      "difficulty": "advanced",
+      "courseId": "forensics",
+      "icon": "\ud83d\udd2c",
+      "xpReward": 200,
+      "unlockXp": 1000,
+      "steps": [
+        {
+          "id": "s1",
+          "type": "story",
+          "text": "You receive mem.raw \u2014 a 4GB memory dump from a suspected compromised Windows 10 machine. The user reported the CPU was at 100% with no visible reason.",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s2",
+          "type": "quiz",
+          "text": "Which Volatility command lists all running processes to find unusual ones?",
+          "options": [
+            "windows.cmdline",
+            "windows.pslist",
+            "windows.netscan",
+            "windows.dlllist"
+          ],
+          "correctOption": 1,
+          "hint": "pslist walks the EPROCESS doubly-linked list to show all processes.",
+          "xpReward": 40
+        },
+        {
+          "id": "s3",
+          "type": "story",
+          "text": "You spot: svchost.exe (PID 3812) running from C:\\Users\\user\\AppData\\Roaming\\svchost.exe \u2014 NOT the normal System32 location. This is a red flag.",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 0
+        },
+        {
+          "id": "s4",
+          "type": "choice",
+          "text": "Legitimate svchost.exe should live where?",
+          "options": [
+            "C:\\Users\\user\\AppData",
+            "C:\\Windows\\System32\\svchost.exe",
+            "C:\\Program Files\\svchost.exe",
+            "C:\\Temp\\svchost.exe"
+          ],
+          "correctOption": 1,
+          "hint": "All legitimate Windows system binaries live in System32.",
+          "xpReward": 40
+        },
+        {
+          "id": "s5",
+          "type": "quiz",
+          "text": "You run windows.netscan and see PID 3812 has a connection to 185.220.101.1:443. What should you check next?",
+          "options": [
+            "Ignore it \u2014 HTTPS is normal",
+            "Look up 185.220.101.1 in threat intel databases \u2014 it may be a C2 server",
+            "Delete the memory dump",
+            "Reboot the machine immediately"
+          ],
+          "correctOption": 1,
+          "hint": "Unusual outbound connections from suspicious PIDs often indicate C2 (Command & Control) communication.",
+          "xpReward": 60
+        },
+        {
+          "id": "s6",
+          "type": "story",
+          "text": "The IP is listed as a Tor exit node used by multiple C2 frameworks. The malware spoofed svchost.exe and established persistence via AppData. IOCs documented, system isolated. Mission complete!",
+          "options": [],
+          "correctOption": -1,
+          "hint": "",
+          "xpReward": 60
+        }
+      ]
+    }
+  ]
+}

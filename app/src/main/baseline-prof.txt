@@ -1,0 +1,25 @@
+# Baseline profile for EH Academy
+# Generated manually — replace with Macrobenchmark-generated profile before release
+# Format: https://developer.android.com/topic/performance/baselineprofiles
+
+# Critical startup path
+Lcom/ethicalhacking/app/MainActivity;
+Lcom/ethicalhacking/app/EthicalHackingApplication;
+Lcom/ethicalhacking/app/navigation/AppNavGraphKt;
+
+# Compose runtime — always hot-path
+Landroidx/compose/runtime/Composer;
+Landroidx/compose/runtime/ComposerImpl;
+Landroidx/compose/ui/platform/AndroidComposeView;
+
+# Home screen
+Lcom/ethicalhacking/feature/home/HomeScreenKt;
+Lcom/ethicalhacking/feature/home/HomeViewModel;
+Lcom/ethicalhacking/core/ui/components/CourseCardKt;
+Lcom/ethicalhacking/core/ui/components/StreakBannerKt;
+Lcom/ethicalhacking/core/ui/components/DailyGoalRingKt;
+
+# Database startup
+Lcom/ethicalhacking/core/database/EHDatabase;
+Lcom/ethicalhacking/core/gamification/repository/GamificationRepository;
+Lcom/ethicalhacking/core/datastore/UserPreferencesRepository;

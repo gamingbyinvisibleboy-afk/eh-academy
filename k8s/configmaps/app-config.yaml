@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: ehacademy
+data:
+  NODE_ENV: production
+  LOG_LEVEL: info
+  POSTGRES_HOST: postgres-service
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: ehacademy
+  REDIS_HOST: redis-service
+  REDIS_PORT: "6379"
+  POSTGRES_REPLICA_HOST: postgres-replica-service
+  POSTGRES_REPLICA_PORT: "5432"
+  PGBOUNCER_HOST: pgbouncer-service
+  PGBOUNCER_PORT: "5432"
+  # Set to "true" to route all writes through PgBouncer
+  USE_PGBOUNCER: "true"
+  CONTENT_BASE_URL: "https://content.ehacademy.app"
+  RATE_LIMIT_WINDOW_MS: "60000"
+  RATE_LIMIT_MAX: "100"

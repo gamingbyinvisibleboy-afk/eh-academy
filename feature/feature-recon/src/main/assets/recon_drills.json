@@ -1,0 +1,47 @@
+{
+  "courseId": "recon",
+  "drills": [
+    {
+      "id": "rc_d01",
+      "scenario": "Use theHarvester to gather emails from example.com using Google source, limit 200 results",
+      "hint": "theHarvester -d ... -b google",
+      "answer": "theHarvester -d example.com -b google -l 200",
+      "acceptAlternatives": [],
+      "explanation": "theHarvester collects emails, names, hosts from public sources. -d=domain, -b=source, -l=limit.",
+      "difficulty": "easy",
+      "xpReward": 15
+    },
+    {
+      "id": "rc_d02",
+      "scenario": "Find all subdomains of target.com using subfinder",
+      "hint": "subfinder -d ...",
+      "answer": "subfinder -d target.com",
+      "acceptAlternatives": [],
+      "explanation": "subfinder is a passive subdomain discovery tool using various online sources.",
+      "difficulty": "easy",
+      "xpReward": 15
+    },
+    {
+      "id": "rc_d03",
+      "scenario": "Use whois to look up registration info for google.com",
+      "hint": "whois ...",
+      "answer": "whois google.com",
+      "acceptAlternatives": [],
+      "explanation": "whois queries domain registration databases for owner, registrar, and date info.",
+      "difficulty": "easy",
+      "xpReward": 10
+    },
+    {
+      "id": "rc_d04",
+      "scenario": "Use nmap to find all live hosts in the 192.168.1.0/24 subnet (ping scan only, no port scan)",
+      "hint": "nmap -sn ...",
+      "answer": "nmap -sn 192.168.1.0/24",
+      "acceptAlternatives": [
+        "nmap -sP 192.168.1.0/24"
+      ],
+      "explanation": "-sn disables port scan \u2014 only sends ping probes to discover live hosts.",
+      "difficulty": "medium",
+      "xpReward": 20
+    }
+  ]
+}

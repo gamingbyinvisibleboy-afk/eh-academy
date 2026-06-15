@@ -1,0 +1,103 @@
+{
+  "id": "dns_record_types",
+  "courseId": "network",
+  "module": "",
+  "order": 3,
+  "title": "A, CNAME & MX records",
+  "xpReward": 15,
+  "estimatedMinutes": 5,
+  "difficulty": "beginner",
+  "tags": ["dns"],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_record_types_mission",
+      "missionNumber": 1,
+      "objective": "Know what DNS actually returns",
+      "target": "google.com",
+      "tool": "nslookup",
+      "durationMin": 5,
+      "xpReward": 15,
+      "briefing": "One name hides many secrets. A domain stores not just an address but its mail servers, its aliases, and more. Learn to ask for exactly the record you want.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "Concept",
+      "id": "dns_record_types_concept",
+      "title": "One name, many record types",
+      "body": "DNS stores different kinds of records under the same name. The four you'll use constantly: A = the IPv4 address. AAAA = the IPv6 address. CNAME = an alias pointing to another name. MX = the mail server. Ask for the wrong type and you'll miss what you're after.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "Output",
+      "id": "dns_record_types_table",
+      "label": "The four records you'll use most",
+      "format": "TABLE",
+      "text": "TYPE  | MEANING            | EXAMPLE ANSWER\nA     | IPv4 address       | 142.251.37.142\nAAAA  | IPv6 address       | 2a00:1450:4019:819::200e\nCNAME | alias -> real name | www -> ghs.googlehosted.com\nMX    | mail server        | 10 smtp.google.com",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "Output",
+      "id": "dns_record_types_output",
+      "label": "$ nslookup -type=MX google.com",
+      "format": "TERMINAL",
+      "text": "google.com\tmail exchanger = 10 smtp.google.com.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_record_types_cmd",
+      "prompt": "Ask DNS for google.com's mail server — request the MX record.",
+      "command": "nslookup -type=MX google.com",
+      "hint": "nslookup -type=MX google.com",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "RealWorld",
+      "id": "dns_record_types_realworld",
+      "scenario": "A tester runs one MX lookup. The answer is 'aspmx.l.google.com' — instantly revealing the company runs Google Workspace. Another target returns 'mail.protection.outlook.com': that's Microsoft 365.",
+      "relevance": "Record types are a recon goldmine: MX exposes the mail provider, CNAME exposes which CDN or SaaS a service hides behind — all without touching a single one of the target's servers.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "Tip",
+      "id": "dns_record_types_tip",
+      "text": "The number before an MX server (e.g. '10 smtp.google.com') is its priority — lower wins. Mail tries the lowest-numbered server first and falls back to higher ones."
+    },
+    {
+      "type": "Why",
+      "id": "dns_record_types_why",
+      "body": "Picking the right record type is how you find a target's real servers — especially mail (MX) and the aliases (CNAME) that reveal hidden infrastructure.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_record_types_check",
+      "question": "Which record type points to a domain's mail server?",
+      "options": ["MX", "A", "CNAME", "AAAA"],
+      "correctIndex": 0,
+      "explanation": "MX = Mail eXchanger.",
+      "source": { "book": "BOOK.TANENBAUM_CN5", "pages": "616-619" }
+    },
+    {
+      "type": "TextQuestion",
+      "id": "dns_record_types_check2",
+      "question": "Which record type is an ALIAS that points one name at another? (4 letters)",
+      "correctAnswer": "CNAME",
+      "caseSensitive": false,
+      "hint": "It stands for Canonical NAME."
+    },
+    {
+      "type": "Summary",
+      "id": "dns_record_types_summary",
+      "heading": "Key Takeaways",
+      "points": [
+        "A = IPv4, AAAA = IPv6, CNAME = alias, MX = mail server.",
+        "Request a type with nslookup -type=MX <domain>.",
+        "MX priority is lowest-number-first.",
+        "Choosing the right record type maps a target without touching its servers."
+      ]
+    }
+  ]
+}

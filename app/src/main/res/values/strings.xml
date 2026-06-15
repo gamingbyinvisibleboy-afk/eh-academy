@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">EH Academy</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_path">Path</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_achievements">Achievements</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_review">Review</string>
+    <string name="nav_drill">Drills</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_start">Start</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_submit">Submit</string>
+
+    <!-- Gamification -->
+    <string name="streak_at_risk">Streak at risk!</string>
+    <string name="streak_format">%d day streak</string>
+    <string name="xp_earned_format">+%d XP</string>
+    <string name="hearts_refill_format">+1 in %dm</string>
+    <string name="level_up_title">Level Up!</string>
+    <string name="level_up_body">You reached %s</string>
+
+    <!-- Notifications -->
+    <string name="notif_streak_title">🔥 Streak at risk!</string>
+    <string name="notif_streak_body">Study for 5 minutes to keep your streak alive.</string>
+    <string name="notif_hearts_title">❤️ Hearts refilled!</string>
+    <string name="notif_hearts_body">Your hearts are full. Time to continue learning!</string>
+    <string name="notif_league_title">🏆 League results</string>
+    <string name="notif_challenges_title">⚡ New daily challenges</string>
+    <string name="notif_challenges_body">New challenges are waiting for you today!</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_start">Start Hacking</string>
+    <string name="onboarding_goal_title">Set your daily goal</string>
+
+    <!-- Errors -->
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_not_enough_xp">Not enough XP</string>
+</resources>

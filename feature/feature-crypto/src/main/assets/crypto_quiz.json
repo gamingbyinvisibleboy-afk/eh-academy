@@ -1,0 +1,239 @@
+{
+  "courseId": "crypto",
+  "questions": [
+    {
+      "id": "crypto_fundamentals_q1",
+      "question": "[TODO] Question 1 about: Cryptography Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptography Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_fundamentals_q2",
+      "question": "[TODO] Question 2 about: Cryptography Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptography Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_fundamentals_q3",
+      "question": "[TODO] Question 3 about: Cryptography Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptography Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_symmetric_q1",
+      "question": "[TODO] Question 1 about: Symmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Symmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_symmetric_q2",
+      "question": "[TODO] Question 2 about: Symmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Symmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_symmetric_q3",
+      "question": "[TODO] Question 3 about: Symmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Symmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_asymmetric_q1",
+      "question": "[TODO] Question 1 about: Asymmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Asymmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_asymmetric_q2",
+      "question": "[TODO] Question 2 about: Asymmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Asymmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_asymmetric_q3",
+      "question": "[TODO] Question 3 about: Asymmetric Encryption",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Asymmetric Encryption question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_hashing_q1",
+      "question": "[TODO] Question 1 about: Hashing & Integrity",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Hashing & Integrity question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_hashing_q2",
+      "question": "[TODO] Question 2 about: Hashing & Integrity",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Hashing & Integrity question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_hashing_q3",
+      "question": "[TODO] Question 3 about: Hashing & Integrity",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Hashing & Integrity question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_pki_q1",
+      "question": "[TODO] Question 1 about: PKI & Certificates",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this PKI & Certificates question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_pki_q2",
+      "question": "[TODO] Question 2 about: PKI & Certificates",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this PKI & Certificates question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_pki_q3",
+      "question": "[TODO] Question 3 about: PKI & Certificates",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this PKI & Certificates question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_attacks_q1",
+      "question": "[TODO] Question 1 about: Cryptographic Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptographic Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_attacks_q2",
+      "question": "[TODO] Question 2 about: Cryptographic Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptographic Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "crypto_attacks_q3",
+      "question": "[TODO] Question 3 about: Cryptographic Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Cryptographic Attacks question.",
+      "difficulty": "medium"
+    }
+  ]
+}

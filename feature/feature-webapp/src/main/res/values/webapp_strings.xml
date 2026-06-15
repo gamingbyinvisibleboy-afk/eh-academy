@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="webapp_title">Web App Security</string>
+    <string name="webapp_subtitle">OWASP Top 10 &amp; advanced web exploitation</string>
+    <string name="webapp_difficulty">Intermediate</string>
+    <string name="webapp_duration">27 hours</string>
+    <string name="webapp_lessons">39 lessons</string>
+    <string name="webapp_certificate_title">Certificate of Completion: Web App Security</string>
+    <string name="webapp_quiz_title">Web App Security Quiz</string>
+    <string name="webapp_completion_msg">You have completed the Web App Security course!</string>
+</resources>

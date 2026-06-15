@@ -1,0 +1,371 @@
+{
+  "id": "webapp",
+  "title": "Web App Security",
+  "description": "Master web application security testing from the OWASP Top 10 to advanced exploitation techniques. Learn to find and exploit SQL injection, XSS, authentication flaws, and API vulnerabilities.",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "prerequisites": ["networking_basics", "http_fundamentals"],
+  "topics": [
+    {
+      "id": "webapp_fundamentals",
+      "title": "Web App Fundamentals",
+      "description": "Understand the building blocks of web applications and common architectural patterns.",
+      "lessons": [
+        {
+          "id": "web_http_deep_dive",
+          "title": "HTTP/HTTPS Deep Dive: Methods, Headers & Cookies",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["http", "https", "headers", "cookies"]
+        },
+        {
+          "id": "web_burp_suite_intro",
+          "title": "Burp Suite Setup: Proxy, Intercept & Repeater",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "beginner",
+          "tags": ["burp-suite", "proxy", "intercepting"]
+        },
+        {
+          "id": "web_session_management",
+          "title": "Session Management: Tokens, JWTs & Cookies",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["sessions", "jwt", "cookies", "tokens"]
+        },
+        {
+          "id": "web_same_origin_policy",
+          "title": "Same-Origin Policy & CORS Fundamentals",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["sop", "cors", "browser-security"]
+        },
+        {
+          "id": "web_recon",
+          "title": "Web App Recon: Spidering, Sitemap & Fingerprinting",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "beginner",
+          "tags": ["recon", "spidering", "fingerprinting", "burp"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_owasp",
+      "title": "OWASP Top 10 Overview",
+      "description": "Survey the OWASP Top 10 most critical web application security risks.",
+      "lessons": [
+        {
+          "id": "owasp_intro",
+          "title": "OWASP Top 10 2021: What Changed & Why It Matters",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["owasp", "top-10", "overview"]
+        },
+        {
+          "id": "owasp_broken_access",
+          "title": "A01: Broken Access Control Fundamentals",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["access-control", "authorization", "idor"]
+        },
+        {
+          "id": "owasp_crypto_failures",
+          "title": "A02: Cryptographic Failures & Data Exposure",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["cryptography", "data-exposure", "tls"]
+        },
+        {
+          "id": "owasp_injection",
+          "title": "A03: Injection Vulnerabilities Overview",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["injection", "sql", "command-injection"]
+        },
+        {
+          "id": "owasp_insecure_design",
+          "title": "A04: Insecure Design & Threat Modeling",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["insecure-design", "threat-modeling", "sdlc"]
+        },
+        {
+          "id": "owasp_quiz",
+          "title": "OWASP Top 10 Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": ["assessment", "owasp"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_sqli",
+      "title": "SQL Injection",
+      "description": "Learn to identify, exploit, and remediate SQL injection vulnerabilities.",
+      "lessons": [
+        {
+          "id": "sqli_intro",
+          "title": "SQL Injection Theory & Attack Types",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["sql-injection", "theory", "types"]
+        },
+        {
+          "id": "sqli_manual_exploitation",
+          "title": "Manual SQL Injection: Error-Based & Union-Based",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "intermediate",
+          "tags": ["sqli", "union-based", "error-based", "manual"]
+        },
+        {
+          "id": "sqli_blind_boolean",
+          "title": "Blind SQL Injection: Boolean & Time-Based",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["blind-sqli", "boolean", "time-based"]
+        },
+        {
+          "id": "sqli_sqlmap",
+          "title": "Automated SQLi with sqlmap",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["sqlmap", "automation", "database-extraction"]
+        },
+        {
+          "id": "sqli_nosql",
+          "title": "NoSQL Injection: MongoDB & CouchDB",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["nosql", "mongodb", "injection"]
+        },
+        {
+          "id": "sqli_prevention",
+          "title": "Preventing SQL Injection: Parameterized Queries & ORM",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["prevention", "parameterized-queries", "orm"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_xss",
+      "title": "Cross-Site Scripting (XSS)",
+      "description": "Discover and exploit reflected, stored, and DOM-based XSS vulnerabilities.",
+      "lessons": [
+        {
+          "id": "xss_types",
+          "title": "XSS Types: Reflected, Stored & DOM-Based",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["xss", "reflected", "stored", "dom"]
+        },
+        {
+          "id": "xss_reflected_lab",
+          "title": "Exploiting Reflected XSS for Session Hijacking",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["reflected-xss", "session-hijacking", "cookie-theft"]
+        },
+        {
+          "id": "xss_stored_lab",
+          "title": "Stored XSS: Persistent Attacks & Defacement",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["stored-xss", "persistent", "payloads"]
+        },
+        {
+          "id": "xss_dom_lab",
+          "title": "DOM XSS: JavaScript Sink Analysis",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["dom-xss", "javascript", "sinks", "sources"]
+        },
+        {
+          "id": "xss_beef",
+          "title": "Browser Exploitation with BeEF Framework",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["beef", "browser-exploitation", "xss"]
+        },
+        {
+          "id": "xss_csp_bypass",
+          "title": "Content Security Policy (CSP) Bypass Techniques",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["csp", "bypass", "security-headers"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_auth",
+      "title": "Authentication & Session Attacks",
+      "description": "Break authentication mechanisms and hijack user sessions.",
+      "lessons": [
+        {
+          "id": "auth_brute_force",
+          "title": "Login Brute-Force with Burp Intruder & Hydra",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "beginner",
+          "tags": ["brute-force", "burp-intruder", "hydra"]
+        },
+        {
+          "id": "auth_credential_stuffing",
+          "title": "Credential Stuffing Attacks with Snipr",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["credential-stuffing", "leaked-credentials", "automation"]
+        },
+        {
+          "id": "auth_jwt_attacks",
+          "title": "JWT Vulnerabilities: None Algorithm & Key Confusion",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["jwt", "algorithm-confusion", "none-algorithm"]
+        },
+        {
+          "id": "auth_oauth_flaws",
+          "title": "OAuth 2.0 Security Flaws & CSRF Attacks",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["oauth", "csrf", "redirect-uri"]
+        },
+        {
+          "id": "auth_2fa_bypass",
+          "title": "Multi-Factor Authentication Bypass Techniques",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["mfa", "2fa-bypass", "otp"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_api",
+      "title": "API Security",
+      "description": "Test REST and GraphQL APIs for authentication flaws, injection, and exposure issues.",
+      "lessons": [
+        {
+          "id": "api_rest_testing",
+          "title": "REST API Testing with Postman & Burp Suite",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["rest-api", "postman", "burp-suite"]
+        },
+        {
+          "id": "api_owasp_api_top10",
+          "title": "OWASP API Security Top 10",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["api-security", "owasp", "top-10"]
+        },
+        {
+          "id": "api_bola_idor",
+          "title": "BOLA/IDOR: Broken Object Level Authorization",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["bola", "idor", "authorization", "api"]
+        },
+        {
+          "id": "api_graphql",
+          "title": "GraphQL Security: Introspection & Injection",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["graphql", "introspection", "injection"]
+        },
+        {
+          "id": "api_rate_limiting",
+          "title": "Rate Limiting Bypass & Mass Assignment",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["rate-limiting", "mass-assignment", "api-abuse"]
+        }
+      ]
+    },
+    {
+      "id": "webapp_advanced",
+      "title": "Advanced Web Exploits",
+      "description": "Master advanced web exploitation techniques used in real bug bounty and pentest engagements.",
+      "lessons": [
+        {
+          "id": "adv_ssrf",
+          "title": "Server-Side Request Forgery (SSRF) & Cloud Metadata",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["ssrf", "cloud-metadata", "aws-imds"]
+        },
+        {
+          "id": "adv_xxe",
+          "title": "XML External Entity (XXE) Injection",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["xxe", "xml", "file-read"]
+        },
+        {
+          "id": "adv_ssti",
+          "title": "Server-Side Template Injection (SSTI) for RCE",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["ssti", "template-injection", "rce", "jinja2"]
+        },
+        {
+          "id": "adv_deserialization",
+          "title": "Insecure Deserialization: Java & PHP Exploits",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["deserialization", "java", "php", "gadget-chains"]
+        },
+        {
+          "id": "adv_web_cache_poisoning",
+          "title": "Web Cache Poisoning for Large-Scale XSS",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["cache-poisoning", "cdn", "xss", "advanced"]
+        },
+        {
+          "id": "adv_webapp_quiz",
+          "title": "Web App Security Final Assessment",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "advanced",
+          "tags": ["assessment", "final", "web-security"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+groups:
+  - name: business
+    rules:
+      - alert: HighQuizFailureRate
+        expr: rate(quiz_failed_total[5m]) / rate(quiz_started_total[5m]) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High quiz failure rate (> 50%)"
+          description: "{{ $value | humanizePercentage }} of quizzes are failing over the last 5m."
+
+      - alert: PurchaseVerificationErrors
+        expr: rate(purchase_verification_errors_total[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Purchase verification failing"
+          description: "{{ $value }} purchase verification errors per second."
+
+      - alert: DAUDrop
+        expr: dau_users < (avg_over_time(dau_users[7d]) * 0.7)
+        for: 1h
+        labels:
+          severity: warning
+        annotations:
+          summary: "Daily Active Users dropped >30% vs 7-day average"

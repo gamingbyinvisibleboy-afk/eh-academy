@@ -1,0 +1,248 @@
+<!doctype html><meta charset="utf-8"><title>Memory Map — EH Academy</title>
+<style>
+ body{background:#0e1116;color:#d6deeb;font:15px/1.5 system-ui,sans-serif;margin:0;padding:28px 36px}
+ h1{margin:0 0 4px} .sub{color:#8b97a7;margin-bottom:22px}
+ h2{margin:30px 0 10px;border-bottom:1px solid #222a35;padding-bottom:4px;text-transform:capitalize}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+ .card{background:#151b24;border-radius:10px;padding:12px 14px}
+ .cid{font:12px ui-monospace,monospace;color:#7e8aa0} .ctitle{font-weight:600;margin:2px 0 6px}
+ .file{font:12px ui-monospace,monospace;color:#4FC3F7;text-decoration:none} .file:hover{text-decoration:underline}
+ .row{margin-top:8px;font-size:13px} .lbl{display:inline-block;min-width:74px;color:#8b97a7}
+ code{background:#0e141b;padding:1px 5px;border-radius:4px;font-size:11px;margin:2px 3px 0 0;display:inline-block;color:#b6c2d6}
+ .chip{display:inline-block;background:#1d2632;color:#cfe;padding:2px 8px;border-radius:12px;font-size:12px;margin:2px 4px 0 0;text-decoration:none}
+ .chip:hover{background:#27384a} .chip.dead{background:#3a1d1d;color:#f99} .dim{color:#56607a}
+</style>
+<h1>🧠 Memory Map</h1>
+<div class="sub">33 nodes · 68 links · generated from registry.json — the browsable view of the §11 MEMORY MAP. Click a chip to jump.</div>
+<h2 style="color:#4FC3F7">system · 12</h2><div class="grid"><div class="card" id="n-mem-memory-system" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.MEMORY.SYSTEM</div>
+  <div class="ctitle">The memory registry system itself</div>
+  <a class="file" href="MEMORY_SYSTEM.md">MEMORY_SYSTEM.md</a>
+  <div class="row"><span class="lbl">covers</span><code>memory/</code><code>scripts/authoring/memory_registry.py</code><code>scripts/authoring/new_memory.py</code><code>scripts/authoring/memory_index.py</code></div>
+  <div class="row"><span class="lbl">→ links</span><span class="dim">—</span></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-docs">Documentation catalog (every guida</a></div>
+</div><div class="card" id="n-mem-system-build" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.BUILD</div>
+  <div class="ctitle">Master build + delivery pipeline</div>
+  <a class="file" href="nodes/system-build.md">nodes/system-build.md</a>
+  <div class="row"><span class="lbl">covers</span><code>scripts/build.sh</code><code>scripts/lib</code><code>delivery</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-env-laptop">Laptop memory limits (no-freeze ru</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-env-laptop">Laptop memory limits (no-freeze ru</a><a class="chip" href="#n-mem-feature-app_shell">App shell (settings, onboarding, l</a></div>
+</div><div class="card" id="n-mem-system-capture" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CAPTURE</div>
+  <div class="ctitle">Compose layout capture (the real-APK pipeline)</div>
+  <a class="file" href="nodes/system-capture.md">nodes/system-capture.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-capture</code><code>core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/semantics/StableId.kt</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a><a class="chip" href="#n-mem-env-laptop">Laptop memory limits (no-freeze ru</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-feature-terminal">Terminal &amp; Termux setup (SSH-backe</a><a class="chip" href="#n-mem-system-core_lab">Core lab/terminal/test infra (lab,</a><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a></div>
+</div><div class="card" id="n-mem-system-content" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CONTENT</div>
+  <div class="ctitle">Content factory (books -&gt; lessons)</div>
+  <a class="file" href="nodes/system-content.md">nodes/system-content.md</a>
+  <div class="row"><span class="lbl">covers</span><code>content-source</code><code>scripts/authoring/scaffold_lesson.py</code><code>scripts/authoring/storyboard.py</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-library">Library pipeline (books, search, k</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-course-crypto">Cryptography course (authoring sta</a><a class="chip" href="#n-mem-course-forensics">Digital Forensics course (authorin</a><a class="chip" href="#n-mem-course-malware">Malware Analysis course (authoring</a><a class="chip" href="#n-mem-course-network">Network Fundamentals course (autho</a><a class="chip" href="#n-mem-course-pentest">Penetration Testing course (author</a><a class="chip" href="#n-mem-course-recon">Reconnaissance &amp; OSINT course (aut</a><a class="chip" href="#n-mem-course-redteam">Red Team Operations course (author</a><a class="chip" href="#n-mem-course-social">Social Engineering course (authori</a><a class="chip" href="#n-mem-course-webapp">Web Application Security course (a</a><a class="chip" href="#n-mem-course-wireless">Wireless Security course (authorin</a><a class="chip" href="#n-mem-env-cyber_safeguards">Cyber-safeguard false positives (e</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-system-build">Master build + delivery pipeline</a><a class="chip" href="#n-mem-system-docs">Documentation catalog (every guida</a><a class="chip" href="#n-mem-system-library">Library pipeline (books, search, k</a></div>
+</div><div class="card" id="n-mem-system-core_account" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CORE_ACCOUNT</div>
+  <div class="ctitle">Core account services (auth, billing, analytics)</div>
+  <a class="file" href="nodes/system-core-account.md">nodes/system-core-account.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-auth</code><code>core/core-billing</code><code>core/core-analytics</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-core_data">Core data layer (database, datasto</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-system-core_data" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CORE_DATA</div>
+  <div class="ctitle">Core data layer (database, datastore, remote-config, network)</div>
+  <a class="file" href="nodes/system-core-data.md">nodes/system-core-data.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-database</code><code>core/core-datastore</code><code>core/core-remote-config</code><code>core/core-network</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-core_platform">Core platform plumbing (registry, </a><a class="chip" href="#n-mem-feature-gamification">Gamification (hearts, XP, streaks)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-core_account">Core account services (auth, billi</a></div>
+</div><div class="card" id="n-mem-system-core_lab" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CORE_LAB</div>
+  <div class="ctitle">Core lab/terminal/test infra (lab, terminal, testing)</div>
+  <a class="file" href="nodes/system-core-lab.md">nodes/system-core-lab.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-lab</code><code>core/core-terminal</code><code>core/core-testing</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-terminal">Terminal &amp; Termux setup (SSH-backe</a><a class="chip" href="#n-mem-system-capture">Compose layout capture (the real-A</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-system-core_platform" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.CORE_PLATFORM</div>
+  <div class="ctitle">Core platform plumbing (registry, navigation, common)</div>
+  <a class="file" href="nodes/system-core-platform.md">nodes/system-core-platform.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-registry</code><code>core/core-navigation</code><code>core/core-common</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a><a class="chip" href="#n-mem-system-idcontract">Stable ID contract (locked permane</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-core_data">Core data layer (database, datasto</a></div>
+</div><div class="card" id="n-mem-system-docs" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.DOCS</div>
+  <div class="ctitle">Documentation catalog (every guidance doc, by cluster)</div>
+  <a class="file" href="nodes/system-docs.md">nodes/system-docs.md</a>
+  <div class="row"><span class="lbl">covers</span><code>docs</code><code>UI_MAP.md</code><code>STATUS.md</code><code>.github/SECRETS_REFERENCE.md</code><code>loadtest/README.md</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-memory-system">The memory registry system itself</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-system-idcontract" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.IDCONTRACT</div>
+  <div class="ctitle">Stable ID contract (locked permanent IDs)</div>
+  <a class="file" href="nodes/system-id-contract.md">nodes/system-id-contract.md</a>
+  <div class="row"><span class="lbl">covers</span><code>master-book/id_contract.lock.json</code><code>tools/portal-generator/book</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-core_platform">Core platform plumbing (registry, </a><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a></div>
+</div><div class="card" id="n-mem-system-library" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.LIBRARY</div>
+  <div class="ctitle">Library pipeline (books, search, knowledge graph)</div>
+  <a class="file" href="nodes/system-library.md">nodes/system-library.md</a>
+  <div class="row"><span class="lbl">covers</span><code>content-source/library</code><code>content-source/library.json</code><code>scripts/authoring/book_search.py</code><code>scripts/authoring/index_books.py</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a></div>
+</div><div class="card" id="n-mem-system-portal" style="border-left:3px solid #4FC3F7">
+  <div class="cid">MEM.SYSTEM.PORTAL</div>
+  <div class="ctitle">Platform Portal generator</div>
+  <a class="file" href="nodes/system-portal.md">nodes/system-portal.md</a>
+  <div class="row"><span class="lbl">covers</span><code>tools/portal-generator</code><code>generated-portal</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-capture">Compose layout capture (the real-A</a><a class="chip" href="#n-mem-system-idcontract">Stable ID contract (locked permane</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-feature-debug_lab">Debug Lab (the lesson-validation &amp;</a><a class="chip" href="#n-mem-feature-learner">Learner surfaces (bookmarks, notes</a><a class="chip" href="#n-mem-system-build">Master build + delivery pipeline</a><a class="chip" href="#n-mem-system-capture">Compose layout capture (the real-A</a><a class="chip" href="#n-mem-system-core_platform">Core platform plumbing (registry, </a><a class="chip" href="#n-mem-system-idcontract">Stable ID contract (locked permane</a></div>
+</div></div><h2 style="color:#81C784">feature · 9</h2><div class="grid"><div class="card" id="n-mem-feature-app_shell" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.APP_SHELL</div>
+  <div class="ctitle">App shell (settings, onboarding, legal/GDPR)</div>
+  <a class="file" href="nodes/feature-app-shell.md">nodes/feature-app-shell.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-settings</code><code>feature/feature-onboarding</code><code>feature/feature-legal</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-build">Master build + delivery pipeline</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-feature-course_screens" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.COURSE_SCREENS</div>
+  <div class="ctitle">Per-course screen shells (the 10 identical course paths)</div>
+  <a class="file" href="nodes/feature-course-screens.md">nodes/feature-course-screens.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-pentest</code><code>feature/feature-recon</code><code>feature/feature-webapp</code><code>feature/feature-wireless</code><code>feature/feature-redteam</code><code>feature/feature-forensics</code><code>feature/feature-malware</code><code>feature/feature-crypto</code><code>feature/feature-social</code><code>feature/feature-network</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-home">Home screen, hex lesson path &amp; sec</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-course-crypto">Cryptography course (authoring sta</a><a class="chip" href="#n-mem-course-forensics">Digital Forensics course (authorin</a><a class="chip" href="#n-mem-course-malware">Malware Analysis course (authoring</a><a class="chip" href="#n-mem-course-pentest">Penetration Testing course (author</a><a class="chip" href="#n-mem-course-recon">Reconnaissance &amp; OSINT course (aut</a><a class="chip" href="#n-mem-course-redteam">Red Team Operations course (author</a><a class="chip" href="#n-mem-course-social">Social Engineering course (authori</a><a class="chip" href="#n-mem-course-webapp">Web Application Security course (a</a><a class="chip" href="#n-mem-course-wireless">Wireless Security course (authorin</a><a class="chip" href="#n-mem-system-docs">Documentation catalog (every guida</a></div>
+</div><div class="card" id="n-mem-feature-debug_lab" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.DEBUG_LAB</div>
+  <div class="ctitle">Debug Lab (the lesson-validation &amp; dev-tools hub)</div>
+  <a class="file" href="nodes/feature-debug-lab.md">nodes/feature-debug-lab.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-debug-lab</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-feature-engagement" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.ENGAGEMENT</div>
+  <div class="ctitle">Engagement surfaces (achievements, challenges, leaderboard, missions, shop, stats, review, labs)</div>
+  <a class="file" href="nodes/feature-engagement.md">nodes/feature-engagement.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-achievements</code><code>feature/feature-challenges</code><code>feature/feature-leaderboard</code><code>feature/feature-missions</code><code>feature/feature-shop</code><code>feature/feature-stats</code><code>feature/feature-review</code><code>feature/feature-labs</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-gamification">Gamification (hearts, XP, streaks)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-feature-gamification" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.GAMIFICATION</div>
+  <div class="ctitle">Gamification (hearts, XP, streaks)</div>
+  <a class="file" href="nodes/feature-gamification.md">nodes/feature-gamification.md</a>
+  <div class="row"><span class="lbl">covers</span><code>core/core-gamification</code><code>feature/feature-quiz</code><code>feature/feature-drill</code><code>core/core-work</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-feature-engagement">Engagement surfaces (achievements,</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-system-core_data">Core data layer (database, datasto</a></div>
+</div><div class="card" id="n-mem-feature-home" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.HOME</div>
+  <div class="ctitle">Home screen, hex lesson path &amp; section card</div>
+  <a class="file" href="nodes/feature-home.md">nodes/feature-home.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-home</code><code>core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/components/HexLessonPath.kt</code><code>core/core-ui/src/main/kotlin/com/ethicalhacking/core/ui/components/SectionCard.kt</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a><a class="chip" href="#n-mem-feature-learner">Learner surfaces (bookmarks, notes</a></div>
+</div><div class="card" id="n-mem-feature-learner" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.LEARNER</div>
+  <div class="ctitle">Learner surfaces (bookmarks, notes, certificates, path, search, profile)</div>
+  <a class="file" href="nodes/feature-learner.md">nodes/feature-learner.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-bookmarks</code><code>feature/feature-notes</code><code>feature/feature-certificates</code><code>feature/feature-path</code><code>feature/feature-search</code><code>feature/feature-profile</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-home">Home screen, hex lesson path &amp; sec</a><a class="chip" href="#n-mem-system-portal">Platform Portal generator</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-feature-lesson" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.LESSON</div>
+  <div class="ctitle">Lesson engine &amp; lessons-as-data</div>
+  <a class="file" href="nodes/feature-lesson.md">nodes/feature-lesson.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-lesson</code><code>feature/feature-lesson/src/main/assets/lessons</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-gamification">Gamification (hearts, XP, streaks)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-course-crypto">Cryptography course (authoring sta</a><a class="chip" href="#n-mem-course-forensics">Digital Forensics course (authorin</a><a class="chip" href="#n-mem-course-malware">Malware Analysis course (authoring</a><a class="chip" href="#n-mem-course-network">Network Fundamentals course (autho</a><a class="chip" href="#n-mem-course-pentest">Penetration Testing course (author</a><a class="chip" href="#n-mem-course-recon">Reconnaissance &amp; OSINT course (aut</a><a class="chip" href="#n-mem-course-redteam">Red Team Operations course (author</a><a class="chip" href="#n-mem-course-social">Social Engineering course (authori</a><a class="chip" href="#n-mem-course-webapp">Web Application Security course (a</a><a class="chip" href="#n-mem-course-wireless">Wireless Security course (authorin</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a><a class="chip" href="#n-mem-feature-debug_lab">Debug Lab (the lesson-validation &amp;</a><a class="chip" href="#n-mem-feature-gamification">Gamification (hearts, XP, streaks)</a><a class="chip" href="#n-mem-feature-home">Home screen, hex lesson path &amp; sec</a><a class="chip" href="#n-mem-feature-terminal">Terminal &amp; Termux setup (SSH-backe</a><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a></div>
+</div><div class="card" id="n-mem-feature-terminal" style="border-left:3px solid #81C784">
+  <div class="cid">MEM.FEATURE.TERMINAL</div>
+  <div class="ctitle">Terminal &amp; Termux setup (SSH-backed command practice)</div>
+  <a class="file" href="nodes/feature-terminal.md">nodes/feature-terminal.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-terminal</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-system-capture">Compose layout capture (the real-A</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-system-core_lab">Core lab/terminal/test infra (lab,</a></div>
+</div></div><h2 style="color:#FFB74D">course · 10</h2><div class="grid"><div class="card" id="n-mem-course-crypto" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.CRYPTO</div>
+  <div class="ctitle">Cryptography course (authoring state)</div>
+  <a class="file" href="nodes/course-crypto.md">nodes/course-crypto.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-crypto</code><code>feature/feature-crypto/src/main/assets/crypto_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-forensics" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.FORENSICS</div>
+  <div class="ctitle">Digital Forensics course (authoring state)</div>
+  <a class="file" href="nodes/course-forensics.md">nodes/course-forensics.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-forensics</code><code>feature/feature-forensics/src/main/assets/forensics_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-malware" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.MALWARE</div>
+  <div class="ctitle">Malware Analysis course (authoring state)</div>
+  <a class="file" href="nodes/course-malware.md">nodes/course-malware.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-malware</code><code>feature/feature-malware/src/main/assets/malware_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-network" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.NETWORK</div>
+  <div class="ctitle">Network Fundamentals course (authoring state)</div>
+  <a class="file" href="nodes/course-network.md">nodes/course-network.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-network</code><code>content-source/outlines/network.outline.json</code><code>content-source/blueprints/network</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-pentest" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.PENTEST</div>
+  <div class="ctitle">Penetration Testing course (authoring state)</div>
+  <a class="file" href="nodes/course-pentest.md">nodes/course-pentest.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-pentest</code><code>feature/feature-pentest/src/main/assets/pentest_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-recon" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.RECON</div>
+  <div class="ctitle">Reconnaissance &amp; OSINT course (authoring state)</div>
+  <a class="file" href="nodes/course-recon.md">nodes/course-recon.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-recon</code><code>feature/feature-recon/src/main/assets/recon_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-redteam" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.REDTEAM</div>
+  <div class="ctitle">Red Team Operations course (authoring state)</div>
+  <a class="file" href="nodes/course-redteam.md">nodes/course-redteam.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-redteam</code><code>feature/feature-redteam/src/main/assets/redteam_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-social" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.SOCIAL</div>
+  <div class="ctitle">Social Engineering course (authoring state)</div>
+  <a class="file" href="nodes/course-social.md">nodes/course-social.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-social</code><code>feature/feature-social/src/main/assets/social_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-webapp" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.WEBAPP</div>
+  <div class="ctitle">Web Application Security course (authoring state)</div>
+  <a class="file" href="nodes/course-webapp.md">nodes/course-webapp.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-webapp</code><code>feature/feature-webapp/src/main/assets/webapp_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-course-wireless" style="border-left:3px solid #FFB74D">
+  <div class="cid">MEM.COURSE.WIRELESS</div>
+  <div class="ctitle">Wireless Security course (authoring state)</div>
+  <a class="file" href="nodes/course-wireless.md">nodes/course-wireless.md</a>
+  <div class="row"><span class="lbl">covers</span><code>feature/feature-wireless</code><code>feature/feature-wireless/src/main/assets/wireless_course.json</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a><a class="chip" href="#n-mem-feature-lesson">Lesson engine &amp; lessons-as-data</a><a class="chip" href="#n-mem-feature-course_screens">Per-course screen shells (the 10 i</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div></div><h2 style="color:#A1887F">env · 2</h2><div class="grid"><div class="card" id="n-mem-env-cyber_safeguards" style="border-left:3px solid #A1887F">
+  <div class="cid">MEM.ENV.CYBER_SAFEGUARDS</div>
+  <div class="ctitle">Cyber-safeguard false positives (educational app) + how to keep working</div>
+  <a class="file" href="nodes/env-cyber-safeguards.md">nodes/env-cyber-safeguards.md</a>
+  <div class="row"><span class="lbl">covers</span><code>memory/</code><code>content-source/</code><code>feature/</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-env-laptop">Laptop memory limits (no-freeze ru</a><a class="chip" href="#n-mem-system-content">Content factory (books -&gt; lessons)</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><span class="dim">—</span></div>
+</div><div class="card" id="n-mem-env-laptop" style="border-left:3px solid #A1887F">
+  <div class="cid">MEM.ENV.LAPTOP</div>
+  <div class="ctitle">Laptop memory limits (no-freeze rules)</div>
+  <a class="file" href="nodes/env-laptop-memory.md">nodes/env-laptop-memory.md</a>
+  <div class="row"><span class="lbl">covers</span><code>gradle.properties</code><code>scripts/lib/preflight.sh</code><code>scripts/lib/capture.sh</code></div>
+  <div class="row"><span class="lbl">→ links</span><a class="chip" href="#n-mem-system-build">Master build + delivery pipeline</a></div>
+  <div class="row"><span class="lbl">⟵ used by</span><a class="chip" href="#n-mem-env-cyber_safeguards">Cyber-safeguard false positives (e</a><a class="chip" href="#n-mem-system-build">Master build + delivery pipeline</a><a class="chip" href="#n-mem-system-capture">Compose layout capture (the real-A</a></div>
+</div></div>

@@ -1,0 +1,554 @@
+{
+  "course": "network",
+  "title": "Network Security",
+  "accent": "#4D79FF",
+  "_doc": "Course map: sections → topics → tiny Duolingo-style lessons, ordered. status: planned | blueprinted | built. See content-source/STRUCTURE.md.",
+  "sections": [
+    {
+      "id": "linux_terminal",
+      "title": "Linux Terminal",
+      "order": 1,
+      "topics": [
+        {
+          "id": "navigation",
+          "title": "Getting Around",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "term_pwd",
+              "title": "Where am I?",
+              "type": "concept",
+              "order": 1,
+              "xp": 10,
+              "teaches": "Find your location with pwd",
+              "status": "planned"
+            },
+            {
+              "id": "term_ls",
+              "title": "List what's here",
+              "type": "practice",
+              "order": 2,
+              "xp": 10,
+              "teaches": "See files with ls",
+              "status": "planned"
+            },
+            {
+              "id": "term_cd",
+              "title": "Move around",
+              "type": "practice",
+              "order": 3,
+              "xp": 10,
+              "teaches": "Change directory with cd",
+              "status": "planned"
+            },
+            {
+              "id": "term_nav_quiz",
+              "title": "Navigation check",
+              "type": "quiz",
+              "order": 4,
+              "xp": 15,
+              "teaches": "Prove you can move around",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "files",
+          "title": "Working with Files",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "file_cat",
+              "title": "Read a file",
+              "type": "practice",
+              "order": 1,
+              "xp": 10,
+              "teaches": "Print a file with cat",
+              "status": "planned"
+            },
+            {
+              "id": "file_cp_mv",
+              "title": "Copy & move",
+              "type": "practice",
+              "order": 2,
+              "xp": 10,
+              "teaches": "cp and mv",
+              "status": "planned"
+            },
+            {
+              "id": "file_rm",
+              "title": "Delete safely",
+              "type": "concept",
+              "order": 3,
+              "xp": 10,
+              "teaches": "rm and why it's dangerous",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "permissions",
+          "title": "Permissions",
+          "order": 3,
+          "lessons": [
+            {
+              "id": "perm_what",
+              "title": "Who can do what?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Read rwx permissions",
+              "status": "planned"
+            },
+            {
+              "id": "perm_chmod",
+              "title": "Change permissions",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "chmod basics",
+              "status": "planned"
+            },
+            {
+              "id": "perm_quiz",
+              "title": "Permissions check",
+              "type": "quiz",
+              "order": 3,
+              "xp": 15,
+              "teaches": "Lock in permissions",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_fundamentals",
+      "title": "Network Fundamentals",
+      "order": 2,
+      "topics": [
+        {
+          "id": "dns",
+          "title": "DNS",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "dns_basics",
+              "title": "What is DNS?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "How a name becomes an IP address",
+              "status": "built"
+            },
+            {
+              "id": "dns_nslookup",
+              "title": "Look it up yourself",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "Run a real DNS query with nslookup",
+              "status": "built"
+            },
+            {
+              "id": "dns_record_types",
+              "title": "A, CNAME & MX records",
+              "type": "concept",
+              "order": 3,
+              "xp": 15,
+              "teaches": "The record types DNS returns",
+              "status": "built"
+            },
+            {
+              "id": "dns_dig",
+              "title": "Dig deeper",
+              "type": "practice",
+              "order": 4,
+              "xp": 15,
+              "teaches": "Query specific records with dig",
+              "status": "built"
+            },
+            {
+              "id": "dns_quiz",
+              "title": "DNS check",
+              "type": "quiz",
+              "order": 5,
+              "xp": 20,
+              "teaches": "Prove you understand DNS",
+              "status": "built"
+            },
+            {
+              "id": "dns_boss",
+              "title": "DNS Boss",
+              "type": "boss",
+              "order": 6,
+              "xp": 40,
+              "teaches": "Find the mail server of a domain",
+              "status": "built"
+            }
+          ]
+        },
+        {
+          "id": "ip_addressing",
+          "title": "IP Addresses",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "ip_what",
+              "title": "What is an IP address?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "IPv4 vs IPv6, public vs private",
+              "status": "planned"
+            },
+            {
+              "id": "ip_subnet",
+              "title": "Subnets & CIDR",
+              "type": "concept",
+              "order": 2,
+              "xp": 15,
+              "teaches": "Read a /24 subnet",
+              "status": "planned"
+            },
+            {
+              "id": "ip_myip",
+              "title": "Find your own IP",
+              "type": "practice",
+              "order": 3,
+              "xp": 15,
+              "teaches": "ip addr / ifconfig",
+              "status": "planned"
+            },
+            {
+              "id": "ip_quiz",
+              "title": "IP check",
+              "type": "quiz",
+              "order": 4,
+              "xp": 20,
+              "teaches": "Lock in IP addressing",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "ports",
+          "title": "Ports & Services",
+          "order": 3,
+          "lessons": [
+            {
+              "id": "port_what",
+              "title": "What is a port?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Ports = doors into a host",
+              "status": "planned"
+            },
+            {
+              "id": "port_common",
+              "title": "The ports cheat sheet",
+              "type": "concept",
+              "order": 2,
+              "xp": 15,
+              "teaches": "22/80/443/53 and friends",
+              "status": "planned"
+            },
+            {
+              "id": "port_check",
+              "title": "See open ports",
+              "type": "practice",
+              "order": 3,
+              "xp": 15,
+              "teaches": "ss / netstat",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "tcp",
+          "title": "TCP Connections",
+          "order": 4,
+          "lessons": [
+            {
+              "id": "tcp_handshake",
+              "title": "The 3-way handshake",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "SYN, SYN-ACK, ACK",
+              "status": "planned"
+            },
+            {
+              "id": "tcp_quiz",
+              "title": "TCP check",
+              "type": "quiz",
+              "order": 2,
+              "xp": 20,
+              "teaches": "Lock in the handshake",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protocol_analysis",
+      "title": "Protocol Analysis",
+      "order": 3,
+      "topics": [
+        {
+          "id": "osi",
+          "title": "The Layers",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "osi_layers",
+              "title": "The OSI model",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "7 layers, security analyst's view",
+              "status": "planned"
+            },
+            {
+              "id": "osi_quiz",
+              "title": "Layers check",
+              "type": "quiz",
+              "order": 2,
+              "xp": 20,
+              "teaches": "Map tools to layers",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "http",
+          "title": "HTTP",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "http_anatomy",
+              "title": "Anatomy of a request",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Method, headers, body",
+              "status": "planned"
+            },
+            {
+              "id": "http_curl",
+              "title": "Make a request",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "curl -v a site",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sniffing",
+      "title": "Sniffing & Traffic",
+      "order": 4,
+      "topics": [
+        {
+          "id": "tcpdump",
+          "title": "tcpdump",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "sniff_what",
+              "title": "What is sniffing?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Reading packets off the wire",
+              "status": "planned"
+            },
+            {
+              "id": "tcpdump_capture",
+              "title": "Capture packets",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "tcpdump basics",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "wireshark",
+          "title": "Wireshark",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "ws_intro",
+              "title": "Wireshark basics",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "The capture UI",
+              "status": "planned"
+            },
+            {
+              "id": "ws_filters",
+              "title": "Display filters",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "Filter to what matters",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arp_mitm",
+      "title": "ARP & MITM",
+      "order": 5,
+      "topics": [
+        {
+          "id": "arp",
+          "title": "ARP",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "arp_what",
+              "title": "What is ARP?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "IP → MAC resolution",
+              "status": "planned"
+            },
+            {
+              "id": "arp_table",
+              "title": "View the ARP table",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "arp -a",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "spoofing",
+          "title": "Spoofing",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "arp_spoof",
+              "title": "ARP spoofing",
+              "type": "concept",
+              "order": 1,
+              "xp": 20,
+              "teaches": "How MITM poisons ARP",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "firewall_ids",
+      "title": "Firewall & IDS Evasion",
+      "order": 6,
+      "topics": [
+        {
+          "id": "iptables",
+          "title": "Firewalls",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "fw_what",
+              "title": "What is a firewall?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Allow/deny rules",
+              "status": "planned"
+            },
+            {
+              "id": "ipt_rules",
+              "title": "Read iptables rules",
+              "type": "practice",
+              "order": 2,
+              "xp": 15,
+              "teaches": "iptables -L",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "ids",
+          "title": "IDS",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "ids_what",
+              "title": "What is an IDS?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Detection vs prevention",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vpn_tunneling",
+      "title": "VPN & Tunneling",
+      "order": 7,
+      "topics": [
+        {
+          "id": "vpn",
+          "title": "VPN",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "vpn_what",
+              "title": "What is a VPN?",
+              "type": "concept",
+              "order": 1,
+              "xp": 15,
+              "teaches": "Encrypted tunnels",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "ssh_tunnel",
+          "title": "SSH Tunneling",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "ssh_local",
+              "title": "Local port forwarding",
+              "type": "concept",
+              "order": 1,
+              "xp": 20,
+              "teaches": "ssh -L explained",
+              "status": "planned"
+            },
+            {
+              "id": "ssh_quiz",
+              "title": "Tunneling check",
+              "type": "quiz",
+              "order": 2,
+              "xp": 20,
+              "teaches": "Lock in tunneling",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

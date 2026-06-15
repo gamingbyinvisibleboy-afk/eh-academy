@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: config-service
+  namespace: ehacademy
+  labels:
+    app: config-service
+spec:
+  type: ClusterIP
+  selector:
+    app: config-service
+  ports:
+    - name: http
+      port: 3005
+      targetPort: 3005
+      protocol: TCP

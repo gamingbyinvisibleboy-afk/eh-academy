@@ -1,0 +1,239 @@
+{
+  "courseId": "forensics",
+  "questions": [
+    {
+      "id": "forensics_fundamentals_q1",
+      "question": "[TODO] Question 1 about: Forensics Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Forensics Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_fundamentals_q2",
+      "question": "[TODO] Question 2 about: Forensics Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Forensics Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_fundamentals_q3",
+      "question": "[TODO] Question 3 about: Forensics Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Forensics Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_acquisition_q1",
+      "question": "[TODO] Question 1 about: Evidence Acquisition",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evidence Acquisition question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_acquisition_q2",
+      "question": "[TODO] Question 2 about: Evidence Acquisition",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evidence Acquisition question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_acquisition_q3",
+      "question": "[TODO] Question 3 about: Evidence Acquisition",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evidence Acquisition question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_filesystem_q1",
+      "question": "[TODO] Question 1 about: File System Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this File System Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_filesystem_q2",
+      "question": "[TODO] Question 2 about: File System Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this File System Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_filesystem_q3",
+      "question": "[TODO] Question 3 about: File System Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this File System Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_memory_q1",
+      "question": "[TODO] Question 1 about: Memory Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Memory Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_memory_q2",
+      "question": "[TODO] Question 2 about: Memory Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Memory Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_memory_q3",
+      "question": "[TODO] Question 3 about: Memory Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Memory Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_network_q1",
+      "question": "[TODO] Question 1 about: Network Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_network_q2",
+      "question": "[TODO] Question 2 about: Network Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_network_q3",
+      "question": "[TODO] Question 3 about: Network Forensics",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Forensics question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_reporting_q1",
+      "question": "[TODO] Question 1 about: Report Writing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Report Writing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_reporting_q2",
+      "question": "[TODO] Question 2 about: Report Writing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Report Writing question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "forensics_reporting_q3",
+      "question": "[TODO] Question 3 about: Report Writing",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Report Writing question.",
+      "difficulty": "medium"
+    }
+  ]
+}

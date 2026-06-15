@@ -1,0 +1,38 @@
+
+# Firebase — never commit real keys
+app/google-services.json
+
+# generated book search index
+content-source/library.db
+content-source/library/covers/
+# optional neural semantic index + its venv (semantic_index.py)
+content-source/semantic.db
+content-source/.semantic-venv/
+
+# === COPYRIGHTED third-party reference material — NEVER publish ===
+pdf/
+content-source/text/
+content-source/toc/
+master-book/*.pdf
+content-source/storyboard/**/*.pdf
+
+# === build artifacts / caches (regenerable) ===
+.gradle/
+**/build/
+*.iml
+.idea/
+local.properties
+
+# === python venv ===
+**/.venv/
+__pycache__/
+*.pyc
+
+# === large GENERATED output (rebuilt by ./scripts/build.sh) ===
+generated-portal/
+delivery/
+preview/
+*.log
+
+# CI workflows excluded from public snapshot (token workflow-scope)
+.github/workflows/

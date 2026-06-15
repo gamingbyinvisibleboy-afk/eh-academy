@@ -1,0 +1,316 @@
+{
+  "id": "redteam",
+  "title": "Red Teaming",
+  "description": "Learn advanced adversary simulation techniques used by professional red teams. Master C2 frameworks, lateral movement, persistence, and defense evasion to simulate sophisticated threat actors.",
+  "version": "1.0.0",
+  "difficulty": "advanced",
+  "prerequisites": ["pentest", "network_security"],
+  "topics": [
+    {
+      "id": "rt_methodology",
+      "title": "Red Team Methodology",
+      "description": "Understand the red team process, threat intelligence, and adversary emulation planning.",
+      "lessons": [
+        {
+          "id": "rt_vs_pentest",
+          "title": "Red Team vs Penetration Testing: Key Differences",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["red-team", "pentest", "comparison", "methodology"]
+        },
+        {
+          "id": "rt_threat_intel",
+          "title": "Threat Intelligence & Adversary Emulation with MITRE ATT&CK",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["threat-intelligence", "mitre-attck", "adversary-emulation"]
+        },
+        {
+          "id": "rt_roe_planning",
+          "title": "Red Team Rules of Engagement & Campaign Planning",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["roe", "planning", "campaign", "scoping"]
+        },
+        {
+          "id": "rt_initial_access",
+          "title": "Initial Access Techniques: Phishing, Drive-by & Supply Chain",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["initial-access", "phishing", "supply-chain", "tactics"]
+        },
+        {
+          "id": "rt_tradecraft",
+          "title": "Operator Tradecraft: OpSec & Attribution Avoidance",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "advanced",
+          "tags": ["tradecraft", "opsec", "attribution", "anonymity"]
+        }
+      ]
+    },
+    {
+      "id": "rt_c2",
+      "title": "C2 Frameworks",
+      "description": "Deploy and operate Command & Control frameworks for persistent access.",
+      "lessons": [
+        {
+          "id": "c2_intro",
+          "title": "C2 Architecture: Listeners, Beacons & Channels",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["c2", "architecture", "beacons", "listeners"]
+        },
+        {
+          "id": "c2_cobalt_strike",
+          "title": "Cobalt Strike: Teamserver, Profiles & Beacons",
+          "type": "demo",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["cobalt-strike", "teamserver", "malleable-c2"]
+        },
+        {
+          "id": "c2_sliver",
+          "title": "Sliver C2: Open-Source Adversary Emulation",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["sliver", "c2", "open-source", "implants"]
+        },
+        {
+          "id": "c2_havoc",
+          "title": "Havoc Framework: Modern C2 Operations",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["havoc", "c2", "modern", "evasion"]
+        },
+        {
+          "id": "c2_redirectors",
+          "title": "C2 Redirectors & Domain Fronting",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["redirectors", "domain-fronting", "cdn", "infrastructure"]
+        },
+        {
+          "id": "c2_quiz",
+          "title": "C2 Frameworks Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "advanced",
+          "tags": ["assessment", "c2"]
+        }
+      ]
+    },
+    {
+      "id": "rt_lateral_movement",
+      "title": "Lateral Movement",
+      "description": "Move through compromised networks to reach high-value targets.",
+      "lessons": [
+        {
+          "id": "lateral_pass_hash",
+          "title": "Pass-the-Hash & Pass-the-Ticket with Mimikatz",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["pass-the-hash", "pass-the-ticket", "mimikatz", "kerberos"]
+        },
+        {
+          "id": "lateral_psexec",
+          "title": "Remote Code Execution: PsExec, WMI & WinRM",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["psexec", "wmi", "winrm", "rce"]
+        },
+        {
+          "id": "lateral_rdp_hijacking",
+          "title": "RDP Session Hijacking & Credential Extraction",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["rdp", "session-hijacking", "credentials"]
+        },
+        {
+          "id": "lateral_dcom",
+          "title": "DCOM Lateral Movement Techniques",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["dcom", "lateral-movement", "windows", "com"]
+        },
+        {
+          "id": "lateral_ssh_agent",
+          "title": "SSH Agent Hijacking & Key Forwarding Abuse",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["ssh", "agent-hijacking", "key-forwarding", "linux"]
+        }
+      ]
+    },
+    {
+      "id": "rt_persistence",
+      "title": "Persistence Techniques",
+      "description": "Establish long-term access to compromised systems that survives reboots.",
+      "lessons": [
+        {
+          "id": "persist_registry",
+          "title": "Windows Registry Run Keys & Scheduled Tasks",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["registry", "scheduled-tasks", "windows-persistence"]
+        },
+        {
+          "id": "persist_service_install",
+          "title": "Malicious Service Installation & DLL Hijacking",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["services", "dll-hijacking", "persistence"]
+        },
+        {
+          "id": "persist_bootkit",
+          "title": "Bootkits & UEFI Implants",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["bootkit", "uefi", "firmware", "persistence"]
+        },
+        {
+          "id": "persist_linux_cron",
+          "title": "Linux Persistence: Cron, Systemd & Bashrc",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["linux", "cron", "systemd", "persistence"]
+        },
+        {
+          "id": "persist_ad_persistence",
+          "title": "Active Directory Persistence: DCSync & Golden Tickets",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["active-directory", "dcsync", "golden-ticket", "kerberos"]
+        },
+        {
+          "id": "persist_quiz",
+          "title": "Persistence Techniques Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "advanced",
+          "tags": ["assessment", "persistence"]
+        }
+      ]
+    },
+    {
+      "id": "rt_defense_evasion",
+      "title": "Defense Evasion",
+      "description": "Bypass AV, EDR, and SIEM detection to operate undetected.",
+      "lessons": [
+        {
+          "id": "evasion_av_bypass",
+          "title": "Antivirus Bypass: Obfuscation & Packing",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": ["av-bypass", "obfuscation", "packing", "shellcode"]
+        },
+        {
+          "id": "evasion_amsi_bypass",
+          "title": "AMSI Bypass Techniques in PowerShell",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["amsi", "powershell", "bypass", "windows-defender"]
+        },
+        {
+          "id": "evasion_edr_bypass",
+          "title": "EDR Evasion: ETW Patching & Unhooking",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["edr", "etw-patching", "unhooking", "syscalls"]
+        },
+        {
+          "id": "evasion_living_off_land",
+          "title": "Living Off the Land: LOLBAS & LOLBins",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["lolbas", "lolbins", "living-off-land", "built-in-tools"]
+        },
+        {
+          "id": "evasion_log_tampering",
+          "title": "Log Tampering & Event Log Clearing",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["log-tampering", "event-log", "anti-forensics"]
+        }
+      ]
+    },
+    {
+      "id": "rt_physical",
+      "title": "Physical Security Testing",
+      "description": "Assess physical security controls through tailgating, lock picking, and badge cloning.",
+      "lessons": [
+        {
+          "id": "physical_recon",
+          "title": "Physical Reconnaissance: Site Surveys & OSINT",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["physical-recon", "site-survey", "osint"]
+        },
+        {
+          "id": "physical_lock_picking",
+          "title": "Lock Picking Fundamentals: Single Pin & Raking",
+          "type": "demo",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["lock-picking", "bypass", "physical-security"]
+        },
+        {
+          "id": "physical_badge_cloning",
+          "title": "RFID Badge Cloning for Physical Access",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["rfid", "badge-cloning", "access-control", "proxmark"]
+        },
+        {
+          "id": "physical_tailgating",
+          "title": "Tailgating & Social Engineering Physical Entry",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["tailgating", "social-engineering", "physical-access"]
+        },
+        {
+          "id": "physical_usb_drops",
+          "title": "USB Drop Attacks with Rubber Ducky & BadUSB",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["usb-drop", "rubber-ducky", "badusb", "hid"]
+        },
+        {
+          "id": "rt_final_quiz",
+          "title": "Red Teaming Final Assessment",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "advanced",
+          "tags": ["assessment", "final", "red-team"]
+        }
+      ]
+    }
+  ]
+}

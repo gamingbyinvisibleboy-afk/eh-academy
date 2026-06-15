@@ -1,0 +1,97 @@
+{
+  "id": "dns_quiz",
+  "courseId": "network",
+  "module": "",
+  "order": 5,
+  "title": "DNS check",
+  "xpReward": 25,
+  "estimatedMinutes": 4,
+  "difficulty": "beginner",
+  "tags": ["dns"],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_quiz_mission",
+      "missionNumber": 1,
+      "objective": "Prove you understand DNS",
+      "target": "",
+      "tool": "",
+      "durationMin": 4,
+      "xpReward": 25,
+      "briefing": "Five quick hits to lock it in. Clear them and the DNS topic is yours — then it's on to the boss."
+    },
+    {
+      "type": "Concept",
+      "id": "dns_quiz_concept",
+      "title": "Quick recall before you start",
+      "body": "DNS turns names into addresses. A = IPv4, AAAA = IPv6, CNAME = alias, MX = mail. nslookup and dig both query it; dig +short is the scriptable pro option."
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_quiz_q1",
+      "question": "Your phone needs to load example.com. What happens FIRST?",
+      "options": [
+        "A DNS lookup turns the name into an IP",
+        "It downloads the HTML",
+        "It opens port 443",
+        "It pings the server"
+      ],
+      "correctIndex": 0,
+      "explanation": "Name resolution (DNS) comes before any connection can be made."
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_quiz_q2",
+      "question": "Which record type holds a domain's IPv4 address?",
+      "options": ["A", "MX", "CNAME", "AAAA"],
+      "correctIndex": 0,
+      "explanation": "A = the IPv4 address. AAAA is IPv6."
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_quiz_q3",
+      "question": "You want only the answer line, clean enough to pipe into a script. Which command?",
+      "options": [
+        "dig +short github.com A",
+        "nslookup github.com",
+        "ping github.com",
+        "dig github.com ANY"
+      ],
+      "correctIndex": 0,
+      "explanation": "dig +short prints just the answer — ideal for scripting."
+    },
+    {
+      "type": "TextQuestion",
+      "id": "dns_quiz_q4",
+      "question": "Which 2-letter record type would you query to find a company's mail server?",
+      "correctAnswer": "MX",
+      "caseSensitive": false,
+      "hint": "Mail eXchanger."
+    },
+    {
+      "type": "MultipleChoice",
+      "id": "dns_quiz_q5",
+      "question": "A lookup says 'Non-authoritative answer'. What does that mean?",
+      "options": [
+        "The reply came from a resolver's cache, not the domain's own server",
+        "The answer is wrong",
+        "The domain doesn't exist",
+        "You need permission to see it"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-authoritative = served from cache. Still correct, and faster."
+    },
+    {
+      "type": "Summary",
+      "id": "dns_quiz_summary",
+      "heading": "Topic cleared",
+      "points": [
+        "DNS resolves names to IPs before anything else connects.",
+        "A / AAAA / CNAME / MX each answer a different question.",
+        "nslookup to explore, dig +short to script.",
+        "Next up: the DNS boss — find a mail server with no hand-holding."
+      ]
+    }
+  ]
+}

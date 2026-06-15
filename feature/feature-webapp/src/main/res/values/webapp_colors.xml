@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="webapp_accent">#FF9F43</color>
+    <color name="webapp_container">#2D1400</color>
+    <color name="webapp_on_surface">#FFF3E0</color>
+    <color name="webapp_surface">#111827</color>
+    <color name="webapp_surface_variant">#1C2537</color>
+</resources>

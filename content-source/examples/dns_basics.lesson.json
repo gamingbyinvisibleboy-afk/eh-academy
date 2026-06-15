@@ -1,0 +1,45 @@
+{
+  "id": "dns_basics",
+  "courseId": "network",
+  "module": "net_fundamentals",
+  "order": 1,
+  "title": "What is DNS?",
+  "xpReward": 15,
+  "estimatedMinutes": 4,
+  "difficulty": "beginner",
+  "tags": ["dns", "network", "fundamentals"],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission", "id": "dns_basics_mission", "missionNumber": 1,
+      "objective": "See how a name becomes an address",
+      "target": "google.com", "tool": "nslookup", "durationMin": 4, "xpReward": 15,
+      "briefing": "Every connection you make starts by turning a name into an address. Let's watch it happen — live."
+    },
+    {
+      "type": "Concept", "id": "dns_basics_concept",
+      "title": "See how a name becomes an address",
+      "body": "Your phone knows google.com lives at an IP like 142.251.37.142. Something had to translate that name into that number. That translator is DNS."
+    },
+    {
+      "type": "Output", "id": "dns_basics_output", "label": "$ nslookup google.com", "format": "TERMINAL",
+      "text": "Server:\t\t192.168.1.1\nAddress:\t192.168.1.1#53\n\nNon-authoritative answer:\nName:\tgoogle.com\nAddress: 142.251.37.142\nName:\tgoogle.com\nAddress: 2a00:1450:4019:819::200e"
+    },
+    {
+      "type": "CommandInput", "id": "dns_basics_cmd",
+      "prompt": "Your turn: look up github.com and watch its address come back.",
+      "command": "nslookup github.com", "hint": "Type: nslookup github.com — then press Enter."
+    },
+    {
+      "type": "Why", "id": "dns_basics_why",
+      "body": "Every site you open and every API your apps call begins with a lookup exactly like the one you just ran. Break DNS and nothing else connects — that's why it's the first thing you learn and the first thing attackers target."
+    },
+    {
+      "type": "MultipleChoice", "id": "dns_basics_check",
+      "question": "What did nslookup return for google.com?",
+      "options": ["An IP address the name maps to", "The website's password", "The page's HTML source", "The server's CPU usage"],
+      "correctIndex": 0,
+      "explanation": "nslookup asks a DNS server to translate the name into its IP address(es) — here an IPv4 (142.x) and an IPv6 (2a00:...)."
+    }
+  ]
+}

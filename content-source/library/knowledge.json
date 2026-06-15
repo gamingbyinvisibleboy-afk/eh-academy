@@ -1,0 +1,665 @@
+{
+  "topics": {
+    "TOPIC.DNS": {
+      "name": "DNS \u2014 turning names into addresses",
+      "course": "COURSE.NETWORK",
+      "books": {
+        "BOOK.TANENBAUM_CN5": [
+          "611-619",
+          "616-619"
+        ],
+        "BOOK.STEVENS_TCPIP_V1": [
+          "290-296"
+        ]
+      },
+      "lessons": [
+        "dns_basics",
+        "dns_nslookup",
+        "dns_record_types",
+        "dns_dig",
+        "dns_quiz",
+        "dns_boss"
+      ],
+      "lesson_count": 6
+    }
+  },
+  "books": {
+    "BOOK.BEJTLICH_NSM": {
+      "title": "The Practice of Network Security Monitoring",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.ERICKSON_HAE2": {
+      "title": "Hacking: The Art of Exploitation",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.FORSHAW_ANP": {
+      "title": "Attacking Network Protocols",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.INTELTECHNIQUES_OSINT_11_2025": {
+      "title": "IntelTechniques - OSINT 11 2025.04.02 ",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.MOBILE_ANDROID_CHEATSHEET": {
+      "title": "Mobile Hacking Android Cheatsheet",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.NSA_VULN_PATCH": {
+      "title": "Network Security Assessment: From Vulnerability to Patch",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.OREILLY_NSA2": {
+      "title": "Network Security Assessment",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.OWASP_TESTING_GUIDE_V4": {
+      "title": "OWASP Testing Guide v4",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.PENETRATIONTESTING": {
+      "title": "penetrationtesting",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.STEVENS_TCPIP_V1": {
+      "title": "TCP/IP Illustrated, Volume 1: The Protocols",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "lessons": [
+        "dns_basics",
+        "dns_dig",
+        "dns_nslookup"
+      ],
+      "pages_cited": [
+        "290-296"
+      ],
+      "lesson_count": 3,
+      "topic_count": 1
+    },
+    "BOOK.TANENBAUM_CN5": {
+      "title": "Computer Networks",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "lessons": [
+        "dns_basics",
+        "dns_record_types"
+      ],
+      "pages_cited": [
+        "611-619",
+        "616-619"
+      ],
+      "lesson_count": 2,
+      "topic_count": 1
+    },
+    "BOOK.THE_ART_OF_INVISIBILITY": {
+      "title": "The Art of Invisibility: The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.THE_HACKER_PLAYBOOK_3": {
+      "title": "The Hacker Playbook 3: Practical Guide To Penetration Testing",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.THE_WEB_APPLICATION_HACKER": {
+      "title": "The Web Application Hacker's Handbook",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    },
+    "BOOK.WIRESHARK_NA2": {
+      "title": "Wireshark Network Analysis (Official WCNA Study Guide)",
+      "topics": [],
+      "lessons": [],
+      "pages_cited": [],
+      "lesson_count": 0,
+      "topic_count": 0
+    }
+  },
+  "lessons": {
+    "term_pwd": {
+      "id": "term_pwd",
+      "title": "Where am I?",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "navigation",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "term_ls": {
+      "id": "term_ls",
+      "title": "List what's here",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "navigation",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "term_cd": {
+      "id": "term_cd",
+      "title": "Move around",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "navigation",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "term_nav_quiz": {
+      "id": "term_nav_quiz",
+      "title": "Navigation check",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "navigation",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "file_cat": {
+      "id": "file_cat",
+      "title": "Read a file",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "files",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "file_cp_mv": {
+      "id": "file_cp_mv",
+      "title": "Copy & move",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "files",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "file_rm": {
+      "id": "file_rm",
+      "title": "Delete safely",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "files",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "perm_what": {
+      "id": "perm_what",
+      "title": "Who can do what?",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "permissions",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "perm_chmod": {
+      "id": "perm_chmod",
+      "title": "Change permissions",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "permissions",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "perm_quiz": {
+      "id": "perm_quiz",
+      "title": "Permissions check",
+      "course": "network",
+      "section": "linux_terminal",
+      "topic_node": "permissions",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "dns_basics": {
+      "id": "dns_basics",
+      "title": "What is DNS?",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "concept",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": [
+        {
+          "book": "BOOK.TANENBAUM_CN5",
+          "pages": "611-619"
+        },
+        {
+          "book": "BOOK.STEVENS_TCPIP_V1",
+          "pages": "290-296"
+        }
+      ]
+    },
+    "dns_nslookup": {
+      "id": "dns_nslookup",
+      "title": "Look it up yourself",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "practice",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": [
+        {
+          "book": "BOOK.STEVENS_TCPIP_V1",
+          "pages": "290-296"
+        }
+      ]
+    },
+    "dns_record_types": {
+      "id": "dns_record_types",
+      "title": "A, CNAME & MX records",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "concept",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": [
+        {
+          "book": "BOOK.TANENBAUM_CN5",
+          "pages": "616-619"
+        }
+      ]
+    },
+    "dns_dig": {
+      "id": "dns_dig",
+      "title": "Dig deeper",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "practice",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": [
+        {
+          "book": "BOOK.STEVENS_TCPIP_V1",
+          "pages": "290-296"
+        }
+      ]
+    },
+    "dns_quiz": {
+      "id": "dns_quiz",
+      "title": "DNS check",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "quiz",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": []
+    },
+    "dns_boss": {
+      "id": "dns_boss",
+      "title": "DNS Boss",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "dns",
+      "type": "boss",
+      "status": "built",
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "sources": []
+    },
+    "ip_what": {
+      "id": "ip_what",
+      "title": "What is an IP address?",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ip_addressing",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ip_subnet": {
+      "id": "ip_subnet",
+      "title": "Subnets & CIDR",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ip_addressing",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ip_myip": {
+      "id": "ip_myip",
+      "title": "Find your own IP",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ip_addressing",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ip_quiz": {
+      "id": "ip_quiz",
+      "title": "IP check",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ip_addressing",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "port_what": {
+      "id": "port_what",
+      "title": "What is a port?",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ports",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "port_common": {
+      "id": "port_common",
+      "title": "The ports cheat sheet",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ports",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "port_check": {
+      "id": "port_check",
+      "title": "See open ports",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "ports",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "tcp_handshake": {
+      "id": "tcp_handshake",
+      "title": "The 3-way handshake",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "tcp",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "tcp_quiz": {
+      "id": "tcp_quiz",
+      "title": "TCP check",
+      "course": "network",
+      "section": "net_fundamentals",
+      "topic_node": "tcp",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "osi_layers": {
+      "id": "osi_layers",
+      "title": "The OSI model",
+      "course": "network",
+      "section": "protocol_analysis",
+      "topic_node": "osi",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "osi_quiz": {
+      "id": "osi_quiz",
+      "title": "Layers check",
+      "course": "network",
+      "section": "protocol_analysis",
+      "topic_node": "osi",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "http_anatomy": {
+      "id": "http_anatomy",
+      "title": "Anatomy of a request",
+      "course": "network",
+      "section": "protocol_analysis",
+      "topic_node": "http",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "http_curl": {
+      "id": "http_curl",
+      "title": "Make a request",
+      "course": "network",
+      "section": "protocol_analysis",
+      "topic_node": "http",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "sniff_what": {
+      "id": "sniff_what",
+      "title": "What is sniffing?",
+      "course": "network",
+      "section": "sniffing",
+      "topic_node": "tcpdump",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "tcpdump_capture": {
+      "id": "tcpdump_capture",
+      "title": "Capture packets",
+      "course": "network",
+      "section": "sniffing",
+      "topic_node": "tcpdump",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ws_intro": {
+      "id": "ws_intro",
+      "title": "Wireshark basics",
+      "course": "network",
+      "section": "sniffing",
+      "topic_node": "wireshark",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ws_filters": {
+      "id": "ws_filters",
+      "title": "Display filters",
+      "course": "network",
+      "section": "sniffing",
+      "topic_node": "wireshark",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "arp_what": {
+      "id": "arp_what",
+      "title": "What is ARP?",
+      "course": "network",
+      "section": "arp_mitm",
+      "topic_node": "arp",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "arp_table": {
+      "id": "arp_table",
+      "title": "View the ARP table",
+      "course": "network",
+      "section": "arp_mitm",
+      "topic_node": "arp",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "arp_spoof": {
+      "id": "arp_spoof",
+      "title": "ARP spoofing",
+      "course": "network",
+      "section": "arp_mitm",
+      "topic_node": "spoofing",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "fw_what": {
+      "id": "fw_what",
+      "title": "What is a firewall?",
+      "course": "network",
+      "section": "firewall_ids",
+      "topic_node": "iptables",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ipt_rules": {
+      "id": "ipt_rules",
+      "title": "Read iptables rules",
+      "course": "network",
+      "section": "firewall_ids",
+      "topic_node": "iptables",
+      "type": "practice",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ids_what": {
+      "id": "ids_what",
+      "title": "What is an IDS?",
+      "course": "network",
+      "section": "firewall_ids",
+      "topic_node": "ids",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "vpn_what": {
+      "id": "vpn_what",
+      "title": "What is a VPN?",
+      "course": "network",
+      "section": "vpn_tunneling",
+      "topic_node": "vpn",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ssh_local": {
+      "id": "ssh_local",
+      "title": "Local port forwarding",
+      "course": "network",
+      "section": "vpn_tunneling",
+      "topic_node": "ssh_tunnel",
+      "type": "concept",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    },
+    "ssh_quiz": {
+      "id": "ssh_quiz",
+      "title": "Tunneling check",
+      "course": "network",
+      "section": "vpn_tunneling",
+      "topic_node": "ssh_tunnel",
+      "type": "quiz",
+      "status": "planned",
+      "topics": [],
+      "sources": []
+    }
+  },
+  "unsourced_built_lessons": []
+}

@@ -1,0 +1,42 @@
+plugins {
+    id("eh.android.library")
+    id("eh.android.compose")
+    id("eh.android.hilt")
+    alias(libs.plugins.roborazzi)
+}
+
+android {
+    namespace = "com.ethicalhacking.feature.terminal"
+    testOptions { unitTests { isIncludeAndroidResources = true } }
+}
+
+dependencies {
+    implementation(project(":core:core-terminal"))
+    implementation(project(":core:core-ui"))
+    implementation(project(":core:core-navigation"))
+
+    implementation(libs.androidx.lifecycle.viewmodel)
+    implementation(libs.navigation.compose)
+    implementation(libs.hilt.navigation.compose)
+
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.icons.extended)
+
+    // Portal layout capture
+    testImplementation(project(":core:core-capture"))
+    testImplementation(libs.junit)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.robolectric)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.ui.test)
+    testImplementation(libs.compose.ui.tooling)
+    debugImplementation(libs.compose.ui.test.manifest)
+}
+tasks.withType<Test>().configureEach {
+    systemProperty("portal.capture.dir",
+        layout.buildDirectory.dir("portal-capture").get().asFile.absolutePath)
+}

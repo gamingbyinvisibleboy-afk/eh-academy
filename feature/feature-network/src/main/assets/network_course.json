@@ -1,0 +1,825 @@
+{
+  "id": "network",
+  "title": "Network Security",
+  "description": "Understand network protocols, traffic analysis, and network-based attack techniques. Learn to sniff traffic, perform man-in-the-middle attacks, and evade network defenses.",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "networking_basics",
+    "linux_fundamentals"
+  ],
+  "topics": [
+    {
+      "id": "linux_terminal_practice",
+      "title": "Linux Terminal Practice",
+      "description": "Hands-on practice with essential Linux commands used in every hacking engagement. Connect via SSH and run real commands.",
+      "lessons": [
+        {
+          "id": "linux_nav_filesystem",
+          "title": "Navigating the Filesystem",
+          "type": "practice",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": [
+            "linux",
+            "filesystem",
+            "ls",
+            "pwd",
+            "cd"
+          ],
+          "commands": [
+            {
+              "id": "cmd_pwd",
+              "command": "pwd",
+              "description": "Print current working directory",
+              "expectedOutputContains": [
+                "/"
+              ]
+            },
+            {
+              "id": "cmd_ls",
+              "command": "ls -la",
+              "description": "List all files with permissions",
+              "expectedOutputContains": [
+                "total"
+              ]
+            },
+            {
+              "id": "cmd_cd",
+              "command": "cd /tmp && pwd",
+              "description": "Change to /tmp and confirm location",
+              "expectedOutputContains": [
+                "/tmp"
+              ]
+            },
+            {
+              "id": "cmd_tree",
+              "command": "find . -maxdepth 2 -type d",
+              "description": "Show directory tree (2 levels)",
+              "expectedOutputContains": [
+                "."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linux_file_ops",
+          "title": "File Operations",
+          "type": "practice",
+          "durationMin": 12,
+          "difficulty": "beginner",
+          "tags": [
+            "linux",
+            "cat",
+            "touch",
+            "cp",
+            "mv",
+            "rm"
+          ],
+          "commands": [
+            {
+              "id": "cmd_touch",
+              "command": "touch /tmp/test_eh.txt",
+              "description": "Create an empty file",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_echo",
+              "command": "echo 'EH Academy' > /tmp/test_eh.txt",
+              "description": "Write text into file",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_cat",
+              "command": "cat /tmp/test_eh.txt",
+              "description": "Read file contents",
+              "expectedOutputContains": [
+                "EH Academy"
+              ]
+            },
+            {
+              "id": "cmd_cp",
+              "command": "cp /tmp/test_eh.txt /tmp/backup.txt",
+              "description": "Copy file",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_rm",
+              "command": "rm /tmp/test_eh.txt && ls /tmp",
+              "description": "Delete file and verify",
+              "expectedOutputContains": [
+                "backup"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linux_process_mgmt",
+          "title": "Process Management",
+          "type": "practice",
+          "durationMin": 10,
+          "difficulty": "beginner",
+          "tags": [
+            "linux",
+            "ps",
+            "top",
+            "kill",
+            "grep"
+          ],
+          "commands": [
+            {
+              "id": "cmd_ps",
+              "command": "ps aux",
+              "description": "List all running processes",
+              "expectedOutputContains": [
+                "PID"
+              ]
+            },
+            {
+              "id": "cmd_ps_grep",
+              "command": "ps aux | grep ssh",
+              "description": "Filter processes — find SSH",
+              "expectedOutputContains": [
+                "ssh"
+              ]
+            },
+            {
+              "id": "cmd_uptime",
+              "command": "uptime",
+              "description": "Show system uptime and load",
+              "expectedOutputContains": [
+                "load average"
+              ]
+            },
+            {
+              "id": "cmd_free",
+              "command": "free -h",
+              "description": "Show memory usage (human-readable)",
+              "expectedOutputContains": [
+                "Mem"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linux_network_cmds",
+          "title": "Network Commands",
+          "type": "practice",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": [
+            "linux",
+            "ifconfig",
+            "ip",
+            "ping",
+            "netstat",
+            "curl"
+          ],
+          "commands": [
+            {
+              "id": "cmd_ip_a",
+              "command": "ip addr show",
+              "description": "Show network interfaces and IP addresses",
+              "expectedOutputContains": [
+                "inet"
+              ]
+            },
+            {
+              "id": "cmd_ping",
+              "command": "ping -c 3 8.8.8.8",
+              "description": "Ping Google DNS — test connectivity",
+              "expectedOutputContains": [
+                "bytes"
+              ]
+            },
+            {
+              "id": "cmd_ss",
+              "command": "ss -tulpn",
+              "description": "Show open ports and listening services",
+              "expectedOutputContains": [
+                "Netid"
+              ]
+            },
+            {
+              "id": "cmd_curl",
+              "command": "curl -s https://ifconfig.me",
+              "description": "Get your public IP address",
+              "expectedOutputContains": [
+                "."
+              ]
+            },
+            {
+              "id": "cmd_route",
+              "command": "ip route",
+              "description": "Show routing table",
+              "expectedOutputContains": [
+                "default"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linux_permissions",
+          "title": "File Permissions & Users",
+          "type": "practice",
+          "durationMin": 12,
+          "difficulty": "beginner",
+          "tags": [
+            "linux",
+            "chmod",
+            "chown",
+            "whoami",
+            "id",
+            "sudo"
+          ],
+          "commands": [
+            {
+              "id": "cmd_whoami",
+              "command": "whoami",
+              "description": "Show current user",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_id",
+              "command": "id",
+              "description": "Show UID, GID and groups",
+              "expectedOutputContains": [
+                "uid"
+              ]
+            },
+            {
+              "id": "cmd_chmod",
+              "command": "touch /tmp/perm_test.sh && chmod +x /tmp/perm_test.sh && ls -la /tmp/perm_test.sh",
+              "description": "Make a file executable",
+              "expectedOutputContains": [
+                "x"
+              ]
+            },
+            {
+              "id": "cmd_cat_etc",
+              "command": "cat /etc/passwd | head -5",
+              "description": "Read /etc/passwd — first 5 users",
+              "expectedOutputContains": [
+                "root"
+              ]
+            },
+            {
+              "id": "cmd_find_suid",
+              "command": "find /usr/bin -perm -4000 2>/dev/null | head -5",
+              "description": "Find SUID binaries in /usr/bin",
+              "expectedOutputContains": []
+            }
+          ]
+        },
+        {
+          "id": "linux_grep_pipes",
+          "title": "Grep, Pipes & Text Processing",
+          "type": "practice",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": [
+            "linux",
+            "grep",
+            "awk",
+            "sed",
+            "cut",
+            "sort",
+            "uniq"
+          ],
+          "commands": [
+            {
+              "id": "cmd_grep_r",
+              "command": "grep -r 'root' /etc/passwd",
+              "description": "Search for 'root' in passwd",
+              "expectedOutputContains": [
+                "root"
+              ]
+            },
+            {
+              "id": "cmd_awk",
+              "command": "awk -F: '{print $1, $3}' /etc/passwd | head -5",
+              "description": "Extract username and UID with awk",
+              "expectedOutputContains": [
+                "root",
+                "0"
+              ]
+            },
+            {
+              "id": "cmd_cut",
+              "command": "cut -d: -f1 /etc/passwd | sort | head -10",
+              "description": "Cut username column and sort",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_wc",
+              "command": "cat /etc/passwd | wc -l",
+              "description": "Count lines in passwd",
+              "expectedOutputContains": []
+            },
+            {
+              "id": "cmd_pipe",
+              "command": "ps aux | awk '{print $11}' | sort -u | head -10",
+              "description": "List unique process names",
+              "expectedOutputContains": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_fundamentals",
+      "title": "Network Fundamentals",
+      "description": "Build a strong foundation in networking concepts essential for security testing.",
+      "lessons": [
+        {
+          "id": "dns_basics",
+          "title": "What is DNS?",
+          "type": "lab",
+          "durationMin": 4,
+          "difficulty": "beginner",
+          "tags": [
+            "dns",
+            "fundamentals"
+          ]
+        },
+        {
+          "id": "dns_nslookup",
+          "title": "Look it up yourself",
+          "type": "lab",
+          "durationMin": 3,
+          "difficulty": "beginner",
+          "tags": [
+            "dns"
+          ]
+        },
+        {
+          "id": "dns_record_types",
+          "title": "A, CNAME & MX records",
+          "type": "theory",
+          "durationMin": 3,
+          "difficulty": "beginner",
+          "tags": [
+            "dns"
+          ]
+        },
+        {
+          "id": "dns_dig",
+          "title": "Dig deeper",
+          "type": "lab",
+          "durationMin": 3,
+          "difficulty": "beginner",
+          "tags": [
+            "dns"
+          ]
+        },
+        {
+          "id": "dns_quiz",
+          "title": "DNS check",
+          "type": "quiz",
+          "durationMin": 2,
+          "difficulty": "beginner",
+          "tags": [
+            "dns"
+          ]
+        },
+        {
+          "id": "dns_boss",
+          "title": "DNS Boss",
+          "type": "challenge",
+          "durationMin": 4,
+          "difficulty": "beginner",
+          "tags": [
+            "dns"
+          ]
+        },
+        {
+          "id": "net_osi_model",
+          "title": "OSI Model & TCP/IP Stack for Hackers",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": [
+            "osi",
+            "tcp-ip",
+            "networking"
+          ]
+        },
+        {
+          "id": "net_ip_addressing",
+          "title": "IP Addressing, Subnetting & CIDR Notation",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": [
+            "ip",
+            "subnetting",
+            "cidr"
+          ]
+        },
+        {
+          "id": "net_common_ports",
+          "title": "Common Ports & Services: The Hacker's Cheat Sheet",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": [
+            "ports",
+            "services",
+            "reference"
+          ]
+        },
+        {
+          "id": "net_tcp_handshake",
+          "title": "TCP Three-Way Handshake & Connection States",
+          "type": "demo",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": [
+            "tcp",
+            "handshake",
+            "wireshark"
+          ]
+        },
+        {
+          "id": "net_routing_protocols",
+          "title": "Routing Protocols: OSPF, BGP & RIP Vulnerabilities",
+          "type": "theory",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": [
+            "routing",
+            "ospf",
+            "bgp",
+            "vulnerabilities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_protocol_analysis",
+      "title": "Protocol Analysis",
+      "description": "Deep dive into network protocols and identify security weaknesses.",
+      "lessons": [
+        {
+          "id": "proto_wireshark_intro",
+          "title": "Wireshark: Capturing & Filtering Network Traffic",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "beginner",
+          "tags": [
+            "wireshark",
+            "packet-capture",
+            "filters"
+          ]
+        },
+        {
+          "id": "proto_http_analysis",
+          "title": "HTTP/HTTPS Traffic Analysis & Cookie Extraction",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": [
+            "http",
+            "https",
+            "cookies",
+            "wireshark"
+          ]
+        },
+        {
+          "id": "proto_dns_analysis",
+          "title": "DNS Traffic Analysis & DNS Tunneling Detection",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": [
+            "dns",
+            "tunneling",
+            "traffic-analysis"
+          ]
+        },
+        {
+          "id": "proto_smtp_imap",
+          "title": "Email Protocol Analysis: SMTP, IMAP & POP3",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": [
+            "smtp",
+            "imap",
+            "email",
+            "protocols"
+          ]
+        },
+        {
+          "id": "proto_ftp_telnet",
+          "title": "Cleartext Protocols: FTP, Telnet & SNMP Exploitation",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": [
+            "ftp",
+            "telnet",
+            "snmp",
+            "cleartext"
+          ]
+        },
+        {
+          "id": "proto_quiz",
+          "title": "Protocol Analysis Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": [
+            "assessment",
+            "protocols"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_sniffing",
+      "title": "Sniffing & Traffic Analysis",
+      "description": "Intercept and analyze network traffic to extract sensitive information.",
+      "lessons": [
+        {
+          "id": "sniff_passive_sniffing",
+          "title": "Passive Sniffing on Switched Networks",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": [
+            "sniffing",
+            "passive",
+            "switched-networks"
+          ]
+        },
+        {
+          "id": "sniff_tcpdump",
+          "title": "tcpdump: Command-Line Packet Analysis",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": [
+            "tcpdump",
+            "cli",
+            "packet-capture"
+          ]
+        },
+        {
+          "id": "sniff_ettercap",
+          "title": "Ettercap for LAN Sniffing & Filtering",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": [
+            "ettercap",
+            "sniffing",
+            "lan"
+          ]
+        },
+        {
+          "id": "sniff_credential_harvesting",
+          "title": "Credential Harvesting from Network Traffic",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": [
+            "credential-harvesting",
+            "cleartext",
+            "sniffing"
+          ]
+        },
+        {
+          "id": "sniff_ssl_stripping",
+          "title": "SSL Stripping with SSLstrip & HSTS Bypass",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": [
+            "ssl-strip",
+            "hsts",
+            "https",
+            "downgrade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_mitm",
+      "title": "ARP & Man-in-the-Middle",
+      "description": "Perform ARP poisoning and MITM attacks to intercept network communications.",
+      "lessons": [
+        {
+          "id": "mitm_arp_theory",
+          "title": "ARP Protocol Weaknesses & Spoofing Theory",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": [
+            "arp",
+            "spoofing",
+            "protocol-weakness"
+          ]
+        },
+        {
+          "id": "mitm_arp_spoofing",
+          "title": "ARP Spoofing with arpspoof & Bettercap",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": [
+            "arp-spoofing",
+            "arpspoof",
+            "bettercap"
+          ]
+        },
+        {
+          "id": "mitm_dns_spoofing",
+          "title": "DNS Spoofing to Redirect Traffic",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": [
+            "dns-spoofing",
+            "redirect",
+            "bettercap"
+          ]
+        },
+        {
+          "id": "mitm_https_interception",
+          "title": "HTTPS Interception with mitmproxy",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "advanced",
+          "tags": [
+            "mitmproxy",
+            "https",
+            "interception",
+            "certificates"
+          ]
+        },
+        {
+          "id": "mitm_detection",
+          "title": "Detecting & Defending Against MITM Attacks",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": [
+            "detection",
+            "defense",
+            "arp-inspection"
+          ]
+        },
+        {
+          "id": "mitm_quiz",
+          "title": "MITM Attacks Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": [
+            "assessment",
+            "mitm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_firewall_evasion",
+      "title": "Firewall & IDS Evasion",
+      "description": "Bypass network security controls using advanced evasion techniques.",
+      "lessons": [
+        {
+          "id": "evasion_firewall_types",
+          "title": "Types of Firewalls: Packet Filter, Stateful & NGFW",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": [
+            "firewalls",
+            "ngfw",
+            "stateful"
+          ]
+        },
+        {
+          "id": "evasion_nmap_firewall",
+          "title": "Firewall Evasion with Nmap: Fragmentation & Decoys",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": [
+            "nmap",
+            "firewall-evasion",
+            "fragmentation",
+            "decoys"
+          ]
+        },
+        {
+          "id": "evasion_ids_bypass",
+          "title": "IDS/IPS Evasion Techniques",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": [
+            "ids",
+            "ips",
+            "evasion",
+            "signatures"
+          ]
+        },
+        {
+          "id": "evasion_port_forwarding",
+          "title": "Port Forwarding & Pivoting Through Firewalls",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": [
+            "port-forwarding",
+            "pivoting",
+            "ssh"
+          ]
+        },
+        {
+          "id": "evasion_covert_channels",
+          "title": "Covert Channels: DNS, ICMP & HTTP Tunneling",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": [
+            "covert-channels",
+            "tunneling",
+            "dns-tunnel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net_vpn_tunneling",
+      "title": "VPN & Tunneling",
+      "description": "Understand VPN technologies, their security implications, and tunneling attacks.",
+      "lessons": [
+        {
+          "id": "vpn_fundamentals",
+          "title": "VPN Technologies: IPSec, OpenVPN & WireGuard",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": [
+            "vpn",
+            "ipsec",
+            "openvpn",
+            "wireguard"
+          ]
+        },
+        {
+          "id": "vpn_vpn_attacks",
+          "title": "VPN Attack Vectors: Credential Theft & Split Tunneling",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "advanced",
+          "tags": [
+            "vpn-attacks",
+            "split-tunneling",
+            "credentials"
+          ]
+        },
+        {
+          "id": "vpn_ssh_tunneling",
+          "title": "SSH Dynamic & Local Port Forwarding",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": [
+            "ssh",
+            "tunneling",
+            "socks",
+            "port-forwarding"
+          ]
+        },
+        {
+          "id": "vpn_proxychains",
+          "title": "Proxychains for Traffic Routing & Anonymization",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": [
+            "proxychains",
+            "socks",
+            "anonymization"
+          ]
+        },
+        {
+          "id": "vpn_network_quiz",
+          "title": "Network Security Final Quiz",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": [
+            "assessment",
+            "networking",
+            "final"
+          ]
+        }
+      ]
+    }
+  ]
+}

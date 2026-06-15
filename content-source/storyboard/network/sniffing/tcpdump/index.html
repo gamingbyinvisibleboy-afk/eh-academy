@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><title>tcpdump · Network Security</title><style>
+ :root{--a:#4D79FF}
+ *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+ body{background:#0a0e16;color:#e8eef3;padding:28px 40px 80px}
+ a{color:inherit;text-decoration:none}
+ .crumb{color:#8aa0b2;font-size:14px;margin-bottom:18px} .crumb a:hover{color:var(--a)} .crumb b{color:#e8eef3}
+ h1{font-size:28px} .sub{color:#8aa0b2;margin:6px 0 26px;font-size:15px}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+ .card{background:#0e1420;border:1px solid #1b2533;border-radius:14px;padding:18px;display:block;transition:.15s}
+ .card:hover{border-color:var(--a);transform:translateY(-2px)}
+ .cnum{color:var(--a);font-weight:800;font-size:13px;letter-spacing:1px}
+ .ct{font-size:18px;font-weight:700;margin:6px 0} .cm{color:#9fb3c8;font-size:13px} .cs{color:#7e8fa3;font-size:12px;margin-top:8px}
+ .lesson{background:#0e1420;border:1px solid #1b2533;border-radius:14px;padding:14px 16px;margin:12px 0}
+ .lhead{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+ .lnum{background:var(--a);color:#04141a;font-weight:800;width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px}
+ .ltitle{font-size:17px;font-weight:700}
+ .lt{font-size:12px;color:#9fb3c8;background:#16202e;border:1px solid #243140;border-radius:20px;padding:3px 10px}
+ .lt.xp{color:#ffd166;border-color:#5a4d1f} .lt.st{margin-left:auto}
+ .strip{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 12px}
+ .screen{flex:0 0 220px;height:380px;background:#0c1014;border:1px solid #243140;border-radius:18px;display:flex;flex-direction:column;overflow:hidden}
+ .screen.planned{border-style:dashed;opacity:.85}
+ .scr-body{flex:1;padding:16px;overflow:hidden}
+ .cta{margin:10px;height:34px;border-radius:9px;background:var(--a);color:#04141a;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;letter-spacing:1px}
+ .kick{color:var(--a);font-weight:800;letter-spacing:2px;font-size:12px;margin-bottom:8px}
+ .h1{font-size:21px;font-weight:800;line-height:25px;margin-bottom:12px} .h2{font-size:16px;font-weight:700;margin-bottom:8px}
+ .scr-body p{font-size:13px;line-height:19px;color:#9fb3c8}
+ .tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:3px 8px;border-radius:6px;margin-bottom:8px;background:#16202e;color:#7dd3fc}
+ .tag.o{color:#34d399} .tag.p,.tag.q{color:#a5b4fc} .tag.w{color:#7dd3fc}
+ .tgt{background:#05080b;border:1px solid var(--a);border-radius:10px;padding:10px;margin-bottom:10px}
+ .tlab{color:#8aa0b2;font-size:10px;letter-spacing:1px} .tval{font-family:monospace;font-size:18px;color:#fff}
+ .chips{display:flex;gap:6px;flex-wrap:wrap} .chip{background:#16202e;border:1px solid #243140;border-radius:14px;padding:4px 10px;font-size:11px;color:#cfe}
+ .term{background:#05080b;border:1px solid #1c2a33;border-radius:8px;padding:10px;font-family:monospace;font-size:11px;line-height:17px}
+ .term span{display:block;color:#9fb3c8} .term span:first-child{color:var(--a)}
+ .inp{background:#05080b;border:1px solid var(--a);border-radius:8px;padding:10px;font-family:monospace;font-size:13px;color:#fff;margin-top:6px}
+ .cur{display:inline-block;width:2px;height:14px;background:var(--a);vertical-align:middle}
+ .opt{border:1px solid #243140;border-radius:8px;padding:8px;font-size:12px;margin-top:6px;color:#cdd9e3} .opt.ok{border-color:var(--a);color:#fff}
+ ul{margin-left:16px} li{font-size:12px;line-height:18px;color:#9fb3c8} .soon{margin-top:12px;color:#54677a;font-size:12px;font-style:italic}
+ .dlg{border-color:var(--a)} .dlgc{display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:4px}
+ .xpchip{color:#ffd166;border-color:#5a4d1f;margin-top:6px}
+ .srcs{color:#6f8196;font-size:11px;margin:-4px 0 8px;font-family:monospace}
+ .pbar{height:8px;background:#16202e;border-radius:6px;overflow:hidden;display:flex;max-width:520px;margin:0 0 22px}
+ .pb-built{background:#34d399} .pb-bp{background:#a5b4fc}
+ .screen::before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:44px;height:4px;border-radius:3px;background:#26303d;z-index:3}
+ .screen{position:relative} .scr-body{padding-top:20px}
+</style></head><body><div class="crumb"><a href="../../index.html">Network Security</a> › <a href="../index.html">Sniffing &amp; Traffic</a> › <b>tcpdump</b></div><h1>tcpdump</h1><div class="sub">2 lessons · 🕓 planned 2</div><div class="pbar"><span class="pb-built" style="width:0%"></span><span class="pb-bp" style="width:0%"></span></div><div class="lesson"><div class="lhead"><span class="lnum">1</span><span class="ltitle">What is sniffing?</span><span class="lt">📖 Concept</span><span class="lt xp">⚡15</span><span class="lt st">🕓 planned</span></div><div class="strip"><div class="screen dlg"><div class="scr-body dlgc"><div class="kick">TCPDUMP</div><div class="h1">What is sniffing?</div><p style="margin:6px 0 10px">You'll learn: Reading packets off the wire</p><span class="chip">📖 Concept</span><div class="chip xpchip">⚡ +15 XP</div></div><div class="cta">START</div></div><div class="screen planned"><div class="scr-body"><div class="kick">📖 Concept</div><div class="h2">What is sniffing?</div><p><b>You'll learn:</b><br>Reading packets off the wire</p><div class="soon">pages not authored yet</div></div></div></div></div><div class="lesson"><div class="lhead"><span class="lnum">2</span><span class="ltitle">Capture packets</span><span class="lt">⌨️ Practice</span><span class="lt xp">⚡15</span><span class="lt st">🕓 planned</span></div><div class="strip"><div class="screen dlg"><div class="scr-body dlgc"><div class="kick">TCPDUMP</div><div class="h1">Capture packets</div><p style="margin:6px 0 10px">You'll learn: tcpdump basics</p><span class="chip">⌨️ Practice</span><div class="chip xpchip">⚡ +15 XP</div></div><div class="cta">START</div></div><div class="screen planned"><div class="scr-body"><div class="kick">⌨️ Practice</div><div class="h2">Capture packets</div><p><b>You'll learn:</b><br>tcpdump basics</p><div class="soon">pages not authored yet</div></div></div></div></div></body></html>

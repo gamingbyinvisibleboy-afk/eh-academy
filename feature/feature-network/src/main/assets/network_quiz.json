@@ -1,0 +1,239 @@
+{
+  "courseId": "network",
+  "questions": [
+    {
+      "id": "net_fundamentals_q1",
+      "question": "[TODO] Question 1 about: Network Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_fundamentals_q2",
+      "question": "[TODO] Question 2 about: Network Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_fundamentals_q3",
+      "question": "[TODO] Question 3 about: Network Fundamentals",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Network Fundamentals question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_protocol_analysis_q1",
+      "question": "[TODO] Question 1 about: Protocol Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Protocol Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_protocol_analysis_q2",
+      "question": "[TODO] Question 2 about: Protocol Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Protocol Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_protocol_analysis_q3",
+      "question": "[TODO] Question 3 about: Protocol Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Protocol Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_sniffing_q1",
+      "question": "[TODO] Question 1 about: Sniffing & Traffic Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Sniffing & Traffic Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_sniffing_q2",
+      "question": "[TODO] Question 2 about: Sniffing & Traffic Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Sniffing & Traffic Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_sniffing_q3",
+      "question": "[TODO] Question 3 about: Sniffing & Traffic Analysis",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Sniffing & Traffic Analysis question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_mitm_q1",
+      "question": "[TODO] Question 1 about: ARP & Man-in-the-Middle",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this ARP & Man-in-the-Middle question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_mitm_q2",
+      "question": "[TODO] Question 2 about: ARP & Man-in-the-Middle",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this ARP & Man-in-the-Middle question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_mitm_q3",
+      "question": "[TODO] Question 3 about: ARP & Man-in-the-Middle",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this ARP & Man-in-the-Middle question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_firewall_evasion_q1",
+      "question": "[TODO] Question 1 about: Firewall & IDS Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Firewall & IDS Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_firewall_evasion_q2",
+      "question": "[TODO] Question 2 about: Firewall & IDS Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Firewall & IDS Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_firewall_evasion_q3",
+      "question": "[TODO] Question 3 about: Firewall & IDS Evasion",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Firewall & IDS Evasion question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_vpn_tunneling_q1",
+      "question": "[TODO] Question 1 about: VPN & Tunneling",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this VPN & Tunneling question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_vpn_tunneling_q2",
+      "question": "[TODO] Question 2 about: VPN & Tunneling",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this VPN & Tunneling question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "net_vpn_tunneling_q3",
+      "question": "[TODO] Question 3 about: VPN & Tunneling",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this VPN & Tunneling question.",
+      "difficulty": "medium"
+    }
+  ]
+}

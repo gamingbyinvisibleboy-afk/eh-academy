@@ -1,0 +1,78 @@
+# Ensures at least 1 pod always available during voluntary disruptions (node drains)
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: auth-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: auth-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: progress-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: progress-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: leaderboard-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: leaderboard-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: purchase-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: purchase-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: config-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: config-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: content-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: content-service
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: notification-service-pdb
+  namespace: ehacademy
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: notification-service

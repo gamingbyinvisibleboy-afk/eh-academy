@@ -1,0 +1,101 @@
+{
+  "id": "dns_nslookup",
+  "courseId": "network",
+  "module": "",
+  "order": 2,
+  "title": "Look it up yourself",
+  "xpReward": 15,
+  "estimatedMinutes": 4,
+  "difficulty": "beginner",
+  "tags": [
+    "dns"
+  ],
+  "prerequisites": [],
+  "blocks": [
+    {
+      "type": "Mission",
+      "id": "dns_nslookup_mission",
+      "missionNumber": 1,
+      "objective": "Run your own DNS lookup",
+      "target": "github.com",
+      "tool": "nslookup",
+      "durationMin": 4,
+      "xpReward": 15,
+      "briefing": "You've seen DNS — now you drive it. One command, any domain on Earth, a real answer in milliseconds. By the end you'll be able to look up anything.",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-296"
+      }
+    },
+    {
+      "type": "Concept",
+      "id": "dns_nslookup_concept",
+      "title": "Run your own DNS lookup",
+      "body": "nslookup means 'name server lookup'. You hand it a name, it asks a DNS server, and it prints back the IP. It ships built-in on Windows, macOS and Linux — no install, ready right now.",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-296"
+      }
+    },
+    {
+      "type": "Output",
+      "id": "dns_nslookup_output",
+      "label": "$ nslookup github.com",
+      "format": "TERMINAL",
+      "text": "Non-authoritative answer:\nName:\tgithub.com\nAddress: 20.233.83.145",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-296"
+      }
+    },
+    {
+      "type": "Tip",
+      "id": "dns_nslookup_tip",
+      "text": "\"Non-authoritative answer\" just means the reply came from your resolver's cache, not directly from the domain's own name server. It's still the right answer — and it's why repeat lookups feel instant."
+    },
+    {
+      "type": "CommandInput",
+      "id": "dns_nslookup_cmd",
+      "prompt": "Your turn: resolve wikipedia.org.",
+      "command": "nslookup wikipedia.org",
+      "hint": "Type: nslookup wikipedia.org",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-296"
+      }
+    },
+    {
+      "type": "Why",
+      "id": "dns_nslookup_why",
+      "body": "This is the first command in almost every recon workflow — map a target's names to addresses and you know where everything actually lives. You'll reach for it constantly.",
+      "source": {
+        "book": "BOOK.STEVENS_TCPIP_V1",
+        "pages": "290-296"
+      }
+    },
+    {
+      "type": "Warning",
+      "id": "dns_nslookup_warning",
+      "text": "Looking up a name is passive and harmless — but only ever probe systems you own or have written permission to test. The skills here are for defenders and authorised testers, not trespassers."
+    },
+    {
+      "type": "TextQuestion",
+      "id": "dns_nslookup_check",
+      "question": "Type the single command that resolves the domain example.com to its IP.",
+      "correctAnswer": "nslookup example.com",
+      "caseSensitive": false,
+      "hint": "It's the tool you just used, followed by the domain name."
+    },
+    {
+      "type": "Summary",
+      "id": "dns_nslookup_summary",
+      "heading": "Key Takeaways",
+      "points": [
+        "nslookup <domain> resolves any name to its IP — built in everywhere.",
+        "A 'non-authoritative answer' comes from cache; it's still correct.",
+        "It's the opening move of nearly every recon workflow.",
+        "Only run lookups against targets you're authorised to test."
+      ]
+    }
+  ]
+}

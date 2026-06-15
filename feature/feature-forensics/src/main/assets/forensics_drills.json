@@ -1,0 +1,49 @@
+{
+  "courseId": "forensics",
+  "drills": [
+    {
+      "id": "fo_d01",
+      "scenario": "Create a bit-for-bit image of /dev/sdb to evidence.img using dd",
+      "hint": "dd if=/dev/sdb ...",
+      "answer": "dd if=/dev/sdb of=evidence.img bs=512 conv=noerror,sync",
+      "acceptAlternatives": [
+        "dd if=/dev/sdb of=evidence.img"
+      ],
+      "explanation": "dd creates a forensic image. conv=noerror,sync handles bad sectors. bs=512 matches sector size.",
+      "difficulty": "medium",
+      "xpReward": 20
+    },
+    {
+      "id": "fo_d02",
+      "scenario": "Calculate the MD5 hash of evidence.img to verify integrity",
+      "hint": "md5sum ...",
+      "answer": "md5sum evidence.img",
+      "acceptAlternatives": [],
+      "explanation": "Hashing a forensic image before and after analysis proves the evidence wasn't tampered with.",
+      "difficulty": "easy",
+      "xpReward": 10
+    },
+    {
+      "id": "fo_d03",
+      "scenario": "Use Volatility to list all running processes from a Windows memory dump mem.raw (use windows.pslist plugin)",
+      "hint": "vol -f mem.raw windows.pslist",
+      "answer": "vol -f mem.raw windows.pslist",
+      "acceptAlternatives": [
+        "volatility3 -f mem.raw windows.pslist"
+      ],
+      "explanation": "Volatility analyzes memory dumps. windows.pslist lists processes from the EPROCESS linked list.",
+      "difficulty": "medium",
+      "xpReward": 20
+    },
+    {
+      "id": "fo_d04",
+      "scenario": "Use Autopsy to open a disk image (give the CLI command to start Autopsy)",
+      "hint": "autopsy ...",
+      "answer": "autopsy",
+      "acceptAlternatives": [],
+      "explanation": "Autopsy is a GUI forensic tool. Run 'autopsy' then open a browser to http://localhost:9999/autopsy.",
+      "difficulty": "easy",
+      "xpReward": 10
+    }
+  ]
+}

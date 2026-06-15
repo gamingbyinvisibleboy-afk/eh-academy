@@ -1,0 +1,408 @@
+{
+  "counts": {
+    "covered": 6,
+    "built_unsourced": 0,
+    "planned_sourced": 0,
+    "planned_unsourced": 36
+  },
+  "total": 42,
+  "covered_pct": 14.3,
+  "rows": {
+    "covered": [
+      {
+        "lesson": "dns_basics",
+        "title": "What is DNS?",
+        "teaches": "How a name becomes an IP address",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      },
+      {
+        "lesson": "dns_nslookup",
+        "title": "Look it up yourself",
+        "teaches": "Run a real DNS query with nslookup",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      },
+      {
+        "lesson": "dns_record_types",
+        "title": "A, CNAME & MX records",
+        "teaches": "The record types DNS returns",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      },
+      {
+        "lesson": "dns_dig",
+        "title": "Dig deeper",
+        "teaches": "Query specific records with dig",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      },
+      {
+        "lesson": "dns_quiz",
+        "title": "DNS check",
+        "teaches": "Prove you understand DNS",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      },
+      {
+        "lesson": "dns_boss",
+        "title": "DNS Boss",
+        "teaches": "Find the mail server of a domain",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "dns",
+        "topics": [
+          "TOPIC.DNS"
+        ]
+      }
+    ],
+    "built_unsourced": [],
+    "planned_sourced": [],
+    "planned_unsourced": [
+      {
+        "lesson": "term_pwd",
+        "title": "Where am I?",
+        "teaches": "Find your location with pwd",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "navigation",
+        "topics": []
+      },
+      {
+        "lesson": "term_ls",
+        "title": "List what's here",
+        "teaches": "See files with ls",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "navigation",
+        "topics": []
+      },
+      {
+        "lesson": "term_cd",
+        "title": "Move around",
+        "teaches": "Change directory with cd",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "navigation",
+        "topics": []
+      },
+      {
+        "lesson": "term_nav_quiz",
+        "title": "Navigation check",
+        "teaches": "Prove you can move around",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "navigation",
+        "topics": []
+      },
+      {
+        "lesson": "file_cat",
+        "title": "Read a file",
+        "teaches": "Print a file with cat",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "files",
+        "topics": []
+      },
+      {
+        "lesson": "file_cp_mv",
+        "title": "Copy & move",
+        "teaches": "cp and mv",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "files",
+        "topics": []
+      },
+      {
+        "lesson": "file_rm",
+        "title": "Delete safely",
+        "teaches": "rm and why it's dangerous",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "files",
+        "topics": []
+      },
+      {
+        "lesson": "perm_what",
+        "title": "Who can do what?",
+        "teaches": "Read rwx permissions",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "permissions",
+        "topics": []
+      },
+      {
+        "lesson": "perm_chmod",
+        "title": "Change permissions",
+        "teaches": "chmod basics",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "permissions",
+        "topics": []
+      },
+      {
+        "lesson": "perm_quiz",
+        "title": "Permissions check",
+        "teaches": "Lock in permissions",
+        "course": "network",
+        "section": "linux_terminal",
+        "topic_node": "permissions",
+        "topics": []
+      },
+      {
+        "lesson": "ip_what",
+        "title": "What is an IP address?",
+        "teaches": "IPv4 vs IPv6, public vs private",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ip_addressing",
+        "topics": []
+      },
+      {
+        "lesson": "ip_subnet",
+        "title": "Subnets & CIDR",
+        "teaches": "Read a /24 subnet",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ip_addressing",
+        "topics": []
+      },
+      {
+        "lesson": "ip_myip",
+        "title": "Find your own IP",
+        "teaches": "ip addr / ifconfig",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ip_addressing",
+        "topics": []
+      },
+      {
+        "lesson": "ip_quiz",
+        "title": "IP check",
+        "teaches": "Lock in IP addressing",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ip_addressing",
+        "topics": []
+      },
+      {
+        "lesson": "port_what",
+        "title": "What is a port?",
+        "teaches": "Ports = doors into a host",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ports",
+        "topics": []
+      },
+      {
+        "lesson": "port_common",
+        "title": "The ports cheat sheet",
+        "teaches": "22/80/443/53 and friends",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ports",
+        "topics": []
+      },
+      {
+        "lesson": "port_check",
+        "title": "See open ports",
+        "teaches": "ss / netstat",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "ports",
+        "topics": []
+      },
+      {
+        "lesson": "tcp_handshake",
+        "title": "The 3-way handshake",
+        "teaches": "SYN, SYN-ACK, ACK",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "tcp",
+        "topics": []
+      },
+      {
+        "lesson": "tcp_quiz",
+        "title": "TCP check",
+        "teaches": "Lock in the handshake",
+        "course": "network",
+        "section": "net_fundamentals",
+        "topic_node": "tcp",
+        "topics": []
+      },
+      {
+        "lesson": "osi_layers",
+        "title": "The OSI model",
+        "teaches": "7 layers, security analyst's view",
+        "course": "network",
+        "section": "protocol_analysis",
+        "topic_node": "osi",
+        "topics": []
+      },
+      {
+        "lesson": "osi_quiz",
+        "title": "Layers check",
+        "teaches": "Map tools to layers",
+        "course": "network",
+        "section": "protocol_analysis",
+        "topic_node": "osi",
+        "topics": []
+      },
+      {
+        "lesson": "http_anatomy",
+        "title": "Anatomy of a request",
+        "teaches": "Method, headers, body",
+        "course": "network",
+        "section": "protocol_analysis",
+        "topic_node": "http",
+        "topics": []
+      },
+      {
+        "lesson": "http_curl",
+        "title": "Make a request",
+        "teaches": "curl -v a site",
+        "course": "network",
+        "section": "protocol_analysis",
+        "topic_node": "http",
+        "topics": []
+      },
+      {
+        "lesson": "sniff_what",
+        "title": "What is sniffing?",
+        "teaches": "Reading packets off the wire",
+        "course": "network",
+        "section": "sniffing",
+        "topic_node": "tcpdump",
+        "topics": []
+      },
+      {
+        "lesson": "tcpdump_capture",
+        "title": "Capture packets",
+        "teaches": "tcpdump basics",
+        "course": "network",
+        "section": "sniffing",
+        "topic_node": "tcpdump",
+        "topics": []
+      },
+      {
+        "lesson": "ws_intro",
+        "title": "Wireshark basics",
+        "teaches": "The capture UI",
+        "course": "network",
+        "section": "sniffing",
+        "topic_node": "wireshark",
+        "topics": []
+      },
+      {
+        "lesson": "ws_filters",
+        "title": "Display filters",
+        "teaches": "Filter to what matters",
+        "course": "network",
+        "section": "sniffing",
+        "topic_node": "wireshark",
+        "topics": []
+      },
+      {
+        "lesson": "arp_what",
+        "title": "What is ARP?",
+        "teaches": "IP → MAC resolution",
+        "course": "network",
+        "section": "arp_mitm",
+        "topic_node": "arp",
+        "topics": []
+      },
+      {
+        "lesson": "arp_table",
+        "title": "View the ARP table",
+        "teaches": "arp -a",
+        "course": "network",
+        "section": "arp_mitm",
+        "topic_node": "arp",
+        "topics": []
+      },
+      {
+        "lesson": "arp_spoof",
+        "title": "ARP spoofing",
+        "teaches": "How MITM poisons ARP",
+        "course": "network",
+        "section": "arp_mitm",
+        "topic_node": "spoofing",
+        "topics": []
+      },
+      {
+        "lesson": "fw_what",
+        "title": "What is a firewall?",
+        "teaches": "Allow/deny rules",
+        "course": "network",
+        "section": "firewall_ids",
+        "topic_node": "iptables",
+        "topics": []
+      },
+      {
+        "lesson": "ipt_rules",
+        "title": "Read iptables rules",
+        "teaches": "iptables -L",
+        "course": "network",
+        "section": "firewall_ids",
+        "topic_node": "iptables",
+        "topics": []
+      },
+      {
+        "lesson": "ids_what",
+        "title": "What is an IDS?",
+        "teaches": "Detection vs prevention",
+        "course": "network",
+        "section": "firewall_ids",
+        "topic_node": "ids",
+        "topics": []
+      },
+      {
+        "lesson": "vpn_what",
+        "title": "What is a VPN?",
+        "teaches": "Encrypted tunnels",
+        "course": "network",
+        "section": "vpn_tunneling",
+        "topic_node": "vpn",
+        "topics": []
+      },
+      {
+        "lesson": "ssh_local",
+        "title": "Local port forwarding",
+        "teaches": "ssh -L explained",
+        "course": "network",
+        "section": "vpn_tunneling",
+        "topic_node": "ssh_tunnel",
+        "topics": []
+      },
+      {
+        "lesson": "ssh_quiz",
+        "title": "Tunneling check",
+        "teaches": "Lock in tunneling",
+        "course": "network",
+        "section": "vpn_tunneling",
+        "topic_node": "ssh_tunnel",
+        "topics": []
+      }
+    ]
+  }
+}

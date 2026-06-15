@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wireless_title">Wireless Security</string>
+    <string name="wireless_subtitle">WiFi, Bluetooth &amp; RF hacking techniques</string>
+    <string name="wireless_difficulty">Intermediate</string>
+    <string name="wireless_duration">19 hours</string>
+    <string name="wireless_lessons">27 lessons</string>
+    <string name="wireless_certificate_title">Certificate of Completion: Wireless Security</string>
+    <string name="wireless_quiz_title">Wireless Security Quiz</string>
+    <string name="wireless_completion_msg">You have completed the Wireless Security course!</string>
+</resources>

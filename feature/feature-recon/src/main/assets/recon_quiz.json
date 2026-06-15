@@ -1,0 +1,200 @@
+{
+  "courseId": "recon",
+  "questions": [
+    {
+      "id": "recon_passive_q1",
+      "question": "[TODO] Question 1 about: Passive Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Passive Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_passive_q2",
+      "question": "[TODO] Question 2 about: Passive Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Passive Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_passive_q3",
+      "question": "[TODO] Question 3 about: Passive Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Passive Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_active_q1",
+      "question": "[TODO] Question 1 about: Active Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Active Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_active_q2",
+      "question": "[TODO] Question 2 about: Active Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Active Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_active_q3",
+      "question": "[TODO] Question 3 about: Active Reconnaissance",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Active Reconnaissance question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_osint_frameworks_q1",
+      "question": "[TODO] Question 1 about: OSINT Frameworks & Tools",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OSINT Frameworks & Tools question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_osint_frameworks_q2",
+      "question": "[TODO] Question 2 about: OSINT Frameworks & Tools",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OSINT Frameworks & Tools question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_osint_frameworks_q3",
+      "question": "[TODO] Question 3 about: OSINT Frameworks & Tools",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this OSINT Frameworks & Tools question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_social_media_q1",
+      "question": "[TODO] Question 1 about: Social Media Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Social Media Intelligence question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_social_media_q2",
+      "question": "[TODO] Question 2 about: Social Media Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Social Media Intelligence question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_social_media_q3",
+      "question": "[TODO] Question 3 about: Social Media Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Social Media Intelligence question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_domain_dns_q1",
+      "question": "[TODO] Question 1 about: Domain & DNS Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Domain & DNS Intelligence question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_domain_dns_q2",
+      "question": "[TODO] Question 2 about: Domain & DNS Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Domain & DNS Intelligence question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "recon_domain_dns_q3",
+      "question": "[TODO] Question 3 about: Domain & DNS Intelligence",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Domain & DNS Intelligence question.",
+      "difficulty": "medium"
+    }
+  ]
+}

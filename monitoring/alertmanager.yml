@@ -1,0 +1,50 @@
+global:
+  resolve_timeout: 5m
+  slack_api_url: REPLACE_WITH_SLACK_WEBHOOK
+
+templates:
+  - '/etc/alertmanager/templates/*.tmpl'
+
+route:
+  receiver: slack-critical
+  group_by: [ alertname, cluster, service ]
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 12h
+  routes:
+    - receiver: slack-warning
+      match:
+        severity: warning
+    - receiver: pagerduty-critical
+      match:
+        severity: critical
+      repeat_interval: 1h
+
+receivers:
+  - name: slack-critical
+    slack_configs:
+      - channel: '#alerts-critical'
+        title: '🚨 {{ .GroupLabels.alertname }}'
+        text: '{{ range .Alerts }}{{ .Annotations.description }}
+{{ end }}'
+        send_resolved: true
+
+  - name: slack-warning
+    slack_configs:
+      - channel: '#alerts-warning'
+        title: '⚠️ {{ .GroupLabels.alertname }}'
+        text: '{{ range .Alerts }}{{ .Annotations.description }}
+{{ end }}'
+        send_resolved: true
+
+  - name: pagerduty-critical
+    pagerduty_configs:
+      - service_key: REPLACE_WITH_PAGERDUTY_KEY
+        description: '{{ .CommonAnnotations.summary }}'
+
+inhibit_rules:
+  - source_match:
+      severity: critical
+    target_match:
+      severity: warning
+    equal: [ alertname, cluster ]

@@ -1,0 +1,2 @@
+One rule to remember
+If you add something and it doesn't appear in the Explorer after running the script — it means it wasn't registered. Check that you called the correct registry with a stable ID and metadata. The parser only sees what's registered; it can't discover unregistered code. 

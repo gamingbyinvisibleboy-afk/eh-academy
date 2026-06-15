@@ -1,0 +1,200 @@
+{
+  "courseId": "wireless",
+  "questions": [
+    {
+      "id": "wifi_fundamentals_q1",
+      "question": "[TODO] Question 1 about: WiFi Fundamentals & Standards",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WiFi Fundamentals & Standards question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_fundamentals_q2",
+      "question": "[TODO] Question 2 about: WiFi Fundamentals & Standards",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WiFi Fundamentals & Standards question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_fundamentals_q3",
+      "question": "[TODO] Question 3 about: WiFi Fundamentals & Standards",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WiFi Fundamentals & Standards question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_attacks_q1",
+      "question": "[TODO] Question 1 about: WEP/WPA/WPA2 Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WEP/WPA/WPA2 Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_attacks_q2",
+      "question": "[TODO] Question 2 about: WEP/WPA/WPA2 Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WEP/WPA/WPA2 Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_attacks_q3",
+      "question": "[TODO] Question 3 about: WEP/WPA/WPA2 Attacks",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this WEP/WPA/WPA2 Attacks question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_evil_twin_q1",
+      "question": "[TODO] Question 1 about: Evil Twin & Rogue AP",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evil Twin & Rogue AP question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_evil_twin_q2",
+      "question": "[TODO] Question 2 about: Evil Twin & Rogue AP",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evil Twin & Rogue AP question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wifi_evil_twin_q3",
+      "question": "[TODO] Question 3 about: Evil Twin & Rogue AP",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Evil Twin & Rogue AP question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bluetooth_security_q1",
+      "question": "[TODO] Question 1 about: Bluetooth Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Bluetooth Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bluetooth_security_q2",
+      "question": "[TODO] Question 2 about: Bluetooth Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Bluetooth Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bluetooth_security_q3",
+      "question": "[TODO] Question 3 about: Bluetooth Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this Bluetooth Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rfid_nfc_q1",
+      "question": "[TODO] Question 1 about: RFID & NFC Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this RFID & NFC Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rfid_nfc_q2",
+      "question": "[TODO] Question 2 about: RFID & NFC Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this RFID & NFC Security question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rfid_nfc_q3",
+      "question": "[TODO] Question 3 about: RFID & NFC Security",
+      "options": [
+        "[TODO] Option A \u2014 correct answer",
+        "[TODO] Option B",
+        "[TODO] Option C",
+        "[TODO] Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "[TODO] Explain why option A is correct for this RFID & NFC Security question.",
+      "difficulty": "medium"
+    }
+  ]
+}

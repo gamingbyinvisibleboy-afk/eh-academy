@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "_doc": {
+    "what": "The Book Library registry — every reference book the course content is sourced from.",
+    "why": "Lessons must be grounded in real books (accurate, deep, citable), not authored from memory. This registry makes thousands of books usable: you query it, you never re-read raw PDFs.",
+    "how": "Append-only. Each book gets a PERMANENT stable id (BOOK.*). Drop a PDF in pdf/, add a row here, run the indexer to cache its TOC (toc/<id>.json) + full text (text/<id>.txt). Never rename or remove an id.",
+    "id_scheme": "BOOK.<AUTHOR_OR_TITLE_SLUG><EDITION?> — uppercase, [^A-Z0-9]->_. e.g. BOOK.TANENBAUM_CN5, BOOK.STEVENS_TCPIP_V1.",
+    "fields": {
+      "id": "permanent stable id, BOOK.*",
+      "title": "book title",
+      "author": "author(s)",
+      "edition": "edition / volume label",
+      "year": "publication year (int, or null)",
+      "file": "path to the PDF, relative to repo root",
+      "pages": "total page count (int, from pdfinfo)",
+      "feeds": "list of COURSE.* ids this book supplies content for",
+      "topics": "list of TOPIC.* ids this book covers (grows as lessons are researched)",
+      "text": "path to the cached extracted-text sidecar (text/<id>.txt)",
+      "toc": "path to the cached table-of-contents sidecar (toc/<id>.json)",
+      "added": "date the book was registered (YYYY-MM-DD)"
+    }
+  },
+  "books": [
+    {
+      "id": "BOOK.TANENBAUM_CN5",
+      "title": "Computer Networks",
+      "author": "Andrew S. Tanenbaum, David J. Wetherall",
+      "edition": "5th",
+      "year": 2011,
+      "file": "pdf/computer-networks-tanenbaum-5th-edition.pdf",
+      "pages": 962,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "text": "content-source/text/BOOK.TANENBAUM_CN5.txt",
+      "toc": "content-source/toc/BOOK.TANENBAUM_CN5.json",
+      "added": "2026-06-14",
+      "hash": "7d0f74c3bdd7e72dc8700fd1e1545967"
+    },
+    {
+      "id": "BOOK.STEVENS_TCPIP_V1",
+      "title": "TCP/IP Illustrated, Volume 1: The Protocols",
+      "author": "W. Richard Stevens",
+      "edition": "Vol. 1",
+      "year": 1994,
+      "file": "pdf/Stevens W.R. - TCP IP Illustrated, Vol.1, The Protocols.pdf",
+      "pages": 841,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "text": "content-source/text/BOOK.STEVENS_TCPIP_V1.txt",
+      "toc": "content-source/toc/BOOK.STEVENS_TCPIP_V1.json",
+      "added": "2026-06-14",
+      "hash": "5b9d1280f5153c79b26fc7390934c186"
+    },
+    {
+      "id": "BOOK.WIRESHARK_NA2",
+      "title": "Wireshark Network Analysis (Official WCNA Study Guide)",
+      "author": "Laura Chappell",
+      "edition": "2nd",
+      "year": 2012,
+      "file": "pdf/wireshark-network-analysis-second-edition.pdf",
+      "pages": 461,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.WIRESHARK_NA2.txt",
+      "toc": "content-source/toc/BOOK.WIRESHARK_NA2.json",
+      "added": "2026-06-14",
+      "hash": "ad4ad4522ff06d9485d3b7aecb9b02c3"
+    },
+    {
+      "id": "BOOK.FORSHAW_ANP",
+      "title": "Attacking Network Protocols",
+      "author": "James Forshaw",
+      "edition": "1st",
+      "year": 2017,
+      "file": "pdf/attackingnetworkprotocols_ebook.pdf",
+      "pages": 340,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.FORSHAW_ANP.txt",
+      "toc": "content-source/toc/BOOK.FORSHAW_ANP.json",
+      "added": "2026-06-14",
+      "hash": "82e45182599783c733cde6cdb5ea44ac"
+    },
+    {
+      "id": "BOOK.BEJTLICH_NSM",
+      "title": "The Practice of Network Security Monitoring",
+      "author": "Richard Bejtlich",
+      "edition": "1st",
+      "year": 2013,
+      "file": "pdf/The Practice of Network Security Monitoring.pdf",
+      "pages": 380,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.BEJTLICH_NSM.txt",
+      "toc": "content-source/toc/BOOK.BEJTLICH_NSM.json",
+      "added": "2026-06-14",
+      "hash": "d2f0d1e97234c0e98349dbdd2df27f96"
+    },
+    {
+      "id": "BOOK.OREILLY_NSA2",
+      "title": "Network Security Assessment",
+      "author": "Chris McNab (O'Reilly)",
+      "edition": "2nd",
+      "year": 2007,
+      "file": "pdf/O'Reilly - Network Security Assessment (2nd Edition).pdf",
+      "pages": 500,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.OREILLY_NSA2.txt",
+      "toc": "content-source/toc/BOOK.OREILLY_NSA2.json",
+      "added": "2026-06-14",
+      "hash": "421b902bb61c681b87dd3496da6765dc"
+    },
+    {
+      "id": "BOOK.NSA_VULN_PATCH",
+      "title": "Network Security Assessment: From Vulnerability to Patch",
+      "author": "Steve Manzuik, Ken Pfeil, Andre Gold",
+      "edition": "1st",
+      "year": 2006,
+      "file": "pdf/Network Security Assessment - From Vulnerability to Patch.pdf",
+      "pages": 398,
+      "feeds": [
+        "COURSE.NETWORK"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.NSA_VULN_PATCH.txt",
+      "toc": "content-source/toc/BOOK.NSA_VULN_PATCH.json",
+      "added": "2026-06-14",
+      "hash": "3885325004af82bf480a0b824fbc629d"
+    },
+    {
+      "id": "BOOK.ERICKSON_HAE2",
+      "title": "Hacking: The Art of Exploitation",
+      "author": "Jon Erickson",
+      "edition": "2nd",
+      "year": 2008,
+      "file": "pdf/Hacking - The Art of Exploitation, 2nd Edition by Jon Erickson.pdf",
+      "pages": 622,
+      "feeds": [
+        "COURSE.NETWORK",
+        "COURSE.PENTEST"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.ERICKSON_HAE2.txt",
+      "toc": "content-source/toc/BOOK.ERICKSON_HAE2.json",
+      "added": "2026-06-14",
+      "hash": "1529a8c9c8953db1752f08db55d6226d"
+    },
+    {
+      "id": "BOOK.MOBILE_ANDROID_CHEATSHEET",
+      "title": "Mobile Hacking Android Cheatsheet",
+      "author": "Tart (cheatsheet)",
+      "edition": "v1.0",
+      "year": 2020,
+      "file": "pdf/Mobile_Hacking_Android_cheatsheet_v1.0.pdf",
+      "pages": 2,
+      "feeds": [
+        "COURSE.MOBILE"
+      ],
+      "topics": [],
+      "text": "content-source/text/BOOK.MOBILE_ANDROID_CHEATSHEET.txt",
+      "toc": "content-source/toc/BOOK.MOBILE_ANDROID_CHEATSHEET.json",
+      "added": "2026-06-14",
+      "hash": "a878a58006cad1f9a8fbda8b52e4f55d"
+    },
+    {
+      "id": "BOOK.INTELTECHNIQUES_OSINT_11_2025",
+      "title": "IntelTechniques - OSINT 11 2025.04.02 ",
+      "author": "",
+      "edition": "",
+      "year": null,
+      "file": "pdf/IntelTechniques - OSINT 11 2025.04.02 .pdf",
+      "pages": 590,
+      "hash": "e78331d36c3e5a8218e587c54205e629",
+      "feeds": [],
+      "topics": [],
+      "text": "content-source/text/BOOK.INTELTECHNIQUES_OSINT_11_2025.txt",
+      "toc": "content-source/toc/BOOK.INTELTECHNIQUES_OSINT_11_2025.json",
+      "added": "2026-06-14"
+    },
+    {
+      "id": "BOOK.OWASP_TESTING_GUIDE_V4",
+      "title": "OWASP Testing Guide v4",
+      "author": "",
+      "edition": "",
+      "year": null,
+      "file": "pdf/OWASP Testing Guide v4.pdf",
+      "pages": 224,
+      "hash": "d08629e27b293ff838b7d63978db9d30",
+      "feeds": [],
+      "topics": [],
+      "text": "content-source/text/BOOK.OWASP_TESTING_GUIDE_V4.txt",
+      "toc": "content-source/toc/BOOK.OWASP_TESTING_GUIDE_V4.json",
+      "added": "2026-06-14"
+    },
+    {
+      "id": "BOOK.THE_ART_OF_INVISIBILITY",
+      "title": "The Art of Invisibility: The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data",
+      "author": "Kevin Mitnick",
+      "edition": "",
+      "year": null,
+      "file": "pdf/The Art of Invisibility - The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data by Kevin Mitnick.pdf",
+      "pages": 283,
+      "hash": "28451ac64ca3a11f47e93e9389e357df",
+      "feeds": [],
+      "topics": [],
+      "text": "content-source/text/BOOK.THE_ART_OF_INVISIBILITY.txt",
+      "toc": "content-source/toc/BOOK.THE_ART_OF_INVISIBILITY.json",
+      "added": "2026-06-14"
+    },
+    {
+      "id": "BOOK.THE_HACKER_PLAYBOOK_3",
+      "title": "The Hacker Playbook 3: Practical Guide To Penetration Testing",
+      "author": "Peter Kim",
+      "edition": "",
+      "year": null,
+      "file": "pdf/The Hacker Playbook 3 - Practical Guide To Penetration Testing by Peter Kim.pdf",
+      "pages": 264,
+      "hash": "f3aa0d0fc5c6936c76dd74b993d7c39c",
+      "feeds": [],
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "text": "content-source/text/BOOK.THE_HACKER_PLAYBOOK_3.txt",
+      "toc": "content-source/toc/BOOK.THE_HACKER_PLAYBOOK_3.json",
+      "added": "2026-06-14"
+    },
+    {
+      "id": "BOOK.THE_WEB_APPLICATION_HACKER",
+      "title": "The Web Application Hacker's Handbook",
+      "author": "Stuttard, Dafydd,Pinto, Marcus",
+      "edition": "",
+      "year": null,
+      "file": "pdf/The Web Application Hacker's Handbook - Finding and Exploiting Security Flaws, 2nd Edition by Dafydd Stuttard, Marcus Pinto.pdf",
+      "pages": 914,
+      "hash": "1b70da9bb77281a0ee7c486e0c50d066",
+      "feeds": [],
+      "topics": [
+        "TOPIC.DNS"
+      ],
+      "text": "content-source/text/BOOK.THE_WEB_APPLICATION_HACKER.txt",
+      "toc": "content-source/toc/BOOK.THE_WEB_APPLICATION_HACKER.json",
+      "added": "2026-06-14"
+    },
+    {
+      "id": "BOOK.PENETRATIONTESTING",
+      "title": "penetrationtesting",
+      "author": "",
+      "edition": "",
+      "year": null,
+      "file": "pdf/penetrationtesting.pdf",
+      "pages": 531,
+      "hash": "2f096600fdedf260a757d170a7e94f1e",
+      "feeds": [],
+      "topics": [],
+      "text": "content-source/text/BOOK.PENETRATIONTESTING.txt",
+      "toc": "content-source/toc/BOOK.PENETRATIONTESTING.json",
+      "added": "2026-06-14"
+    }
+  ]
+}

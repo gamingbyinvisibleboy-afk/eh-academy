@@ -1,0 +1,261 @@
+{
+  "id": "wireless",
+  "title": "Wireless Security",
+  "description": "Explore wireless attack techniques across WiFi, Bluetooth, and RF technologies. Learn to crack WPA2 handshakes, deploy rogue APs, and attack Bluetooth and RFID systems.",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "prerequisites": ["networking_basics", "linux_fundamentals"],
+  "topics": [
+    {
+      "id": "wifi_fundamentals",
+      "title": "WiFi Fundamentals & Standards",
+      "description": "Understand 802.11 wireless standards, frequency bands, and security protocols.",
+      "lessons": [
+        {
+          "id": "wifi_80211_standards",
+          "title": "802.11 Standards: a/b/g/n/ac/ax (WiFi 6)",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["802.11", "wifi", "standards", "frequency"]
+        },
+        {
+          "id": "wifi_monitor_mode",
+          "title": "Enabling Monitor Mode & Packet Injection",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "beginner",
+          "tags": ["monitor-mode", "packet-injection", "airmon-ng"]
+        },
+        {
+          "id": "wifi_scanning",
+          "title": "Scanning for WiFi Networks with airodump-ng",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["airodump-ng", "scanning", "ap-discovery"]
+        },
+        {
+          "id": "wifi_deauth",
+          "title": "Deauthentication Attacks with aireplay-ng",
+          "type": "lab",
+          "durationMin": 25,
+          "difficulty": "intermediate",
+          "tags": ["deauth", "aireplay-ng", "dos"]
+        },
+        {
+          "id": "wifi_hidden_ssid",
+          "title": "Uncovering Hidden SSIDs & Passive Detection",
+          "type": "lab",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["hidden-ssid", "passive", "probe-requests"]
+        }
+      ]
+    },
+    {
+      "id": "wifi_attacks",
+      "title": "WEP/WPA/WPA2 Attacks",
+      "description": "Attack wireless encryption protocols to gain unauthorized network access.",
+      "lessons": [
+        {
+          "id": "wep_cracking",
+          "title": "WEP Cracking: IV Collection & aircrack-ng",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["wep", "iv-attack", "aircrack-ng"]
+        },
+        {
+          "id": "wpa2_handshake_capture",
+          "title": "Capturing WPA2 4-Way Handshake",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["wpa2", "handshake", "airodump-ng"]
+        },
+        {
+          "id": "wpa2_dictionary_attack",
+          "title": "WPA2 Dictionary Attack with aircrack-ng & Hashcat",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["wpa2", "dictionary-attack", "hashcat", "aircrack-ng"]
+        },
+        {
+          "id": "wpa3_attacks",
+          "title": "WPA3 Dragonblood Vulnerabilities",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["wpa3", "dragonblood", "sae"]
+        },
+        {
+          "id": "pmkid_attack",
+          "title": "PMKID Attack: Clientless WPA2 Cracking with hcxtools",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["pmkid", "hcxtools", "wpa2", "clientless"]
+        },
+        {
+          "id": "wifi_attacks_quiz",
+          "title": "WiFi Attacks Quiz",
+          "type": "quiz",
+          "durationMin": 10,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "wifi", "attacks"]
+        }
+      ]
+    },
+    {
+      "id": "wifi_evil_twin",
+      "title": "Evil Twin & Rogue AP",
+      "description": "Set up rogue access points to perform man-in-the-middle attacks on WiFi clients.",
+      "lessons": [
+        {
+          "id": "evil_twin_theory",
+          "title": "Evil Twin Attack Theory & Detection Evasion",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "intermediate",
+          "tags": ["evil-twin", "rogue-ap", "theory"]
+        },
+        {
+          "id": "evil_twin_hostapd",
+          "title": "Setting Up a Rogue AP with hostapd & dnsmasq",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["hostapd", "dnsmasq", "rogue-ap", "dhcp"]
+        },
+        {
+          "id": "evil_twin_wifiphisher",
+          "title": "Automated Evil Twin with Wifiphisher",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["wifiphisher", "evil-twin", "credential-capture"]
+        },
+        {
+          "id": "captive_portal_attack",
+          "title": "Captive Portal Phishing for WiFi Credentials",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["captive-portal", "phishing", "credential-theft"]
+        },
+        {
+          "id": "wifi_pineapple",
+          "title": "WiFi Pineapple: Professional Rogue AP Platform",
+          "type": "demo",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["wifi-pineapple", "rogue-ap", "hak5"]
+        }
+      ]
+    },
+    {
+      "id": "bluetooth_security",
+      "title": "Bluetooth Security",
+      "description": "Discover and exploit Bluetooth vulnerabilities across Classic BT and BLE.",
+      "lessons": [
+        {
+          "id": "bt_fundamentals",
+          "title": "Bluetooth Architecture: Classic, BLE & BR/EDR",
+          "type": "theory",
+          "durationMin": 20,
+          "difficulty": "beginner",
+          "tags": ["bluetooth", "ble", "architecture"]
+        },
+        {
+          "id": "bt_scanning_enum",
+          "title": "Bluetooth Device Scanning with hcitools & btlejuice",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "intermediate",
+          "tags": ["hcitools", "btlejuice", "scanning"]
+        },
+        {
+          "id": "bt_bluebugging",
+          "title": "Bluebugging & BlueBorne Attack Chain",
+          "type": "theory",
+          "durationMin": 25,
+          "difficulty": "advanced",
+          "tags": ["bluebugging", "blueborne", "rce"]
+        },
+        {
+          "id": "ble_sniffing",
+          "title": "BLE Traffic Sniffing with Ubertooth One",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "advanced",
+          "tags": ["ble", "ubertooth", "sniffing", "gatt"]
+        },
+        {
+          "id": "bt_iot_attacks",
+          "title": "IoT Bluetooth Attacks: Smart Locks & Wearables",
+          "type": "lab",
+          "durationMin": 30,
+          "difficulty": "advanced",
+          "tags": ["iot", "smart-lock", "ble", "replay-attack"]
+        }
+      ]
+    },
+    {
+      "id": "rfid_nfc",
+      "title": "RFID & NFC Security",
+      "description": "Clone access cards, replay NFC payments, and attack contactless systems.",
+      "lessons": [
+        {
+          "id": "rfid_fundamentals",
+          "title": "RFID & NFC Technology Overview",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "beginner",
+          "tags": ["rfid", "nfc", "overview", "frequencies"]
+        },
+        {
+          "id": "rfid_proxmark",
+          "title": "RFID Cloning with Proxmark3",
+          "type": "lab",
+          "durationMin": 40,
+          "difficulty": "intermediate",
+          "tags": ["proxmark3", "rfid-cloning", "access-cards"]
+        },
+        {
+          "id": "nfc_sniffing",
+          "title": "NFC Sniffing & Replay Attacks with Flipper Zero",
+          "type": "lab",
+          "durationMin": 35,
+          "difficulty": "intermediate",
+          "tags": ["nfc", "flipper-zero", "replay-attack", "emulation"]
+        },
+        {
+          "id": "rfid_mifare_cracking",
+          "title": "Mifare Classic Cracking: Nested & Darkside Attacks",
+          "type": "lab",
+          "durationMin": 45,
+          "difficulty": "advanced",
+          "tags": ["mifare", "nested-attack", "darkside", "mfoc"]
+        },
+        {
+          "id": "rfid_defense",
+          "title": "Defending RFID/NFC Systems: Best Practices",
+          "type": "theory",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["defense", "rfid-shielding", "encryption"]
+        },
+        {
+          "id": "wireless_final_quiz",
+          "title": "Wireless Security Final Quiz",
+          "type": "quiz",
+          "durationMin": 15,
+          "difficulty": "intermediate",
+          "tags": ["assessment", "final", "wireless"]
+        }
+      ]
+    }
+  ]
+}

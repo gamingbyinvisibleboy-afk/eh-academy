@@ -1,0 +1,52 @@
+{
+  "courseId": "webapp",
+  "drills": [
+    {
+      "id": "wa_d01",
+      "scenario": "Use sqlmap to test the login page at http://target.local/login.php for SQL injection on the 'username' parameter",
+      "hint": "sqlmap -u ... -p username",
+      "answer": "sqlmap -u 'http://target.local/login.php' -p username --forms",
+      "acceptAlternatives": [
+        "sqlmap -u http://target.local/login.php -p username"
+      ],
+      "explanation": "sqlmap automates SQL injection detection. -p specifies the parameter to test.",
+      "difficulty": "medium",
+      "xpReward": 20
+    },
+    {
+      "id": "wa_d02",
+      "scenario": "Use nikto to scan http://192.168.1.100 for web vulnerabilities",
+      "hint": "nikto -h ...",
+      "answer": "nikto -h http://192.168.1.100",
+      "acceptAlternatives": [
+        "nikto -h 192.168.1.100"
+      ],
+      "explanation": "nikto is a web server scanner that checks for dangerous files, outdated versions, and misconfigurations.",
+      "difficulty": "easy",
+      "xpReward": 15
+    },
+    {
+      "id": "wa_d03",
+      "scenario": "Start Burp Suite proxy listener on all interfaces at port 8080 (command line)",
+      "hint": "java -jar burpsuite...",
+      "answer": "java -jar burpsuite_community.jar",
+      "acceptAlternatives": [
+        "burpsuite",
+        "burpsuite_community"
+      ],
+      "explanation": "Burp Suite is an intercepting proxy for web app testing. Configure browser to use 127.0.0.1:8080.",
+      "difficulty": "easy",
+      "xpReward": 10
+    },
+    {
+      "id": "wa_d04",
+      "scenario": "Use curl to send a POST request to http://api.target.local/login with JSON body {'user':'admin','pass':'test'}",
+      "hint": "curl -X POST -H ... -d ...",
+      "answer": "curl -X POST -H 'Content-Type: application/json' -d '{\"user\":\"admin\",\"pass\":\"test\"}' http://api.target.local/login",
+      "acceptAlternatives": [],
+      "explanation": "curl -X POST sends a POST. -H sets headers, -d provides the request body.",
+      "difficulty": "medium",
+      "xpReward": 20
+    }
+  ]
+}
